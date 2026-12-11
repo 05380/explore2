@@ -1,0 +1,90 @@
+{
+  "map": {
+    "frame_id": "world",
+    "origin": [
+      -15.0,
+      -15.0,
+      0.0
+    ],
+    "resolution": 0.5,
+    "shape": [
+      60,
+      60,
+      10
+    ],
+    "surveyed_launch_max_m": [
+      2.5,
+      2.5,
+      4.5
+    ],
+    "surveyed_launch_min_m": [
+      -2.5,
+      -2.5,
+      0.5
+    ]
+  },
+  "episode_id": "native_s2_0",
+  "map_revision": 1491,
+  "time_s": 298.0500155445188,
+  "position_m": [
+    1.981567621231079,
+    1.9877151250839233,
+    2.0224294662475586
+  ],
+  "velocity_mps": [
+    0.023107433691620827,
+    0.08556468784809113,
+    -0.03406664729118347
+  ],
+  "yaw_rad": -0.9703450202941895,
+  "yaw_rate_rps": 0.18543003499507904,
+  "vehicle": {
+    "schema": "exploration_v3_vehicle_v1",
+    "source": "user_specified",
+    "validation_status": "single_drone_initial_native_checks_passed",
+    "runtime": {
+      "simulator": "isaac_sim",
+      "python_environment": "NavRL_lxc",
+      "ros_required": false,
+      "local_planner": "native_bspline",
+      "method_reference": "RACER"
+    },
+    "geometry": {
+      "length_m": 0.4,
+      "width_m": 0.5,
+      "height_m": 0.25,
+      "collision_envelope": "circumscribed_sphere",
+      "isaac_collision_geometry": "user_dimensions_box_proxy",
+      "isaac_collision_geometry_verified": true
+    },
+    "motion": {
+      "cruise_speed_mps": 1.5,
+      "max_speed_mps": 2.0,
+      "max_ascent_speed_mps": 0.5,
+      "max_descent_speed_mps": 0.5,
+      "max_acceleration_mps2": 2.0,
+      "max_yaw_rate_rps": 1.0
+    },
+    "clearance": {
+      "obstacle_surface_gap_m": 1.0,
+      "inter_drone_distance_m": 1.0,
+      "inter_drone_distance_reference": "surface_to_surface",
+      "downwash_extra_margin_m": null
+    },
+    "uncertainty": {
+      "tracking_error_margin_m": null,
+      "localization_error_margin_m": null,
+      "grid_margin_policy": "conservative_voxel_geometry"
+    }
+  },
+  "tracking_margin_m": 0.15,
+  "acceleration_fraction": 0.5,
+  "source_frame": "training/runs/exploration_v3/c1b_panorama360_20261009/duration__after_sampled/depth_frames/frame_01490.npz",
+  "source_sha256": "b6006dae1aad56a0f0ad01aa0e582e414930695b12006ed8fd47fec5aef2bd04",
+  "original_rejection": {
+    "passed": false,
+    "reason": "BLOCKED_OR_UNKNOWN",
+    "time_s": 298.9250155445188,
+    "center_clearance_m": 1.4696592046148007
+  }
+}

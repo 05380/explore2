@@ -1,0 +1,201 @@
+# S0 short-course pilot: real room surfaces, default camera, 256 decisions.
+# Learns support closure and local new-cell execution; not forest coverage.
+# Explicit surveyed prior is unchanged; no ground-truth map initialization.
+# Pair with configs/isaac_single.yaml and evaluate initial/final checkpoints.
+schema: exploration_region_outcome_ppo_v3
+map:
+  frame_id: world
+  origin:
+  - -15.0
+  - -15.0
+  - 0.0
+  shape:
+  - 60
+  - 60
+  - 10
+  resolution: 0.5
+  surveyed_launch_min_m:
+  - -2.5
+  - -2.5
+  - 0.5
+  surveyed_launch_max_m:
+  - 2.5
+  - 2.5
+  - 4.5
+scene_override:
+  spawn_position_m:
+  - 0.0
+  - 0.0
+  - 2.5
+  obstacles:
+  - name: room_east_west_negative
+    shape: box
+    position_m:
+    - -4.0
+    - 0.0
+    - 2.5
+    size_m:
+    - 0.2
+    - 8.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: room_east_west_positive
+    shape: box
+    position_m:
+    - 4.0
+    - 0.0
+    - 2.5
+    size_m:
+    - 0.2
+    - 8.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: room_north_south_negative
+    shape: box
+    position_m:
+    - 0.0
+    - -4.0
+    - 2.5
+    size_m:
+    - 8.2
+    - 0.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: room_north_south_positive
+    shape: box
+    position_m:
+    - 0.0
+    - 4.0
+    - 2.5
+    size_m:
+    - 8.2
+    - 0.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: room_ceiling
+    shape: box
+    position_m:
+    - 0.0
+    - 0.0
+    - 4.8
+    size_m:
+    - 8.2
+    - 8.2
+    - 0.2
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+sensor:
+  kind: distance_to_image_plane
+  pixel_stride: 8
+  fusion_hz: 5.0
+planning:
+  clearance_mode: whole_voxel_euclidean
+  slots: 64
+  decision_hz: 1.0
+  local_route_m: 8.0
+  frontier_standoff_m: 3.0
+  tracking_margin_m: 0.15
+  reference_acceleration_fraction: 0.7
+execution:
+  backend: native_bspline
+  goal_position_tolerance_m: 0.2
+  goal_yaw_tolerance_rad: 0.2
+  max_arrival_speed_mps: 0.1
+mission:
+  goal_budget: 1000
+  min_completed_goals: 4
+  min_new_sensor_voxels: 500
+  min_path_length_m: 4.0
+  max_sim_time_s: 120.0
+  goal_timeout_s: 30.0
+  goal_cooldown_s: 30.0
+  max_plan_attempts: 12
+  require_exit_launch: true
+  candidate_utility: gain
+  min_continuous_outside_s: 10.0
+  min_max_excursion_m: 5.0
+  active_observation:
+    stagnation_s: 8.0
+    max_views: 56
+    max_positions: 8
+    subvoxel_offset_fraction: 0.48
+    selection: spatial_panorama_v1
+candidate_ppo:
+  seed: 7
+  device: cpu
+  total_steps: 256
+  rollout_steps: 32
+  episode_steps: 48
+  min_goal_commit_s: 12.0
+  epochs: 4
+  minibatch_size: 16
+  learning_rate: 0.0003
+  clip_ratio: 0.2
+  gamma: 0.99
+  gae_lambda: 0.95
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+  eval_steps: 48
+region_tasks:
+  grid_shape:
+  - 6
+  - 6
+  - 1
+  regions:
+    east:
+      lower:
+      - 0
+      - -5
+      - 0
+      upper:
+      - 5
+      - 5
+      - 5
+    north:
+      lower:
+      - -5
+      - 0
+      - 0
+      upper:
+      - 5
+      - 5
+      - 5
+    west:
+      lower:
+      - -5
+      - -5
+      - 0
+      upper:
+      - 0
+      - 5
+      - 5
+  training_region_cycle:
+  - east
+  - north
+  evaluation_region: east
+  reward:
+    assigned_weight: 1.0
+    shared_weight: 0.2
+comparison:
+  steps: 48
+  seed: 7
+  scope: one_room_short_course_feasibility_not_forest_or_learning
+diagnostic_scope: Short observed-room PPO course; 256 real decisions, unchanged reward
+  and safety; pre/post and shifted-room evaluation required
+execution_feedback:
+  enabled: true

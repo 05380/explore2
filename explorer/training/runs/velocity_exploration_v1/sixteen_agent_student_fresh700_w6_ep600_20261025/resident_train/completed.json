@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checkpoint": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/resident_train/checkpoint_final.pt",
+  "updates": 700,
+  "agent_transitions": 17203200,
+  "torch_cuda_peak_allocated_mib": 7389.65478515625,
+  "torch_cuda_peak_reserved_mib": 9922.0
+}

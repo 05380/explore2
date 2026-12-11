@@ -1,0 +1,326 @@
+schema_version: 1
+app:
+  headless: true
+  multi_gpu: false
+  anti_aliasing: 0
+  fast_shutdown: false
+  hard_exit_after_shutdown: true
+sim:
+  physics_dt: 0.008333333333333333
+  rendering_dt: 0.05
+  device: cuda:0
+  params:
+    gravity:
+    - 0.0
+    - 0.0
+    - -9.81
+    use_gpu: true
+    use_gpu_pipeline: true
+    use_flatcache: true
+    enable_scene_query_support: true
+    solver_type: 1
+    enable_stabilization: true
+    bounce_threshold_velocity: 0.2
+    friction_offset_threshold: 0.04
+    friction_correlation_distance: 0.025
+    gpu_max_rigid_contact_count: 524288
+    gpu_max_rigid_patch_count: 163840
+    gpu_found_lost_pairs_capacity: 4194304
+    gpu_found_lost_aggregate_pairs_capacity: 33554432
+    gpu_total_aggregate_pairs_capacity: 4194304
+    gpu_heap_capacity: 67108864
+    gpu_temp_buffer_capacity: 16777216
+    gpu_max_num_partitions: 8
+scene:
+  size_m:
+  - 20.0
+  - 20.0
+  - 5.0
+  spawn_position_m:
+  - 0.0
+  - 0.0
+  - 2.5
+  flight_bounds_min_m:
+  - -9.5
+  - -9.5
+  - 0.5
+  flight_bounds_max_m:
+  - 9.5
+  - 9.5
+  - 4.5
+  ground_color:
+  - 0.12
+  - 0.12
+  - 0.12
+  obstacles:
+  - name: outdoor_tree_0_trunk
+    shape: cylinder
+    position_m:
+    - 3.6403424059046126
+    - -7.464539288410642
+    - 1.8
+    size_m:
+    - 0.5708291709127861
+    - 0.5708291709127861
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_0_crown
+    shape: sphere
+    position_m:
+    - 3.6403424059046126
+    - -7.464539288410642
+    - 3.8
+    size_m:
+    - 1.7270204568963197
+    - 1.7270204568963197
+    - 1.7270204568963197
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+  - name: outdoor_tree_1_trunk
+    shape: cylinder
+    position_m:
+    - -6.410454901817995
+    - 7.665560686213838
+    - 1.8
+    size_m:
+    - 0.45735547153346495
+    - 0.45735547153346495
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_1_crown
+    shape: sphere
+    position_m:
+    - -6.410454901817995
+    - 7.665560686213838
+    - 3.8
+    size_m:
+    - 2.016173062250352
+    - 2.016173062250352
+    - 2.016173062250352
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+  - name: outdoor_tree_2_trunk
+    shape: cylinder
+    position_m:
+    - -4.942108341736188
+    - -5.160197911693507
+    - 1.8
+    size_m:
+    - 0.5634007232454585
+    - 0.5634007232454585
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_2_crown
+    shape: sphere
+    position_m:
+    - -4.942108341736188
+    - -5.160197911693507
+    - 3.8
+    size_m:
+    - 1.8309789547669322
+    - 1.8309789547669322
+    - 1.8309789547669322
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+  - name: outdoor_tree_3_trunk
+    shape: cylinder
+    position_m:
+    - -0.7405979529078639
+    - 6.464545473667248
+    - 1.8
+    size_m:
+    - 0.5302332108999883
+    - 0.5302332108999883
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_3_crown
+    shape: sphere
+    position_m:
+    - -0.7405979529078639
+    - 6.464545473667248
+    - 3.8
+    size_m:
+    - 2.007462103434579
+    - 2.007462103434579
+    - 2.007462103434579
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+drone:
+  # 2026-10-16: same SU17 flight model as isaac_single; task timing/limits stay unchanged.
+  model: su17
+  collision_box_size_m: [0.4, 0.5, 0.25]
+  controller:
+    version: velocity_pid_v2
+    kp: [2.4, 2.4, 3.0]
+    ki: [0.8, 0.8, 1.0]
+    kd: [0.15, 0.15, 0.05]
+    acceleration_limit_xy: 8.0
+    integral_limit: [8.0, 8.0, 3.0]
+    derivative_cutoff_hz: 5.0
+    feedforward_cutoff_hz: 2.0
+    antiwindup_gain: 2.0
+    position_gain: 1.0
+control:
+  command_frame: yaw_local
+  control_hz: 20.0
+  physics_steps_per_action: 6
+  max_speed_mps: 2.0
+  max_yaw_rate_rps: 1.0
+  max_acceleration_mps2: 2.0
+  max_yaw_acceleration_rps2: 2.0
+  random_command_interval_steps: 40
+  random_command_overspeed_factor: 1.5
+  reference_boundary_margin_m: 1.0
+collision:
+  contact_force_threshold_n: 0.1
+  intentional_contact_steps: 20
+  clear_contact_steps: 30
+camera:
+  projection_convention: pixel_centers_v2
+  model: PXYZ-D455M
+  fixed_to_body: true
+  prim_name: D455M
+  width: 640
+  height: 360
+  actor_resize:
+  - 64
+  - 40
+  fx: 577.296
+  fy: 577.296
+  cx: 319.5
+  cy: 179.5
+  focal_length_mm: 24.0
+  min_depth_m: 0.2
+  max_depth_m: 10.0
+  mount_position_body_m:
+  - 0.25
+  - 0.0
+  - 0.0
+  forward_axis_body:
+  - 1.0
+  - 0.0
+  - 0.0
+  up_axis_body:
+  - 0.0
+  - 0.0
+  - 1.0
+  warmup_render_frames: 8
+  minimum_render_frames_per_capture: 2
+  probe:
+    center_patch_px: 21
+    front_obstacle: contact_wall
+    yaw_test_rad: 1.5707963267948966
+    yaw_obstacle: wall_north
+    pose_sync_control_steps: 1
+  depth_return_contract: isaac_rtx_positive_inf_miss_v1
+  render_min_depth_m: 0.01
+navigation_backend:
+  fixed_target_position_m:
+  - 2.5
+  - 0.0
+  - 1.5
+  fixed_target_yaw_rad: 0.0
+  goal_position_tolerance_m: 0.5
+  goal_yaw_tolerance_rad: 0.25
+  goal_tilt_tolerance_rad: 0.2
+  episode_seconds: 30.0
+  terminate_on_stall: true
+  reset_pose_sync_control_steps: 1
+  lifecycle_probe:
+    episodes: 20
+    max_steps_per_episode: 160
+    position_gain: 0.8
+    yaw_gain: 1.5
+    max_cruise_speed_mps: 0.8
+    reset_position_tolerance_m: 0.005
+    reset_speed_tolerance_mps: 0.001
+    reset_yaw_tolerance_rad: 0.01
+    reset_depth_mae_tolerance: 0.02
+    reset_center_inverse_depth_tolerance: 0.03
+    max_torch_cuda_memory_growth_mib: 256.0
+  scenarios:
+    open_target:
+      rmappo_stage: single_agent_open_target
+      fixed_target_position_m:
+      - 2.0
+      - -2.0
+      - 1.8
+      fixed_target_yaw_rad: 0.0
+      episode_seconds: 15.0
+      terminate_on_stall: true
+      direct_path_constraint: clear
+      path_clearance_m: 0.5
+    wall_edge:
+      rmappo_stage: single_agent_wall_edge
+      fixed_target_position_m:
+      - 5.0
+      - -3.5
+      - 1.8
+      fixed_target_yaw_rad: 0.0
+      episode_seconds: 20.0
+      terminate_on_stall: true
+      direct_path_constraint: clear
+      path_clearance_m: 0.5
+    wall_avoidance:
+      rmappo_stage: single_agent_wall_avoidance
+      fixed_target_position_m:
+      - 6.0
+      - 0.0
+      - 1.5
+      fixed_target_yaw_rad: 0.0
+      episode_seconds: 30.0
+      terminate_on_stall: true
+      direct_path_constraint: blocked
+      path_clearance_m: 0.5
+      blocking_obstacle: contact_wall
+      validation_waypoints_m:
+      - - 2.7
+        - -2.7
+        - 1.5
+      - - 5.3
+        - -2.7
+        - 1.5
+      waypoint_position_tolerance_m: 0.3
+      validation_position_gain: 0.8
+      validation_yaw_gain: 1.5
+      validation_cruise_speed_mps: 0.8
+      validation_max_steps: 400
+      validation_wall_visible_clearance_m: 4.0
+probe:
+  seed: 0
+  hover_steps: 600
+  random_steps: 1000
+  reset_trials: 3
+  warmup_steps: 40
+  print_interval_steps: 100
+acceptance:
+  hover_max_position_error_m: 0.5
+  hover_final_position_error_m: 0.2
+  hover_min_up_z: 0.8
+  reset_max_position_error_m: 0.001
+  reset_max_speed_mps: 0.001
+  random_max_velocity_rmse_mps: 1.5
+  random_max_actual_speed_mps: 3.0
+  camera_center_depth_abs_error_m: 0.3
+  camera_min_range_valid_fraction: 0.02
+  camera_pose_sync_yaw_abs_error_rad: 0.05

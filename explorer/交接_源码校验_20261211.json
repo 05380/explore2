@@ -1,0 +1,2883 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Shanghai",
+  "root": "directory containing this manifest",
+  "scope": "Current training source, scripts, tests, configs, training documentation and selected root documents. Excludes third_party, historical runs, caches and this manifest itself.",
+  "files": [
+    {
+      "path": "BACKUP_ENVIRONMENT.json",
+      "size_bytes": 2917,
+      "sha256": "7510779d929bbf52d59ef3f2210db223c6cd53cb437b63d007a5c528ef0656a1"
+    },
+    {
+      "path": "BACKUP_README_请先阅读.md",
+      "size_bytes": 4568,
+      "sha256": "247dfe5c1995beacb94c69ab74bd390b7edd0266f7c5594fa803c21fa146d9b0"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7156,
+      "sha256": "7169233dbe199debea8709ffeb0e8d0f4861c1c05a5f1703e93f4e6752b55c82"
+    },
+    {
+      "path": "UBUNTU_开发交接.md",
+      "size_bytes": 136758,
+      "sha256": "2a01c40d676740c13d5e06ae729845f58ef31e2a6e527f46734957c79df82cff"
+    },
+    {
+      "path": "training/EXPLORATION_PIPELINE_AND_REWARDS.md",
+      "size_bytes": 53281,
+      "sha256": "d1836493eec78828e87941ad5ba518ef903b0323a00c9fe467d1d67f95674e60"
+    },
+    {
+      "path": "training/EXPLORATION_V3_PLAN.md",
+      "size_bytes": 530604,
+      "sha256": "563bb58afb6ab24e01cb60ca6f375d045d3e98504b95a288645d3018cee6fb02"
+    },
+    {
+      "path": "training/MID360_感知模型说明.md",
+      "size_bytes": 26632,
+      "sha256": "624110aee62ff2dc2e93504b000fb7311b199f4cc2ab506b4d66696b76834e71"
+    },
+    {
+      "path": "training/NAVIGATION_V2.md",
+      "size_bytes": 47780,
+      "sha256": "c2fc42da5c5b5fe512f3dcfff35622d97154a2a3a763ef3034e59a4daa2a1aa5"
+    },
+    {
+      "path": "training/P1_ISAAC_SINGLE_PROBE.md",
+      "size_bytes": 7740,
+      "sha256": "4d3f0cb16e50578669497b880bc270082d5e9a05351179cec051de4e60677956"
+    },
+    {
+      "path": "training/P2_D455M_CAMERA_PROBE.md",
+      "size_bytes": 5820,
+      "sha256": "1c2a806c99fe6795110331686a04e7be92a3dbc960344a17054c521ff0fd6180"
+    },
+    {
+      "path": "training/P2_SINGLE_NAV_BACKEND.md",
+      "size_bytes": 5117,
+      "sha256": "1bea4b849c0fae08d317665992430d40f98e6434a0132cc33cb39118c0dd5b47"
+    },
+    {
+      "path": "training/P2_SINGLE_NAV_LIFECYCLE.md",
+      "size_bytes": 4756,
+      "sha256": "53d96507d184e6a4dfdf38e5c4cdb44f10b6e624c140661633008d7c09220224"
+    },
+    {
+      "path": "training/P3_SINGLE_WALL_PPO.md",
+      "size_bytes": 14581,
+      "sha256": "9b284c4167b85847af1575efd9c90f04bd30b51a227f34dac39fe0f5bc7bd320"
+    },
+    {
+      "path": "training/README_RMAPPO.md",
+      "size_bytes": 37190,
+      "sha256": "24f270c67d27ad1ada9301a6cb3426da11b2c8d4a654cd1da8e937c01bdba0bf"
+    },
+    {
+      "path": "training/STUDENT_VIEWPOINT_POLICY.md",
+      "size_bytes": 8200,
+      "sha256": "4c9347d0c56c5ccd245e3568829daf0934d822ef78c4df2e1f5567ade16ebb23"
+    },
+    {
+      "path": "training/THREE_AGENT_COOPERATIVE_EXPLORATION_PLAN.md",
+      "size_bytes": 83703,
+      "sha256": "5d26ce1bfdedf55202c07e01cd700202bcbd88f42788bdd1bbdd3996c0dafac4"
+    },
+    {
+      "path": "training/VELOCITY_EXPLORATION_V1.md",
+      "size_bytes": 26203,
+      "sha256": "27086b11438ca68b3108b8d15035beac9d67a9bfc9f58b5f60bf96f7268e05e6"
+    },
+    {
+      "path": "training/configs/exploration_student_mid360_ablation_critic_only.yaml",
+      "size_bytes": 10988,
+      "sha256": "b0bb53163b5bbcefbbe0ea86a57c084ae9f68fa61b8cd876a246cf2568ace762"
+    },
+    {
+      "path": "training/configs/exploration_student_mid360_ablation_fusion_4frames.yaml",
+      "size_bytes": 11072,
+      "sha256": "d06a4438f6f536c8165c6036b125f682c6a097d25aa80df9044b444d5564f9e7"
+    },
+    {
+      "path": "training/configs/exploration_student_mid360_ablation_fusion_8frames.yaml",
+      "size_bytes": 11072,
+      "sha256": "af7a6c64b58b4ec0321e66b3196f54604c05202b67fab07f1fdf165482830be8"
+    },
+    {
+      "path": "training/configs/exploration_student_mid360_sixteen_agent_50hz.yaml",
+      "size_bytes": 12653,
+      "sha256": "8213c705b0779a73f36ceffcbd7d9af3e1b9d83c96af91d33f78b7e3384e78b8"
+    },
+    {
+      "path": "training/configs/exploration_student_mid360_sixteen_agent_50hz_v2_baseline.yaml",
+      "size_bytes": 11231,
+      "sha256": "d8304d48cac4056c2552ca41109f9517b6fb9884aabba8bd23e9ecb92f7389a1"
+    },
+    {
+      "path": "training/configs/exploration_student_mid360_sixteen_agent_50hz_v3_static.yaml",
+      "size_bytes": 11556,
+      "sha256": "58a1ca35647415c89e667c1e0b61a1b2da5f3149a66c1e24b81569e6cfef4083"
+    },
+    {
+      "path": "training/configs/exploration_student_viewpoint_sixteen_agent.yaml",
+      "size_bytes": 9320,
+      "sha256": "a9d808e5d8abb1688ef2f00782ffa902322f442d82966f23f784750b0725acf0"
+    },
+    {
+      "path": "training/configs/exploration_student_viewpoint_sixteen_agent_50hz.yaml",
+      "size_bytes": 10280,
+      "sha256": "5ef4f7056a97c96cd6469c12d0953b9ae1e22cd65a052ddf1537728f3302428f"
+    },
+    {
+      "path": "training/configs/exploration_student_viewpoint_two_agent.yaml",
+      "size_bytes": 9294,
+      "sha256": "dea981ab2307d2da41f11d67a8b55100c0e77d0b991a73201c91c68826ad1f1d"
+    },
+    {
+      "path": "training/configs/exploration_v3_active_scan.yaml",
+      "size_bytes": 1656,
+      "sha256": "bacb2b7da7fa288e0ddbb225b23070be371105406b859732e4fb90e9780f6301"
+    },
+    {
+      "path": "training/configs/exploration_v3_active_scan_gain.yaml",
+      "size_bytes": 1681,
+      "sha256": "fc243ae337659e8fbeff5a9a13f1a9b8d24d5de6cb3959fb3d3f3478e12151d1"
+    },
+    {
+      "path": "training/configs/exploration_v3_c0_scan.yaml",
+      "size_bytes": 3354,
+      "sha256": "900011b5b4bce2c702af4bbc9c8e22c5946c46356fd7e97b648de16f173b9397"
+    },
+    {
+      "path": "training/configs/exploration_v3_c0_scan_shift.yaml",
+      "size_bytes": 3249,
+      "sha256": "7424b164e30b41d4d3087a5dbb199c8bbf55e07a764c15db83360f4bc1fda922"
+    },
+    {
+      "path": "training/configs/exploration_v3_c1_local_move.yaml",
+      "size_bytes": 3356,
+      "sha256": "b33031b96c5c318537b7f5ee219236da18473f1c19c2ab1789649ca39e152032"
+    },
+    {
+      "path": "training/configs/exploration_v3_c1_local_move_shift.yaml",
+      "size_bytes": 3354,
+      "sha256": "0b682fa33e73c8199c96a11fad9cd237e9c77cb464642bf9076eefb93e48ba21"
+    },
+    {
+      "path": "training/configs/exploration_v3_c1b_arrival_pilot.yaml",
+      "size_bytes": 3472,
+      "sha256": "6050c1adff052697b6cfb72d46b16df9aebb38f28c127b2517b1445e1dbf00d8"
+    },
+    {
+      "path": "training/configs/exploration_v3_c1b_outward_potential.yaml",
+      "size_bytes": 3625,
+      "sha256": "0b689f6f675751ea98af08cedeec3a365a031513ceb5ef68f872ae382f800cd3"
+    },
+    {
+      "path": "training/configs/exploration_v3_c1b_outward_task.yaml",
+      "size_bytes": 3531,
+      "sha256": "4eda808c8bc9110a5088f169e2aa4f11fab326f9c8df36ed847b0bebe2dddc75"
+    },
+    {
+      "path": "training/configs/exploration_v3_candidate_ppo_smoke.yaml",
+      "size_bytes": 4333,
+      "sha256": "d7b6a5fe8343d783f3e37d68646a586586c8ba7dca78d53d8f80209c04af4158"
+    },
+    {
+      "path": "training/configs/exploration_v3_continuous.yaml",
+      "size_bytes": 900,
+      "sha256": "bb544ca220d71cf821da6359792a4ec08f4a441d6c6fdc07436a92f580b6c54e"
+    },
+    {
+      "path": "training/configs/exploration_v3_corridor_feedback_gate.yaml",
+      "size_bytes": 3855,
+      "sha256": "d4633341173f0d2a88e1396a7bc458c8ab2c73f513fd9e8f88537feb45ad4913"
+    },
+    {
+      "path": "training/configs/exploration_v3_corridor_feedback_long.yaml",
+      "size_bytes": 3932,
+      "sha256": "5f15d2aac0adb0aeea7d766876de7931fbab07a9c550eb3e01822c2cf243dbfc"
+    },
+    {
+      "path": "training/configs/exploration_v3_corridor_gate.yaml",
+      "size_bytes": 3895,
+      "sha256": "3ee5bbf92296f8aca0b5b6a89d87aae1f29019b47e46650df622a86b4e6083ad"
+    },
+    {
+      "path": "training/configs/exploration_v3_courtyard.yaml",
+      "size_bytes": 1531,
+      "sha256": "65f11c76294e27b7c3d149d6ccd461f73d2c6df5f089917632959cab25ae9ec8"
+    },
+    {
+      "path": "training/configs/exploration_v3_curriculum.yaml",
+      "size_bytes": 7091,
+      "sha256": "6c172f4af1e2106f15cd63bc14743b282aa7afb0ebb3da4d881852fffc61b76c"
+    },
+    {
+      "path": "training/configs/exploration_v3_forest_adaptive.yaml",
+      "size_bytes": 4029,
+      "sha256": "0feaf2f019d13efde08717e0afcc37d31f6121bbdb5875f7cdcc194482252aa6"
+    },
+    {
+      "path": "training/configs/exploration_v3_forest_euclidean.yaml",
+      "size_bytes": 4119,
+      "sha256": "124bd08ae72c64ae2c29d76f3750a886ed8cd7672813a9d1bd863fdc6ca9b9d8"
+    },
+    {
+      "path": "training/configs/exploration_v3_forest_houses.yaml",
+      "size_bytes": 4070,
+      "sha256": "625eba5a7652fb4ceb6e27749fc5a309056a9a169d4659cb449c816d26bff33f"
+    },
+    {
+      "path": "training/configs/exploration_v3_forest_memory.yaml",
+      "size_bytes": 4198,
+      "sha256": "e0bf6685b1aa3ae3a506a357b154e525b105e83cf9c906e7a2d4ebbf700c0646"
+    },
+    {
+      "path": "training/configs/exploration_v3_forest_subvoxel.yaml",
+      "size_bytes": 4078,
+      "sha256": "bdc117c08abb7779b69071d6069da5654b53a6cad43a905ae1b2cd9f47eb93c2"
+    },
+    {
+      "path": "training/configs/exploration_v3_horizontal_observation_probe.yaml",
+      "size_bytes": 4225,
+      "sha256": "f94b829e879daefd670df9236c1c7fe4b4095b9cb9b4d258b8e7552abd6cb15a"
+    },
+    {
+      "path": "training/configs/exploration_v3_map_invalidation.yaml",
+      "size_bytes": 4127,
+      "sha256": "a02cb283a9cb0e085640182dfc34af643a7d6ae118c5ebf49d67e8af0993246d"
+    },
+    {
+      "path": "training/configs/exploration_v3_native.yaml",
+      "size_bytes": 892,
+      "sha256": "cbc99f72de2c6965f203ea7f1afebd4d3e6ce441b420e515904c72acec93081f"
+    },
+    {
+      "path": "training/configs/exploration_v3_region_comparison.yaml",
+      "size_bytes": 4815,
+      "sha256": "bd2726774b68cbaf5816a492902f4f24c4399eb4f6e8730aa0e90e98762205f9"
+    },
+    {
+      "path": "training/configs/exploration_v3_region_outcome_smoke.yaml",
+      "size_bytes": 5285,
+      "sha256": "302d00d071a40de5903997e5ad1252df9ea9404cbef9e23688030916d0050f2b"
+    },
+    {
+      "path": "training/configs/exploration_v3_region_panorama.yaml",
+      "size_bytes": 5215,
+      "sha256": "1177bf01d673094c330d4a0b07e0cfdb7012a73eb34ec376e41235fdc0a4dbc7"
+    },
+    {
+      "path": "training/configs/exploration_v3_region_ppo_smoke.yaml",
+      "size_bytes": 4904,
+      "sha256": "13423d767bf5541e30746556853652bc3909faba634dea83d725b31dbad326a4"
+    },
+    {
+      "path": "training/configs/exploration_v3_room_curriculum.yaml",
+      "size_bytes": 3468,
+      "sha256": "a16d1c967ca186983a28de7f90ae6aa5997c4b8586f715afdd53821bd39432f2"
+    },
+    {
+      "path": "training/configs/exploration_v3_room_progress.yaml",
+      "size_bytes": 3426,
+      "sha256": "26d988ccbfb39df97d2662620d5d72f5082602a51520866f1bc1a196fea46552"
+    },
+    {
+      "path": "training/configs/exploration_v3_room_recovery.yaml",
+      "size_bytes": 3313,
+      "sha256": "e718a43307d71cab63de699da2e335b9a969289355abc76e6a680d43e000d7ac"
+    },
+    {
+      "path": "training/configs/exploration_v3_short_corridor_gate.yaml",
+      "size_bytes": 3944,
+      "sha256": "7d994ae6b351aa65813a280f733ae7566a1a3a1c79b5f171514e531a94d9cf03"
+    },
+    {
+      "path": "training/configs/exploration_v3_short_corridor_guided.yaml",
+      "size_bytes": 3905,
+      "sha256": "047ea2bc96f1e6f3285d062be37e5a1e305f18ea8701c816c95444a4f4a021d3"
+    },
+    {
+      "path": "training/configs/exploration_v3_short_corridor_heldout.yaml",
+      "size_bytes": 3778,
+      "sha256": "32037cd7dbffac31171e8b9250c2e70348d6e8da0bbaebae6574c2f4a5b099c7"
+    },
+    {
+      "path": "training/configs/exploration_v3_short_corridor_ppo.yaml",
+      "size_bytes": 3780,
+      "sha256": "9e4d8dff3449d4d7683906b714b645a1d4939798ab5c57083017c083da641903"
+    },
+    {
+      "path": "training/configs/exploration_v3_single.yaml",
+      "size_bytes": 986,
+      "sha256": "fe172fc02a080ce6274e69bb09a2c43cf10d490ebb066776a772451c24de93fa"
+    },
+    {
+      "path": "training/configs/exploration_v3_vehicle.yaml",
+      "size_bytes": 1831,
+      "sha256": "523cce4302ffcb101cbe8b1f1dad49403d643ac397975fef5b51087d2bedc49b"
+    },
+    {
+      "path": "training/configs/exploration_v4_task_navigation.yaml",
+      "size_bytes": 4794,
+      "sha256": "752168a73dc4f54b3973cdf0053b82549b2891b8b6bcb5c13e55c64d959f38ec"
+    },
+    {
+      "path": "training/configs/exploration_v4_task_navigation_isaac.yaml",
+      "size_bytes": 7045,
+      "sha256": "512697898a274b0b319009083beace31189653628acb61ce1ac0296e7b7347d3"
+    },
+    {
+      "path": "training/configs/exploration_v5_task_completion.yaml",
+      "size_bytes": 5359,
+      "sha256": "4133c36b4d5bcf4ed64a35da2e77c05f9cdf399a06ff29c9f8a5acac62e68554"
+    },
+    {
+      "path": "training/configs/exploration_v5_task_completion_diverse.yaml",
+      "size_bytes": 6020,
+      "sha256": "f9dfa6fceaae269e48282812e22d4da537f9602e510eb89111257192a7c81b99"
+    },
+    {
+      "path": "training/configs/exploration_v5_task_completion_isaac.yaml",
+      "size_bytes": 7045,
+      "sha256": "512697898a274b0b319009083beace31189653628acb61ce1ac0296e7b7347d3"
+    },
+    {
+      "path": "training/configs/exploration_velocity_full.yaml",
+      "size_bytes": 7795,
+      "sha256": "7f5a93d0d9eed520f1e725701aaeba66a08ae732c621abf6e7413a293b69bddc"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent.yaml",
+      "size_bytes": 4659,
+      "sha256": "b73fb900ce5cb52b7cc8f5c023f4dd423938be2b298c8f7ab440a33a7c2e5701"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_coverage90.yaml",
+      "size_bytes": 5282,
+      "sha256": "7b909649e5368f5b8d880264402ccbd8d30c42dfca81954786f3165c3a3d69a0"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_long10000.yaml",
+      "size_bytes": 5438,
+      "sha256": "d6c3f89880dd8c837b7fcf96d27a2f3bf6df156f6101bc23a0bcf20b8eab286d"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_lr15.yaml",
+      "size_bytes": 4672,
+      "sha256": "e717fdb9a1700290944c89059e2a0c730f57a6fdf81588320e26072ae4e815e8"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_obstacle_completion_probe.yaml",
+      "size_bytes": 4902,
+      "sha256": "2d708614fb3c34a7e19ac5ead7a77885e8823ac8d821e2f6777b2ca219e69354"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_obstacle_completion_probe40.yaml",
+      "size_bytes": 4902,
+      "sha256": "019463e9ed44abb34e6654055233df71f500f501927fea92fd7271eb1e6ca465"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_obstacle_gate.yaml",
+      "size_bytes": 4801,
+      "sha256": "5d3f0c83f4c091b6b5b3ffa86ed898878c2b96f74d25d8a600969af1396514ce"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_obstacle_margin_gate.yaml",
+      "size_bytes": 4850,
+      "sha256": "ffc4d360a060144accdb632bf1129e160fb5d73233f7da5382a9343e54b209be"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_obstacle_margin_long.yaml",
+      "size_bytes": 4851,
+      "sha256": "2f0f16c61b356933d34c226827976bb3c447e843add9e70fae437f0cbc490a41"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_viewpoint_teacher_gate.yaml",
+      "size_bytes": 5139,
+      "sha256": "5e246ee58c6cac38c74e59a7f4b180569fe168dc7ff8212c32c93746898895d1"
+    },
+    {
+      "path": "training/configs/exploration_velocity_three_agent_volume3d.yaml",
+      "size_bytes": 5684,
+      "sha256": "19521b94fd9282765739b599a9e98af22f6c9c318c6c4663de88126de6598313"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700.yaml",
+      "size_bytes": 6661,
+      "sha256": "2c4a507d60f36533c16ae2caf6f96dc3c3556661e0d718b92af3af7d58927f4b"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_frontier1600.yaml",
+      "size_bytes": 7691,
+      "sha256": "8674669c4f64df0d1365a1a13fbc1dd8a53d289b0fd2bf828f84a4f7303e1b47"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_frontier1750.yaml",
+      "size_bytes": 7688,
+      "sha256": "73f4fa95392c0e88542980d89468732168469c92f9a6c95de4e8dbab07ab9c4f"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_lateinfo1500.yaml",
+      "size_bytes": 6836,
+      "sha256": "f8737b5e88b8843975459aeb2ad40d06e2c02def4d01bd55b5fe705f031653dc"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_loop1900.yaml",
+      "size_bytes": 8129,
+      "sha256": "c522b5b44fd97af6aa5e4cb64aeae866ea90a1a7d354a2f060ae2472b5ea0b32"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_milestones.yaml",
+      "size_bytes": 6867,
+      "sha256": "b6ceb46f1b54b4cf210e61e6e1f4bf3af5eb0bb412e868bd37cdaaa44b99bb0c"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_milestones1500.yaml",
+      "size_bytes": 6844,
+      "sha256": "852fe45e166a079d3e4e105d7adf0cb6b716863e4bf604bc8cea7adf766b4cc5"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_milestones_restart.yaml",
+      "size_bytes": 6862,
+      "sha256": "373736f31dafd42e5154b74475c3228b254704e3aef1c17b97985a2d387c5923"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_patch1900.yaml",
+      "size_bytes": 8656,
+      "sha256": "b2c516f90ccb70ea15a006fa31578eee2a3f75affcec98fcf63743a7e6de583a"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_patch1900_w48_evalsafe.yaml",
+      "size_bytes": 8968,
+      "sha256": "2bbb5dd7afa98317523d9e886e3680469d9721ea9e3bdfac098cea23f2f1501c"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_patch1900_w49.yaml",
+      "size_bytes": 8677,
+      "sha256": "d23160afe2b69386e6eb5de930379d84db0d7de541847d078bbe56e92f6a179b"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_patch1900_w64.yaml",
+      "size_bytes": 8684,
+      "sha256": "4e84397585325a620d52fb706c3cfaf4a9b612c29f051e4839495582669b93cf"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_viewpose1500.yaml",
+      "size_bytes": 7382,
+      "sha256": "38a9a438c2493c36516df8e9da9ac9ca0ba7cd5685bb53ecdd1392eee552cbaf"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_fresh700_viewpose1500_v2.yaml",
+      "size_bytes": 7388,
+      "sha256": "e24e93a9401f869f2bc2565c0228ba98026be4d3b08bcf1203d0d8945c6a102a"
+    },
+    {
+      "path": "training/configs/exploration_velocity_two_agent_transfer100.yaml",
+      "size_bytes": 6589,
+      "sha256": "bd23ef93233339e22effa93f1d99b7c47e5a3a4d1ac9da9221fbc9c8bf3c96e4"
+    },
+    {
+      "path": "training/configs/exploration_velocity_volume95_fresh600.yaml",
+      "size_bytes": 6353,
+      "sha256": "33cc89c0546d0a8094bfa9b5cae65431f431ed4780239f8a567f681e26369ed0"
+    },
+    {
+      "path": "training/configs/isaac_single.yaml",
+      "size_bytes": 8879,
+      "sha256": "fa48e581f69dfd1e4af7f430dc4ec522cec78c6a12f9c509b66372594b3ac299"
+    },
+    {
+      "path": "training/configs/minimal_xy_curriculum.yaml",
+      "size_bytes": 494,
+      "sha256": "d8ffdf4bf9ac3c8d23cdfc50314ecb4639bd7f6f2ea2e4c7e88f69cae610f08f"
+    },
+    {
+      "path": "training/configs/minimal_xy_suite.json",
+      "size_bytes": 696,
+      "sha256": "dbe9fb3e0008a724469051cc707b58c71418d04cc160f82e7527977b8fc5d885"
+    },
+    {
+      "path": "training/configs/minimal_yaw_curriculum.yaml",
+      "size_bytes": 335,
+      "sha256": "4d767ddd11a8bc7f7e0b568202ed42b9b99208f2d8c531b506e7e53972029bab"
+    },
+    {
+      "path": "training/configs/minimal_yaw_suite.json",
+      "size_bytes": 432,
+      "sha256": "9d4b029e4ac30e55373c73b1c8b6f88f175897087abc0072222a5fef0d6a9793"
+    },
+    {
+      "path": "training/configs/navigation_goal_suite_v1.json",
+      "size_bytes": 2286,
+      "sha256": "67cc417c1071b90359960542761f334b792d2376992eac0962a23523bd6aa603"
+    },
+    {
+      "path": "training/configs/near_goal_curriculum.yaml",
+      "size_bytes": 253,
+      "sha256": "c7f61f1290660e9f482c9741053dc3ceaa017c456e4f0a4d79692684957d411d"
+    },
+    {
+      "path": "training/configs/planned_site_preview.yaml",
+      "size_bytes": 1199,
+      "sha256": "96462eb8b2a80ce5bdbbede6995de4738495b6261bcfa019e3a62c1f0d8b506e"
+    },
+    {
+      "path": "training/setup.sh",
+      "size_bytes": 2042,
+      "sha256": "bfbf958ce2187eb244d3edd6a177a5e3dba39b0924c5e9c56d0ff6d9aeec5e53"
+    },
+    {
+      "path": "training/setup_deployment.sh",
+      "size_bytes": 1137,
+      "sha256": "f92e93d2b42ada83d6443fdc4bb27382aa94a468a72a81d71e20024df0d73ab8"
+    },
+    {
+      "path": "training/training/cfg/drone.yaml",
+      "size_bytes": 172,
+      "sha256": "a58038ec7d5a1319e1bbb1250aabe93ec530eba4519103002aa750a13b7b4717"
+    },
+    {
+      "path": "training/training/cfg/ppo.yaml",
+      "size_bytes": 903,
+      "sha256": "e9074967eb7dcb5a49d084eb60a8721f2db15af6affdd24384c6acfe507585a5"
+    },
+    {
+      "path": "training/training/cfg/sim.yaml",
+      "size_bytes": 792,
+      "sha256": "7d66c3da17bd16c71ee024cfb6d6b8c9e3fec0d78b3e5ee4fcfebe86c122ccbb"
+    },
+    {
+      "path": "training/training/cfg/train.yaml",
+      "size_bytes": 5147,
+      "sha256": "5f6314c2dd964f7cb90219f0fdfc7851b1e780e90e0c9e6050eb1c403d446754"
+    },
+    {
+      "path": "training/training/racer_rmappo/__init__.py",
+      "size_bytes": 405,
+      "sha256": "2960e2bc344aaf519054eed8ea29aed8bda8d9f68c7c521a1f619ec350245d56"
+    },
+    {
+      "path": "training/training/racer_rmappo/active_observation.py",
+      "size_bytes": 11028,
+      "sha256": "20cd24a0b88024d763200ae0d1a61cefa96c7522078d2b282430c23bc5e0b5ba"
+    },
+    {
+      "path": "training/training/racer_rmappo/batched_depth_fusion.py",
+      "size_bytes": 14548,
+      "sha256": "c72f6cc80ab6596fbc9eef5f3c335f0abfdcfe8bebb342a139374f7ff9ac0ee2"
+    },
+    {
+      "path": "training/training/racer_rmappo/batched_map_ops.py",
+      "size_bytes": 5089,
+      "sha256": "74938590d842831b0b433314db4c1408cc57690856e0354daacbe5aa71fc3acc"
+    },
+    {
+      "path": "training/training/racer_rmappo/batched_raycast_depth.py",
+      "size_bytes": 10279,
+      "sha256": "54ba872693e3a94b7e8b29ca55926747022bf5d747bd00753ed79fb593dda2b2"
+    },
+    {
+      "path": "training/training/racer_rmappo/camera_projection.py",
+      "size_bytes": 1146,
+      "sha256": "82d566935a19761cda05d88595bbd3a6f4b59c7d30fffd2c773fbd46c8f7c5a2"
+    },
+    {
+      "path": "training/training/racer_rmappo/candidate_action_replay.py",
+      "size_bytes": 8330,
+      "sha256": "2c8ad8eb75f38d06153ff6fabbff67e7ad984dcee68026f52abe1433b307f85a"
+    },
+    {
+      "path": "training/training/racer_rmappo/candidate_collector.py",
+      "size_bytes": 5966,
+      "sha256": "b1bad6b7f0fd1dfb5269cdde800b9266d76f6cf17b4d3b6979f4e93628ef7775"
+    },
+    {
+      "path": "training/training/racer_rmappo/candidate_env.py",
+      "size_bytes": 30238,
+      "sha256": "c2858c380a46b0be51d289fec6c80ade56a9a1654f4b0c52357f95a719f997c1"
+    },
+    {
+      "path": "training/training/racer_rmappo/candidate_policy.py",
+      "size_bytes": 8885,
+      "sha256": "a3012c9fd5410f4e314e2d6fb9b2d9c6c59a1e751f15c9c0da06ad56d68856fa"
+    },
+    {
+      "path": "training/training/racer_rmappo/candidate_ppo.py",
+      "size_bytes": 27808,
+      "sha256": "7284557dcb6a1a8415b28768959da323356155ada91c5b87ead7c726b53427a1"
+    },
+    {
+      "path": "training/training/racer_rmappo/candidate_sequence_diagnostic.py",
+      "size_bytes": 6323,
+      "sha256": "ffaa8b4081ccfdf875145a09d8d412dc2c37bb3f9c19f5be8b35d4b3021fda50"
+    },
+    {
+      "path": "training/training/racer_rmappo/config.py",
+      "size_bytes": 5903,
+      "sha256": "0037c3c9441653102713f8d3255386ef8b57d78e839f066fd8391332c0e20115"
+    },
+    {
+      "path": "training/training/racer_rmappo/contact_monitor.py",
+      "size_bytes": 6959,
+      "sha256": "d6776da209fd4a57dea2a185d73599df898c156a8db2fa1fef13f7d7a613debe"
+    },
+    {
+      "path": "training/training/racer_rmappo/coverage_completion.py",
+      "size_bytes": 6811,
+      "sha256": "55df37be2ea0a2b202830b998fcf6ff4e32e8b0653c904f5990a3260dc8309cd"
+    },
+    {
+      "path": "training/training/racer_rmappo/coverage_information_gain.py",
+      "size_bytes": 2271,
+      "sha256": "a98e467bdad466c359c5f05a274bdd4cce5908872d6900e3de412e375bd9af4a"
+    },
+    {
+      "path": "training/training/racer_rmappo/critic_contract.py",
+      "size_bytes": 5263,
+      "sha256": "74e97205b46f4c8d0855b3779ff2976b0b535b8e6d86b7d216b6bd98cdf18fc4"
+    },
+    {
+      "path": "training/training/racer_rmappo/curriculum_goals.py",
+      "size_bytes": 11434,
+      "sha256": "e4702d0b70faf155026ded6b96f55abc015c7f0249d1974f74d581acc573dff8"
+    },
+    {
+      "path": "training/training/racer_rmappo/d455m_sensor.py",
+      "size_bytes": 14310,
+      "sha256": "ebfb30ca4f85b76b15369028b9daad47a6f69b8d5328c5e946d391d76254116d"
+    },
+    {
+      "path": "training/training/racer_rmappo/depth_returns.py",
+      "size_bytes": 2225,
+      "sha256": "07539fe1de8b5be815f2bb14a6add5236b55da0c479700695bf466065e3bc837"
+    },
+    {
+      "path": "training/training/racer_rmappo/eval_visualization.py",
+      "size_bytes": 11359,
+      "sha256": "da6c5e4fc3182cb044d844cac189bf8208b94d872230f4b10cb46472732503d9"
+    },
+    {
+      "path": "training/training/racer_rmappo/evaluation_startup.py",
+      "size_bytes": 3099,
+      "sha256": "53c9e62f0ebd91703fc22e48f6fdeaf4958ae1bd3b7c009b98bed720659e49c4"
+    },
+    {
+      "path": "training/training/racer_rmappo/execution_feedback.py",
+      "size_bytes": 6964,
+      "sha256": "91ecff6fbd8ddcb23a8f53a66f73e6563f66b3a85b780dafe7bf56e41381b570"
+    },
+    {
+      "path": "training/training/racer_rmappo/explorable_volume.py",
+      "size_bytes": 8237,
+      "sha256": "f8f128f70c25aa4e7796ece329c9ae27d73bb0718d44e3689266047215b93c3b"
+    },
+    {
+      "path": "training/training/racer_rmappo/exploration_mapping.py",
+      "size_bytes": 22939,
+      "sha256": "72fc0636c5a05185a2761fcd33a12d52aea45a12ffef63df4cff30d04868e9ee"
+    },
+    {
+      "path": "training/training/racer_rmappo/exploration_mission.py",
+      "size_bytes": 30626,
+      "sha256": "03f2ab317aa41d2a564d199e3877223cedaa18cb3d41d9cdb1b9f8646baf520f"
+    },
+    {
+      "path": "training/training/racer_rmappo/exploration_planning.py",
+      "size_bytes": 22677,
+      "sha256": "75766f001efe78d6510a13f086e5f32da30a218df9dfd8ea050842062b4999f3"
+    },
+    {
+      "path": "training/training/racer_rmappo/exploration_reward.py",
+      "size_bytes": 3843,
+      "sha256": "928ce4c84886996069f1b77515520ef9517d6587a93492e59d6808f4a509f40b"
+    },
+    {
+      "path": "training/training/racer_rmappo/flight_model.py",
+      "size_bytes": 8854,
+      "sha256": "2af993a0819fa590bc9d8972f6e57c6f39867440e5aeaadb03dfe3fe5bf2aec4"
+    },
+    {
+      "path": "training/training/racer_rmappo/frontier_transfer_reference.py",
+      "size_bytes": 6128,
+      "sha256": "2da13ce51b5fa42407b405d9d43757e25563423efa75a3625ea2dbe78a063759"
+    },
+    {
+      "path": "training/training/racer_rmappo/goal_evaluation.py",
+      "size_bytes": 6105,
+      "sha256": "5799822f88af5336b77bc32cab32f7720e419917994fb5dc5b5defd1f7079884"
+    },
+    {
+      "path": "training/training/racer_rmappo/gpu_exploration_map.py",
+      "size_bytes": 31386,
+      "sha256": "c57bd58c85a9b1fac1d75d20f33f75e8e5645d238110153697fbbc97ba6441ae"
+    },
+    {
+      "path": "training/training/racer_rmappo/gpu_scene_clearance.py",
+      "size_bytes": 6157,
+      "sha256": "e740257c618c67a832bc40669b2dc607c749635bc020e0c91ab9631f3377b7d6"
+    },
+    {
+      "path": "training/training/racer_rmappo/independent_worlds.py",
+      "size_bytes": 5413,
+      "sha256": "7454c567746fac4e03956cb0782b10e6d87655154ae9173332565b89730d75a6"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_adapter.py",
+      "size_bytes": 2772,
+      "sha256": "956872612d2310dd62aa0c6eb1e651f45082ad5603b42e11e2f77fc86779431b"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_process_runtime.py",
+      "size_bytes": 3948,
+      "sha256": "8b4de91569758dcab117fe2b26378bda4e2bf8e233780810be567e97bfbc76ab"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_runtime.py",
+      "size_bytes": 2961,
+      "sha256": "08aa993252b96a2bb3212b3fd81dddea459dc9a6a9efc807933971857158a013"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_scenarios.py",
+      "size_bytes": 9621,
+      "sha256": "fe58e65a0d09a67c30df4757a0d450ec6d45cce0f4de3fd60134efa60897566f"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_single_backend.py",
+      "size_bytes": 31931,
+      "sha256": "ca0f7961ae69034e542887b14e2d19646176fd559ec0db25ff52fcb273509f39"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_single_env.py",
+      "size_bytes": 65821,
+      "sha256": "c7c304b3616538d8c646a97cded1fe3554d5b54b9cb8dc669aeeb5dcc451b18f"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_swarm_probe.py",
+      "size_bytes": 14456,
+      "sha256": "66e46b89c1d20d4be02660044ec2c627bfac867bca27bb3d77c572a605d962d4"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_vector_probe.py",
+      "size_bytes": 17057,
+      "sha256": "f713231e5505de2dbf8aa76f930e83f5a7d1463c8d80728147b108bd47e021b8"
+    },
+    {
+      "path": "training/training/racer_rmappo/isaac_vector_swarm_probe.py",
+      "size_bytes": 24919,
+      "sha256": "24a058d6122b55097b190616f61ba4eeebf6269c0448702c34a0c3533fdc12ea"
+    },
+    {
+      "path": "training/training/racer_rmappo/large_patch_cleanup.py",
+      "size_bytes": 15415,
+      "sha256": "ef326f042f91f5aa91ed9cefd2653f84661bb4ed8ee6c8460534af02b7b72858"
+    },
+    {
+      "path": "training/training/racer_rmappo/learned_viewpoint.py",
+      "size_bytes": 12653,
+      "sha256": "16d6bc904b89cdb73acaddc9868cdefa5cf77286163db721982f5a5d0c44a4f1"
+    },
+    {
+      "path": "training/training/racer_rmappo/lidar_map_visibility.py",
+      "size_bytes": 3489,
+      "sha256": "7fe60639665f8536a7304f6d26412aa64bdef90297ce3caa3e1e92262f4b2153"
+    },
+    {
+      "path": "training/training/racer_rmappo/map_exchange.py",
+      "size_bytes": 8574,
+      "sha256": "378ba7b8f67b8e5555778b625442c387417f6782a97701e761dcf2ab12a39242"
+    },
+    {
+      "path": "training/training/racer_rmappo/map_exchange_diagnostic.py",
+      "size_bytes": 4430,
+      "sha256": "1c41d4b31da1a44688168cf555c9cf4650df41d6344143990e944c494c2914f5"
+    },
+    {
+      "path": "training/training/racer_rmappo/mid360_contract.py",
+      "size_bytes": 9458,
+      "sha256": "688229376064d3dec9fc3c122f010f0afbeb197127a8a7f5691cdae33a1bfecd"
+    },
+    {
+      "path": "training/training/racer_rmappo/mid360_sensor.py",
+      "size_bytes": 16942,
+      "sha256": "03b5dd8c7d052bf4e4d83cacc77abbc861b497e287fb6fb0e32e2087325fc428"
+    },
+    {
+      "path": "training/training/racer_rmappo/model.py",
+      "size_bytes": 15547,
+      "sha256": "c20664fa2e178e957a913999bfa0dfb7be307c365fec35ac0d5f2ab84b0de3fa"
+    },
+    {
+      "path": "training/training/racer_rmappo/multimodal_lidar.py",
+      "size_bytes": 2399,
+      "sha256": "903fa76a8fc2efc944a3366bddf9418e192c1333390b97a71012d26b74d0ed50"
+    },
+    {
+      "path": "training/training/racer_rmappo/native_trajectory.py",
+      "size_bytes": 25044,
+      "sha256": "9fbe93bc422c3d74519e7e867cd6bbbbfed64ea9e4d4647595798978124054ea"
+    },
+    {
+      "path": "training/training/racer_rmappo/observation_attempt.py",
+      "size_bytes": 1847,
+      "sha256": "123d803947257d01b53f9c4e1c39bfc1b96d4d544ec707639632347dd33ab67b"
+    },
+    {
+      "path": "training/training/racer_rmappo/observation_memory.py",
+      "size_bytes": 4195,
+      "sha256": "40d0c1e00f13f14c560364aafee1320df3a2c3b4023b743acd91159a4364b871"
+    },
+    {
+      "path": "training/training/racer_rmappo/observed_viewpoint_reference.py",
+      "size_bytes": 37769,
+      "sha256": "819518db95c1ad4fffa399f045367d0b7108772e980a421344dccd12538b8369"
+    },
+    {
+      "path": "training/training/racer_rmappo/observed_viewpoint_reference_v3.py",
+      "size_bytes": 7030,
+      "sha256": "5491ffc94d31f92f8a0b802c3c6c32de593a76fb0c2a976f8f115c6b02a374a6"
+    },
+    {
+      "path": "training/training/racer_rmappo/observed_viewpoint_teacher.py",
+      "size_bytes": 25898,
+      "sha256": "78d6a7ff7e23705667c5fc5f77993785c3316e987a3bd54eafb5deb997d346e4"
+    },
+    {
+      "path": "training/training/racer_rmappo/outcome_env.py",
+      "size_bytes": 10962,
+      "sha256": "b235fa3fcb8929b301c820ad6c6c75336c5acabe1a8f45d6ec1fd1e8fa338d11"
+    },
+    {
+      "path": "training/training/racer_rmappo/outcome_policy.py",
+      "size_bytes": 2425,
+      "sha256": "e3e1c76e07c06bde0301b1c4183aeee89c34299f95db1186e724c723215243c6"
+    },
+    {
+      "path": "training/training/racer_rmappo/outdoor_curriculum.py",
+      "size_bytes": 5959,
+      "sha256": "8c0e1cc4dba39f2f2d0d0524a5eadcf78165730298a81b4be727ee222bdbff07"
+    },
+    {
+      "path": "training/training/racer_rmappo/panoramic_observation.py",
+      "size_bytes": 6140,
+      "sha256": "6ed27edd9409303f435def2fa3b004b04bdb14217bd86e9b4e8844fdb6fe75dc"
+    },
+    {
+      "path": "training/training/racer_rmappo/pedestrian_contract.py",
+      "size_bytes": 2370,
+      "sha256": "6633e9fbf97a6ef3ef19023c63a67f1f11853a8b9ea67bcec72b5e63baa6bc94"
+    },
+    {
+      "path": "training/training/racer_rmappo/pedestrian_perception.py",
+      "size_bytes": 12913,
+      "sha256": "7bc000d8062abd35fcb71ba8083b5578d8f738d7f3f76e3702b6de449ff84f2c"
+    },
+    {
+      "path": "training/training/racer_rmappo/pedestrian_scene.py",
+      "size_bytes": 7486,
+      "sha256": "739b081493b6b203ca38a64827a48299bf93a6e2e3da1bcadcb2493d782ada89"
+    },
+    {
+      "path": "training/training/racer_rmappo/peer_communication.py",
+      "size_bytes": 7222,
+      "sha256": "8d6ed41b0b5e917b6bd91e7e97b3fd77e22fb6b1f58e889737e804f63bc293bd"
+    },
+    {
+      "path": "training/training/racer_rmappo/physics_timing.py",
+      "size_bytes": 2722,
+      "sha256": "aa91e645b3dc67e05968182ef0e666c8b1a3d07dae4f849262951ca205affc8b"
+    },
+    {
+      "path": "training/training/racer_rmappo/planned_scene_layout.py",
+      "size_bytes": 8835,
+      "sha256": "4203fce736951fed0818cadf4e690e2bd964228110722e8c8cbdc361a5ee326d"
+    },
+    {
+      "path": "training/training/racer_rmappo/planning_faults.py",
+      "size_bytes": 4681,
+      "sha256": "9aeecdfac1005657bc6270c757dd8828b8345260bef734dcf5b7cfebf54abd07"
+    },
+    {
+      "path": "training/training/racer_rmappo/policy_contract.py",
+      "size_bytes": 1216,
+      "sha256": "3d1f93e17c6969a94a59dd6993a8782ef5fd24da1947e682af647c956610d250"
+    },
+    {
+      "path": "training/training/racer_rmappo/privileged_exploration_critic.py",
+      "size_bytes": 3424,
+      "sha256": "8c9eae3350047cafecb04a520ed70e1dcc092bdfe650ca80266f565e60515cbc"
+    },
+    {
+      "path": "training/training/racer_rmappo/region_benchmark.py",
+      "size_bytes": 15422,
+      "sha256": "4fab0798b74b6d982ab3f27d73e3ad93980c2302735833421a8d6bbefbfe71a9"
+    },
+    {
+      "path": "training/training/racer_rmappo/region_env.py",
+      "size_bytes": 6559,
+      "sha256": "f1e02c9aef1f47db4bfbf7b4316171953dfebe99a21e70d7db162c9d9d003322"
+    },
+    {
+      "path": "training/training/racer_rmappo/region_policy.py",
+      "size_bytes": 3928,
+      "sha256": "55956ca41531d933f4b7edc7cfa03b7b84aea8ba83ae9767889ce9945cfb6520"
+    },
+    {
+      "path": "training/training/racer_rmappo/region_tasks.py",
+      "size_bytes": 6623,
+      "sha256": "35e0292c7f896146e1feaf091ed33bcb8e9ef2219dd67d0ad8da938c94e2de0c"
+    },
+    {
+      "path": "training/training/racer_rmappo/residual_views.py",
+      "size_bytes": 6482,
+      "sha256": "95c9f5aafd647cf92174c3850c97205077bea47b2063ecbf0665d3a3931f9786"
+    },
+    {
+      "path": "training/training/racer_rmappo/reward.py",
+      "size_bytes": 6237,
+      "sha256": "fb8577fbc6ece54e0906b8a20cd19ff4be1e95d3f082e10ac2e818bbb1c9651e"
+    },
+    {
+      "path": "training/training/racer_rmappo/reward_scale_diagnostic.py",
+      "size_bytes": 978,
+      "sha256": "0571c935d79ead9df1d2aa01081b0ca4b821495bd4764863b039cde39cef7051"
+    },
+    {
+      "path": "training/training/racer_rmappo/rollout_evidence.py",
+      "size_bytes": 5172,
+      "sha256": "c28555bfdcb601c58fa9ddfcec3e84af5a10d321643b018c78074258dde326ce"
+    },
+    {
+      "path": "training/training/racer_rmappo/rule_goals.py",
+      "size_bytes": 5760,
+      "sha256": "bc9bc678eb1d041cc01edc586011ae8d99ed6a56c69fca15e45364db1470b798"
+    },
+    {
+      "path": "training/training/racer_rmappo/rule_guidance.py",
+      "size_bytes": 2478,
+      "sha256": "2c916c49879536f2dd467d41a90754f266b563f90f8cb2af8d624c7c0f87095a"
+    },
+    {
+      "path": "training/training/racer_rmappo/rule_navigation.py",
+      "size_bytes": 4684,
+      "sha256": "f709aea317d01862bf428bd913a2bd3f512fa832ac771ab2e2e490141e88fff0"
+    },
+    {
+      "path": "training/training/racer_rmappo/scaling_selection.py",
+      "size_bytes": 7507,
+      "sha256": "58a99d92cf6e9df620ee77fdc9101887a2fa0c21ddc87db1d47c0d644c78a3f4"
+    },
+    {
+      "path": "training/training/racer_rmappo/scan_curriculum.py",
+      "size_bytes": 6482,
+      "sha256": "a808c7894ac7f749d2a704221d1a96cdcb10682fdfc1983f3152ec2722ceaea1"
+    },
+    {
+      "path": "training/training/racer_rmappo/scene_clearance.py",
+      "size_bytes": 2699,
+      "sha256": "adfed56a75af3d6b16a2df815b5d514a598ca24bf15b51b99c7edf7704fb1e1e"
+    },
+    {
+      "path": "training/training/racer_rmappo/shared_depth.py",
+      "size_bytes": 3309,
+      "sha256": "6a4cb8544e5498a3155eb6aa178db6927a305095bccd8e50b97c400a3676ccb6"
+    },
+    {
+      "path": "training/training/racer_rmappo/smoke_env.py",
+      "size_bytes": 42069,
+      "sha256": "2999bb7c0d4f7ba5bdbb4e98ca76d2e61323c25be7bc05d337e555d539ca068e"
+    },
+    {
+      "path": "training/training/racer_rmappo/storage.py",
+      "size_bytes": 2869,
+      "sha256": "43b91f12b420cc8e135f001ed0865858da4dd2d515a86633b3539e4330f8f5e2"
+    },
+    {
+      "path": "training/training/racer_rmappo/student_pose_teacher.py",
+      "size_bytes": 5923,
+      "sha256": "54e17bd558f66ca768a483e34d0865a61b2933c2d311a554bde86dcd53ee1ff8"
+    },
+    {
+      "path": "training/training/racer_rmappo/student_viewpoint_backend.py",
+      "size_bytes": 6913,
+      "sha256": "d8fffec19448cc285a676c83788efc3f6f3c74376b20cedce1e70140e3806d76"
+    },
+    {
+      "path": "training/training/racer_rmappo/student_viewpoint_policy.py",
+      "size_bytes": 8863,
+      "sha256": "2b70734fbc6930a81fa66f18648586d8435b33f67f30e2a4b61a07613b2eab16"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/LICENSE",
+      "size_bytes": 1087,
+      "sha256": "5b7ed6fd7d4d8d00e99ca3d29e9000ff15ba2bc3c4815aa4157ec8bbeaf618c2"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/SOURCE.json",
+      "size_bytes": 3189,
+      "sha256": "5a650f9eadd46fa61f8962108131a3d9332f054b0d44b86486292c10f7043f8a"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/__init__.py",
+      "size_bytes": 76,
+      "sha256": "b543292cf42b9359e923c99f4673d168b3834ce2e9970df5eb4c734ee9b25316"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/isaac_model.py",
+      "size_bytes": 5723,
+      "sha256": "bf4e7eea800e45d6adf0821f799b75bedb0a6dd3e4236810b8b257a43f6b0fe3"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/parameters.yaml",
+      "size_bytes": 2035,
+      "sha256": "b7aa590e1801b74bbe5a454c9e444a4bacaeaabd3cda1e44eb610794e7bf3de8"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/px4_velocity_controller.py",
+      "size_bytes": 17479,
+      "sha256": "d3cad92982650cf68a32a92c893af09f5ce76aa848678db9b9387a43eb4c8a37"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/px4_velocity_controller_su17.yaml",
+      "size_bytes": 555,
+      "sha256": "cdd279edf8d664534d51feca6cc224b1bf190ed360ee6f88643cbc45996adbd2"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/rotor_group.py",
+      "size_bytes": 6966,
+      "sha256": "2b579fa86ef74cc9cc07a7c95b92a88fce0d0cfff133ff49ed08af9563ea5db4"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/tensor_math.py",
+      "size_bytes": 1731,
+      "sha256": "333c412c94ea2b7a7a726241f03006aa207f2e91da4a0aa5b791d8e39c2c982d"
+    },
+    {
+      "path": "training/training/racer_rmappo/su17/velocity_pid.py",
+      "size_bytes": 15765,
+      "sha256": "d9f8e986a8db5eafbdb64737ad44da113a7a943e680860d826c5615776c2ee2d"
+    },
+    {
+      "path": "training/training/racer_rmappo/survivor_evaluation.py",
+      "size_bytes": 5654,
+      "sha256": "f14cfe881097b39d4d65eee389cbe18c6286d1e6d0a7e1b14b59c1df39fc579f"
+    },
+    {
+      "path": "training/training/racer_rmappo/task_completion.py",
+      "size_bytes": 8076,
+      "sha256": "99bf6136ac4f5eb7f35b21bdd133ada4a584913d5c9d892e77eb4da65ae49e0e"
+    },
+    {
+      "path": "training/training/racer_rmappo/task_navigation.py",
+      "size_bytes": 12915,
+      "sha256": "85b8254f578fa5c57e0d5dbce694b1f68dbd3d3b1320b5cb9e85059ff3db0ec9"
+    },
+    {
+      "path": "training/training/racer_rmappo/task_potential.py",
+      "size_bytes": 2252,
+      "sha256": "00b1ba009a31a3ab6a4c76c05a885b2e0a6e09af052609fe3120e68aa58002f1"
+    },
+    {
+      "path": "training/training/racer_rmappo/trainer.py",
+      "size_bytes": 29634,
+      "sha256": "e219da2e62bc36034ac8d2038da9fcbc97e73e5bf693bad70dfc9f7355578e14"
+    },
+    {
+      "path": "training/training/racer_rmappo/vector_candidate.py",
+      "size_bytes": 5788,
+      "sha256": "1c70de09f7b0a3cc34cbe08a284d1606112a92ac6a34923156e2d2abf1257807"
+    },
+    {
+      "path": "training/training/racer_rmappo/vector_checkpoint.py",
+      "size_bytes": 16780,
+      "sha256": "1c5f38f2f6f635178668c2227d57e078fef61a5768ca0212cc970982e1dbedeb"
+    },
+    {
+      "path": "training/training/racer_rmappo/vector_episode.py",
+      "size_bytes": 2529,
+      "sha256": "d83199c30503d5b51500c067be512a9910ba0fe7c007da6364a3d58643b55ce9"
+    },
+    {
+      "path": "training/training/racer_rmappo/vector_training_distribution.py",
+      "size_bytes": 7477,
+      "sha256": "87fa83751ce0fde2fa9bba0ffbd56768eb3d1699651e29b4a4c69b3bf1d3e866"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_agent_metrics.py",
+      "size_bytes": 2257,
+      "sha256": "19b03b08b46b756ce39aa4c88ec7034069f54058f93d5778c0082a2b0e401893"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_coverage_diagnostics.py",
+      "size_bytes": 16788,
+      "sha256": "4de2503110077288f6dbdcef3cd81f6ca7f6a70ca9a5cd53fb93eee6ddbb6084"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_evaluation_pause.py",
+      "size_bytes": 6748,
+      "sha256": "42fa27c0444546c61a16166d9d5bf5a58698d9f558f2356e824a660ffb7adca2"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_exploration_contract.py",
+      "size_bytes": 23041,
+      "sha256": "8d30692d390cfb430aaf6fab629e9605450f44544a56f1c74008ca3d401aa7bc"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_exploration_model.py",
+      "size_bytes": 13804,
+      "sha256": "cc22104570572e8a3bcf8ec4aa31394bf301fcadf3d168b0b8ab43d79d722b71"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_exploration_reward.py",
+      "size_bytes": 21450,
+      "sha256": "bcf71916a81b802d52605715fa9bb3cafb17810518d5a3b16499b18dc15f0c2f"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_imitation.py",
+      "size_bytes": 2974,
+      "sha256": "44c8edb0e9932f2f629c3244c7f66cffc4f4cf16ff9fb3cea59392bd50ea205c"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_isaac_backend.py",
+      "size_bytes": 45850,
+      "sha256": "10a83c10c9476079e55d4e220974fcb594f2efff1688cae6b36f389f0bfdd4e4"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_long_run.py",
+      "size_bytes": 8351,
+      "sha256": "ae9909463950c668c43f90f185e66d2880e6927567e2e53756f403ac14dc233a"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_observation.py",
+      "size_bytes": 17126,
+      "sha256": "80305a3295244e8f1b28613825b99a70b1958d07e0b6e6648f6a31c377d96411"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_ppo.py",
+      "size_bytes": 38951,
+      "sha256": "cabc5a56a06e0b1976b3b3b5fd4597db77025620cb2460e20288d295adb98ba9"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_reference.py",
+      "size_bytes": 1735,
+      "sha256": "a0bdb354c1dae36c677cb8bb18001e4c1cc291986f9d83dba197b02b66edaadc"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_stability_gate.py",
+      "size_bytes": 5608,
+      "sha256": "8bbc9b2b9af50eb4ead213c25e4a6ed407fa1870c59c133895d2bea05cb56e8f"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_timing.py",
+      "size_bytes": 1906,
+      "sha256": "39ddc2b8a14958c3f370c579459ff8ade1928da39217d3a57c50857e1a69a880"
+    },
+    {
+      "path": "training/training/racer_rmappo/velocity_training_diagnostics.py",
+      "size_bytes": 10643,
+      "sha256": "e32fb24e33d271925631ecccb8eb4d4bdf6e483c39c7bb39e307d0d8d920f390"
+    },
+    {
+      "path": "training/training/racer_rmappo/view_retry.py",
+      "size_bytes": 5494,
+      "sha256": "5ad68b22e8e56037a58ed31fd9fd74f0aeda61b2257cf4762e0e7e71b196c37a"
+    },
+    {
+      "path": "training/training/racer_rmappo/viewpoint_diagnostic.py",
+      "size_bytes": 8642,
+      "sha256": "90e10befba4c80ccd644d4a832032f64c3f761df625ea0413e047e7979b9c729"
+    },
+    {
+      "path": "training/training/racer_rmappo/warp_raycast_runtime.py",
+      "size_bytes": 2454,
+      "sha256": "9eb170c29750cdc33a84ec4dcc6c5067ec2d601bc628b623f25a9319385a130e"
+    },
+    {
+      "path": "training/training/scripts/analyze_c1b_duration_probe.py",
+      "size_bytes": 16500,
+      "sha256": "41f007693e6e6c55c8e263eb04e6047e1e2c1ea42a583969e0723d1f7be2a527"
+    },
+    {
+      "path": "training/training/scripts/analyze_c1b_panorama_probe.py",
+      "size_bytes": 8062,
+      "sha256": "6b0326c77b76ae62f9e4aa86b49908969adcbfa8e080c580433ca8c83ebddd3d"
+    },
+    {
+      "path": "training/training/scripts/analyze_candidate_evaluation_tail.py",
+      "size_bytes": 7215,
+      "sha256": "7789a99f75577cd366b1b03e416b9c3593a4c99eea7f1e20294b37caf3d2db2b"
+    },
+    {
+      "path": "training/training/scripts/analyze_candidate_learning_plateau.py",
+      "size_bytes": 4505,
+      "sha256": "29d7a1f56298a9efb0ad4ca1c77cf261c34cad51f674b7aab3487836eeb9cd4d"
+    },
+    {
+      "path": "training/training/scripts/analyze_candidate_wait.py",
+      "size_bytes": 2423,
+      "sha256": "0481dee013f31400d9623085581bc01d59886cfc9152bf5b8bc0ede344604892"
+    },
+    {
+      "path": "training/training/scripts/analyze_cardinal_policy_drift.py",
+      "size_bytes": 9067,
+      "sha256": "aa01ee681280fca37103244b5383982a5403134346b4a6856321b072e842c0ef"
+    },
+    {
+      "path": "training/training/scripts/analyze_corridor_gate.py",
+      "size_bytes": 11445,
+      "sha256": "671f33e2131926747e9859321c2c9924c511e49568bcd8fe7d983b761f1f9b91"
+    },
+    {
+      "path": "training/training/scripts/analyze_corridor_sensor_probe.py",
+      "size_bytes": 5494,
+      "sha256": "ec45937131df204429cfa4428a305753c9a593b2e30bb77120d54dc2f55102cd"
+    },
+    {
+      "path": "training/training/scripts/analyze_exploration_mission.py",
+      "size_bytes": 2785,
+      "sha256": "6b8648239f4d2fb4a86256f3ba4b8f6e6672f2afeb90c92046a7fb07d1e68468"
+    },
+    {
+      "path": "training/training/scripts/analyze_feedback_ablation.py",
+      "size_bytes": 6240,
+      "sha256": "cabb4eebafef7d8fa94cf549123b2fb8c15d5d1712186c0a61995755f7ea7f52"
+    },
+    {
+      "path": "training/training/scripts/analyze_observed_clearance.py",
+      "size_bytes": 5149,
+      "sha256": "7bf9573e2d3a92adbf695fa64ccb4ba93e767a5ae0b57380031b4f300c45c248"
+    },
+    {
+      "path": "training/training/scripts/analyze_region_comparison.py",
+      "size_bytes": 11506,
+      "sha256": "bbc66ae805f1ddde2da90dd13b744287268c254d1fb4b2f7398217e0a9be191b"
+    },
+    {
+      "path": "training/training/scripts/analyze_reward_pair.py",
+      "size_bytes": 7250,
+      "sha256": "c9541a344a06bda031015e11ace13a62e2d2c02a021b02c730ed7c2ed1bd4620"
+    },
+    {
+      "path": "training/training/scripts/analyze_short_course.py",
+      "size_bytes": 4914,
+      "sha256": "01f86831b6a236cb27e1db4ea3e6794f4d8185b5afe93c43aff421e67be9b16f"
+    },
+    {
+      "path": "training/training/scripts/assets/legacy_sixteen_agent_viewer.html",
+      "size_bytes": 12962,
+      "sha256": "93163768a9dcf3ec567765e845ffe0940aa0d3d6918a75ad8bd08cab0fd22895"
+    },
+    {
+      "path": "training/training/scripts/assets/velocity_evaluation_viewer.html",
+      "size_bytes": 45413,
+      "sha256": "b23028866ebcff72c160b419c80485eaf21f7d746a3ea045b5e0afb0e6265301"
+    },
+    {
+      "path": "training/training/scripts/audit_candidate_access.py",
+      "size_bytes": 5455,
+      "sha256": "5ea6a7c8b66b973be759e300a560781bb7f056580bdbc19ee41749cab934ce11"
+    },
+    {
+      "path": "training/training/scripts/audit_candidate_evaluation.py",
+      "size_bytes": 7165,
+      "sha256": "9487f96a0457a9ab246ddc3e4d2f747920856dfe8907da17860d795457962b34"
+    },
+    {
+      "path": "training/training/scripts/audit_candidate_ppo_run.py",
+      "size_bytes": 9890,
+      "sha256": "519f828d41b6b69b5a00c324f6b500d4b7d9daedc64b8be9f9e8e96b9d06ff57"
+    },
+    {
+      "path": "training/training/scripts/audit_central_launch_layout.py",
+      "size_bytes": 3415,
+      "sha256": "8c5e59d19d113b1df1349370156d8de13a1f969537f1c16a825dce73385b3d0f"
+    },
+    {
+      "path": "training/training/scripts/audit_clearance_observability.py",
+      "size_bytes": 3798,
+      "sha256": "6964f80b2cb8ef43fa18b5a70ad908448a7b93bccb247ddd48f2b999e589c9d1"
+    },
+    {
+      "path": "training/training/scripts/audit_curriculum_progress.py",
+      "size_bytes": 10872,
+      "sha256": "504f29f075b900ee0a03b9d44151cdb07ae8b1aec64458e2a78d4f157d92b650"
+    },
+    {
+      "path": "training/training/scripts/audit_depth_resolution.py",
+      "size_bytes": 3220,
+      "sha256": "6d02b6b36e8ab85ed85d018f478112f64540ddb95b324f170fdbe6f0ea414fd0"
+    },
+    {
+      "path": "training/training/scripts/audit_depth_scene_geometry.py",
+      "size_bytes": 7229,
+      "sha256": "a2c0dd95a414501f678b224172b72ee6a50745e0cabee31bca187ad546789fff"
+    },
+    {
+      "path": "training/training/scripts/audit_epoch_clearance_recovery.py",
+      "size_bytes": 5867,
+      "sha256": "14c132752b36146c17e509320f77d620a9027a6a683032a577a1af64cc54f110"
+    },
+    {
+      "path": "training/training/scripts/audit_execution_feedback.py",
+      "size_bytes": 13840,
+      "sha256": "867975cc0287ab094758dba60772c6811ab70f1852c03bdb46168aeffe35fcf2"
+    },
+    {
+      "path": "training/training/scripts/audit_isaac_depth_evidence.py",
+      "size_bytes": 8399,
+      "sha256": "075695e16b505eb7034a651638cb2a123cecb76b9ba2d5a940cc9d0848858c93"
+    },
+    {
+      "path": "training/training/scripts/audit_isaac_map_exchange.py",
+      "size_bytes": 8194,
+      "sha256": "c474fb207766daa87a87ec96b2bd36f7839734fc1eb3f687d04598351f24c8b6"
+    },
+    {
+      "path": "training/training/scripts/audit_isaac_shared_depth.py",
+      "size_bytes": 10316,
+      "sha256": "58defd7a34b10fd0dcfbda9c38dfc6611446aead832dd4e39c541ca42895404f"
+    },
+    {
+      "path": "training/training/scripts/audit_isaac_shared_swarm.py",
+      "size_bytes": 9130,
+      "sha256": "c9f609bde90b6a597a3cd63f7ed2177b24e469ec3c9fb9a21af7f927836a4cba"
+    },
+    {
+      "path": "training/training/scripts/audit_measured_reward.py",
+      "size_bytes": 14251,
+      "sha256": "9ee1316a7bf144e2b7be4d4b59622a4ca102d29055c5694aa0d34cbb33c30001"
+    },
+    {
+      "path": "training/training/scripts/audit_new_cell_execution.py",
+      "size_bytes": 4055,
+      "sha256": "0b1d1f2d8867d3c0165725e58e3cde2832ba112a4a12de1549cc5cfd8de1e897"
+    },
+    {
+      "path": "training/training/scripts/audit_observation_outcomes.py",
+      "size_bytes": 3725,
+      "sha256": "8d3434b2af5092b3aad9e2c0e7b952e349d347da0bb9322ae928d8c65ca8513a"
+    },
+    {
+      "path": "training/training/scripts/audit_parallel_candidate_run.py",
+      "size_bytes": 14490,
+      "sha256": "4fd96dd5bc1004ad1ac45a52deadd8addf85f65dd62b9be4a569a226386bcc82"
+    },
+    {
+      "path": "training/training/scripts/audit_redundant_task_views.py",
+      "size_bytes": 3118,
+      "sha256": "176b60370cb33c033df01925e8f889c3fdd03f80457bba16ee43f5db5cde4067"
+    },
+    {
+      "path": "training/training/scripts/audit_reference_bounds.py",
+      "size_bytes": 1276,
+      "sha256": "274605ef85d03360189a323f6045d1c7ff384c607a52443a2bd79d8e908c94d9"
+    },
+    {
+      "path": "training/training/scripts/audit_region_goal_information.py",
+      "size_bytes": 2669,
+      "sha256": "c015250c91e864cf5f9592bbae6654d73846540f30eb7ccfc8b41ee421218a16"
+    },
+    {
+      "path": "training/training/scripts/audit_region_horizontal_views.py",
+      "size_bytes": 5192,
+      "sha256": "2819799e043f9fada465e61349f444b016951849439e09dc5a5df20c9d858e69"
+    },
+    {
+      "path": "training/training/scripts/audit_resume_boundary.py",
+      "size_bytes": 2545,
+      "sha256": "8208d45291f4dfacab228452220b6447be53a4ae8711393af55d0322c2a2d3f4"
+    },
+    {
+      "path": "training/training/scripts/audit_support_directions.py",
+      "size_bytes": 3494,
+      "sha256": "6f4840ff5e9ddaed4b5eeec90194b7aec83b6dde89f5b2c8a97308644500e7f1"
+    },
+    {
+      "path": "training/training/scripts/audit_task_candidate_coverage.py",
+      "size_bytes": 4185,
+      "sha256": "28db410a2d62161a6f83b4efe6b3026e1f4ba5ebd058542c7ee97db262d08999"
+    },
+    {
+      "path": "training/training/scripts/audit_task_classification_stability.py",
+      "size_bytes": 5677,
+      "sha256": "91a25aafc544396b90dc2192cfcee4f1ebd38393d0c51ccd802d6c5c76cdb0ec"
+    },
+    {
+      "path": "training/training/scripts/audit_task_completion.py",
+      "size_bytes": 9930,
+      "sha256": "fc4bfc78f933febe8fa88b03d042e448ecd445389cfbb9bd61f5a7baa1def609"
+    },
+    {
+      "path": "training/training/scripts/audit_task_navigation.py",
+      "size_bytes": 6869,
+      "sha256": "db438f2006167e42b86cbf5930352d6a2ef1409fe352bf18e976d2bc6b5b6fe6"
+    },
+    {
+      "path": "training/training/scripts/audit_vector_candidate_ppo.py",
+      "size_bytes": 26347,
+      "sha256": "51f4af539bfd132195785af0850e38ea6e8f1d1c2af3b828def87d0d5ad1a20e"
+    },
+    {
+      "path": "training/training/scripts/audit_vector_saved_prefix.py",
+      "size_bytes": 6886,
+      "sha256": "e67eb400c0d25800fe279b36d0d0302b57ebb83f9916457ed5382251c41e7f2f"
+    },
+    {
+      "path": "training/training/scripts/audit_view_retry.py",
+      "size_bytes": 7223,
+      "sha256": "33eadafac8374a087a4e43c48e8fb88752cd3c7b1bb905d591503683f6c3f7de"
+    },
+    {
+      "path": "training/training/scripts/audit_viewpoint_support.py",
+      "size_bytes": 3057,
+      "sha256": "b62ae088122f8d07f3e0006f5f6cfcae991ce896235e8e0ce0a8d678f7a2c1b7"
+    },
+    {
+      "path": "training/training/scripts/audit_whole_voxel_routes.py",
+      "size_bytes": 4111,
+      "sha256": "a5f441362372793801de4539f417ea5a2ee892d8ec4991cc6f0f99d5a22cf1af"
+    },
+    {
+      "path": "training/training/scripts/benchmark_candidate_workers.py",
+      "size_bytes": 6489,
+      "sha256": "75fb9c59f6d9f514d3050aa45c289d42cbbd850cb426ebf1eedabc85a9e49d95"
+    },
+    {
+      "path": "training/training/scripts/benchmark_exploration_frontend.py",
+      "size_bytes": 2597,
+      "sha256": "96e902557ac1b5ec608a6cc4c79c2facc12ddd402cbd64522ab4e5cdbdb8f111"
+    },
+    {
+      "path": "training/training/scripts/benchmark_isaac_vector_probe.py",
+      "size_bytes": 8959,
+      "sha256": "43ddfb68af7d70b35f623c6123499326f638cd3b7e29b3dc7599c3e7e1ce0e63"
+    },
+    {
+      "path": "training/training/scripts/benchmark_velocity_swarm_scaling.py",
+      "size_bytes": 20246,
+      "sha256": "107d2539fd36458094c83d877d96acd9977c09f363c9d652e593fe87178e5ab4"
+    },
+    {
+      "path": "training/training/scripts/build_legacy_sixteen_agent_viewer.py",
+      "size_bytes": 2947,
+      "sha256": "ce5d9df6f54de6c19309e18d6fde495203aaf0a87b37a2d3ff7a34320d2a070a"
+    },
+    {
+      "path": "training/training/scripts/build_velocity_evaluation_viewer.py",
+      "size_bytes": 12946,
+      "sha256": "9d88ea5596f37076fca4ab9322d3521fbca6ddd2a91eb1e94d94c44fe17450e3"
+    },
+    {
+      "path": "training/training/scripts/candidate_validation_suite.py",
+      "size_bytes": 3893,
+      "sha256": "599d08a695c9add0a2e65bd5be674b5a134096ae1c32ef4505949c99bd4f518e"
+    },
+    {
+      "path": "training/training/scripts/check_ros_training_config.py",
+      "size_bytes": 8691,
+      "sha256": "70834554f90920bdceaf21c2338ebf927e3927c6e71ef459f39c9a00ed885d8a"
+    },
+    {
+      "path": "training/training/scripts/check_student_viewpoint_runtime.py",
+      "size_bytes": 10456,
+      "sha256": "10f9e0dc33f41cefbfa41fa37d4517414ec1fe67133cb368edacf58089e3b1b4"
+    },
+    {
+      "path": "training/training/scripts/check_survivor_retirement.py",
+      "size_bytes": 5857,
+      "sha256": "b70403dc1e1825bfd20ce58eb3e3afe50a6d49d6e686f8085e77f1d794ccfc73"
+    },
+    {
+      "path": "training/training/scripts/check_velocity_evaluation_startup.py",
+      "size_bytes": 6649,
+      "sha256": "f2d6f705d21452529d6747963a79dc9b96df6ae3892854d647a8f9ecc94b6422"
+    },
+    {
+      "path": "training/training/scripts/check_velocity_frontier_runtime.py",
+      "size_bytes": 6594,
+      "sha256": "8a16ef68ae1093f9cc26491ad83dbaba39d6bc77b6dcdf0e99b7cc183760902b"
+    },
+    {
+      "path": "training/training/scripts/compare_candidate_checkpoints.py",
+      "size_bytes": 7694,
+      "sha256": "120920e5b04fe07b43d77e6635f7ca84dc1f1055fda4b917b66d277d68b7d5b5"
+    },
+    {
+      "path": "training/training/scripts/compare_forest_missions.py",
+      "size_bytes": 3366,
+      "sha256": "70aabfc25fbe8161e86c255bad35c5312b35384340d5455647def282bd66440f"
+    },
+    {
+      "path": "training/training/scripts/compare_region_selectors.py",
+      "size_bytes": 3944,
+      "sha256": "1bdb7a525459fb5d5696d494482cedc30cb299da70eb48ebbb2b12c04dce8f10"
+    },
+    {
+      "path": "training/training/scripts/compare_su17_yaw_control.py",
+      "size_bytes": 4272,
+      "sha256": "c7e56b9c57bc4bf235d10513be0cb799a78c90dd77f15387e7a522b43c9fec05"
+    },
+    {
+      "path": "training/training/scripts/compare_vector_runtime.py",
+      "size_bytes": 2114,
+      "sha256": "3373507a045d49c9b6d2c26d28582adbd51968d6807222608129c29718236b81"
+    },
+    {
+      "path": "training/training/scripts/compare_velocity_durations.py",
+      "size_bytes": 4544,
+      "sha256": "b0cddb4c50616cce47bd167f58c885278c4300f05989aecd02f6c77ab5616bfa"
+    },
+    {
+      "path": "training/training/scripts/complete_residual_layout_review.py",
+      "size_bytes": 7832,
+      "sha256": "eac49d53bf4418d348d2447649efeeb8186f6cc9e4a3ba4826e0e0c5d3ee060e"
+    },
+    {
+      "path": "training/training/scripts/demonstration_buffer.py",
+      "size_bytes": 7193,
+      "sha256": "5050fbc5e316f5679c3bd0b838ceb8a3335be276ba6ef27c4f56dc642a1d488c"
+    },
+    {
+      "path": "training/training/scripts/diagnose_c1b_depth_support.py",
+      "size_bytes": 4121,
+      "sha256": "0736252baa7c117443418098f47fdfefa8e66f3ec5c489d4083e7492038ca4eb"
+    },
+    {
+      "path": "training/training/scripts/diagnose_endpoint_wait.py",
+      "size_bytes": 6998,
+      "sha256": "65737257350a16d3b2d55852d570bfba5abf7dc994721b11daffd194ba09953d"
+    },
+    {
+      "path": "training/training/scripts/diagnose_flight_boundary.py",
+      "size_bytes": 7840,
+      "sha256": "48c2d7ded8525b9607e5b19a22e06e572f628cc82d10a1e5a39818c7f6a618e8"
+    },
+    {
+      "path": "training/training/scripts/diagnose_ground_fusion_shadow.py",
+      "size_bytes": 6806,
+      "sha256": "0da212d294fe165aa2075d4e6fef9f82f454f331370737f3b9fa0cba1d0eb9f1"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_backend.py",
+      "size_bytes": 5453,
+      "sha256": "cae6832c9f1cd749d0a243cfcb3848c36f15fef72a322573159ce66d60298b53"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_depth_returns.py",
+      "size_bytes": 6896,
+      "sha256": "e204cc6ad28e94b76c477da165e4778fd92cf612aa7a4064e595acbc31f24a8d"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_exploration.py",
+      "size_bytes": 12688,
+      "sha256": "cda5b28a2b7f3cf16fd9a90f2818c94dde5609bee5ed955351b788ba07197abf"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_native_planner.py",
+      "size_bytes": 29959,
+      "sha256": "84b8b5f4736560a1b903fa444fd464695a28805e1e4ce308033d9f57956e7170"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_navigation_backend.py",
+      "size_bytes": 10358,
+      "sha256": "0fbad550777caea13fc88356d30dfc419addf23119933dc046643e8b7d2600ff"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_navigation_lifecycle.py",
+      "size_bytes": 21198,
+      "sha256": "84380b1fbb2e3280d5a808414a3a1f58f35fe29b176e55b65d19be3c245d9d64"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_shared_depth.py",
+      "size_bytes": 11789,
+      "sha256": "23d4a964eb80f1e632e8a6f8a98c31b4f06c18dcf5b022ff79797a74766d5c7e"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_shared_swarm.py",
+      "size_bytes": 11767,
+      "sha256": "f3f9a5b4865bf4a5051cc723312a76ec400724fa42ab691cb135c594a0684507"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_timing.py",
+      "size_bytes": 9056,
+      "sha256": "52dfc55d14cf491671d8a321f777b81607a2096f292d0a0aefeaafce5fb98277"
+    },
+    {
+      "path": "training/training/scripts/diagnose_isaac_wall_reachability.py",
+      "size_bytes": 12843,
+      "sha256": "acba86c8a98e147c6178f97a3e1579204a7181b6bb3d77eb980a6674aa1457da"
+    },
+    {
+      "path": "training/training/scripts/diagnose_native_ground_boundary.py",
+      "size_bytes": 3773,
+      "sha256": "4ce22d37dea92cd12df9f722f4bff5b25393a2f98b88255f95d11917d34ed5ee"
+    },
+    {
+      "path": "training/training/scripts/diagnose_recorded_depth_clipping.py",
+      "size_bytes": 8784,
+      "sha256": "c1c3cede0719abcf839934c10a1bad7d482b9480c364e4dcbff92c5de9f0ede3"
+    },
+    {
+      "path": "training/training/scripts/diagnose_residual_candidate_visibility.py",
+      "size_bytes": 6130,
+      "sha256": "13fb13350436216f4c58b34dad641719309864b0218d03b5cd0af6bcd11d22c6"
+    },
+    {
+      "path": "training/training/scripts/diagnose_rmappo.py",
+      "size_bytes": 2670,
+      "sha256": "6ee9ae6484df1cd3345b3bf2a937f3943d4b7f85c975bff4849ba831eb346e55"
+    },
+    {
+      "path": "training/training/scripts/diagnose_su17_yaw_control.py",
+      "size_bytes": 13860,
+      "sha256": "c1850d2fc9fbbc7d771c0433120f59c593bc5aa4be0fa1d4f576daff74c1a829"
+    },
+    {
+      "path": "training/training/scripts/diagnose_task_residuals.py",
+      "size_bytes": 6422,
+      "sha256": "d97612e7e2ef8cd65f4c5a5ccabc8fd3fa69b15f1718a0b21a1515cc02f3537f"
+    },
+    {
+      "path": "training/training/scripts/diagnose_vector_candidate_ppo.py",
+      "size_bytes": 14638,
+      "sha256": "6ef6866401e45a272c54b8e6abd34fe2788b8c376931ff9b6f5ad6b33e7668af"
+    },
+    {
+      "path": "training/training/scripts/diagnose_vector_reset_camera.py",
+      "size_bytes": 6681,
+      "sha256": "1c292a6c0b9e200510c1a831d8f03839584688f0a7efcd243120c2c79d3366c6"
+    },
+    {
+      "path": "training/training/scripts/diagnose_velocity_reward_scale.py",
+      "size_bytes": 9604,
+      "sha256": "658495740ec465081adb6f5b4086f26c91847d18a99b3f94b7c456d5956cbf33"
+    },
+    {
+      "path": "training/training/scripts/env.py",
+      "size_bytes": 105777,
+      "sha256": "5c8224fa570aa0b1cb0f6c139a400c63dfa94c2f2a5c11178e2fafb41e5af1dc"
+    },
+    {
+      "path": "training/training/scripts/eval.py",
+      "size_bytes": 4671,
+      "sha256": "7a124a3fb6eb2097e4d165e666b6e87b39948cf9fd68411b6d38f953f7fec746"
+    },
+    {
+      "path": "training/training/scripts/eval_isaac_single_ppo.py",
+      "size_bytes": 13284,
+      "sha256": "a442c8cec77d4f19a13b14f9bba423b34ee70c8fc77522cb196f72da68c5192b"
+    },
+    {
+      "path": "training/training/scripts/eval_rmappo.py",
+      "size_bytes": 1767,
+      "sha256": "5cccfae1bd9ad1624c08e1cef3aa67d02d7c27aa7162c3e0bcc408c974f5429a"
+    },
+    {
+      "path": "training/training/scripts/evaluate_velocity_exploration.py",
+      "size_bytes": 28704,
+      "sha256": "b9c716c72795f4cb212f151d240060a7597cf3b2217fc55c2b39258826bc0893"
+    },
+    {
+      "path": "training/training/scripts/export_rmappo_actor.py",
+      "size_bytes": 4786,
+      "sha256": "3b27199e703702294fbb34892bf070c284be6e020540175a3fd5a7d9a2c2130c"
+    },
+    {
+      "path": "training/training/scripts/geometry_utils.py",
+      "size_bytes": 2373,
+      "sha256": "2e445d3d054e13eb98555d236c68ffe5b7dadac48a48f124d6c262bc70f905ce"
+    },
+    {
+      "path": "training/training/scripts/inspect_panorama_candidates.py",
+      "size_bytes": 4018,
+      "sha256": "c9f98e6d0b951e064a0e191cb9d40caebd9465df1fa3d80aff391af4d60e6b1e"
+    },
+    {
+      "path": "training/training/scripts/migrate_critic_checkpoint.py",
+      "size_bytes": 1220,
+      "sha256": "9bdbac3596fcffb97d09542b9f96965a023634a3a86fdcd66b8d8d804eae451d"
+    },
+    {
+      "path": "training/training/scripts/migrate_velocity_volume_at_boundary.py",
+      "size_bytes": 5663,
+      "sha256": "e6b6d848fca99ab89c68e01d9e89b7849896b6dd36b729a84b7e3e75d87c5c80"
+    },
+    {
+      "path": "training/training/scripts/plot_c1_reward_curves.py",
+      "size_bytes": 14872,
+      "sha256": "28d3fb55e20049a0abe00a637d681ccdbbc5462720eb3f05022a541dcdfcc0d6"
+    },
+    {
+      "path": "training/training/scripts/plot_evaluation_productivity.py",
+      "size_bytes": 4443,
+      "sha256": "42bf63858f8cb1b608973905643d4d371ff84342e62f58ed1a034dc581bdb3a8"
+    },
+    {
+      "path": "training/training/scripts/plot_exploration_mission.py",
+      "size_bytes": 5711,
+      "sha256": "dc8b9724817abc9645c29dc306763b1fe8e19e8a26a892aac27d1dbc95b44018"
+    },
+    {
+      "path": "training/training/scripts/plot_exploration_probe.py",
+      "size_bytes": 4889,
+      "sha256": "46542c3e2aa11457603e30ba6e00a0281a08104d96424a063ed41b9472cc3a98"
+    },
+    {
+      "path": "training/training/scripts/plot_isaac_eval_trace.py",
+      "size_bytes": 4672,
+      "sha256": "74444729d3a05eb467fe91659510dc2c62468be2aa66e25e63a0bdd4c9de97b5"
+    },
+    {
+      "path": "training/training/scripts/plot_map_invalidation.py",
+      "size_bytes": 2941,
+      "sha256": "ee9acec34e3f6dbbd8b6db97af4d42d04d32287f15dd76f63fd8fcd60cb9f0d5"
+    },
+    {
+      "path": "training/training/scripts/plot_paired_candidate_evaluation.py",
+      "size_bytes": 6680,
+      "sha256": "299a0b6c3eb9af82df5650546693f80c671ff2b55785deeb71bc3031d87e5ddd"
+    },
+    {
+      "path": "training/training/scripts/plot_parallel_training_progress.py",
+      "size_bytes": 10890,
+      "sha256": "45c0f0aa4a480e5a6766b23ceaf6ef0cfa2dfb74bf2870d303c5deade23d35d0"
+    },
+    {
+      "path": "training/training/scripts/plot_region_ppo_run.py",
+      "size_bytes": 4326,
+      "sha256": "7e7c3b45995274a0b654deb7bfae4f9b3685349009bc789413edca4b20022de8"
+    },
+    {
+      "path": "training/training/scripts/plot_sampling_and_c0.py",
+      "size_bytes": 3046,
+      "sha256": "34bf1c05fe8c0acb2c238239a6fdf22ee00f9c5154f892f9b789bd9d444898ff"
+    },
+    {
+      "path": "training/training/scripts/plot_survivor_evaluation_comparison.py",
+      "size_bytes": 2185,
+      "sha256": "5982e9f2cb4939f08311b1f29635aa5d2da37b68608d128f051455a116b67cf2"
+    },
+    {
+      "path": "training/training/scripts/plot_task_navigation_comparison.py",
+      "size_bytes": 2875,
+      "sha256": "802398ab8eb33c52dea828e82e1fb41a30a8b8cc566d86066601d493e1238c08"
+    },
+    {
+      "path": "training/training/scripts/plot_training_flight_progress.py",
+      "size_bytes": 9999,
+      "sha256": "e199be322ffb2db9ec3ca254884221362707d2108feeb102771809ac33c69484"
+    },
+    {
+      "path": "training/training/scripts/plot_vector_episode_pilot.py",
+      "size_bytes": 4603,
+      "sha256": "7ecc3549d9f41f9e63be5f2c14091cdd28f6b7e964c492207b766fc55ba3f3ab"
+    },
+    {
+      "path": "training/training/scripts/plot_vector_learning.py",
+      "size_bytes": 3820,
+      "sha256": "fa503e44bd621616d8f31d46541ca66d58120d0b16a36340ee176f09be95afc8"
+    },
+    {
+      "path": "training/training/scripts/plot_vector_scaling.py",
+      "size_bytes": 3904,
+      "sha256": "388f84d970050c04d126e065ee90a7e5bab2ebff8fd3f57e905373adb3989803"
+    },
+    {
+      "path": "training/training/scripts/plot_vector_training_details.py",
+      "size_bytes": 9424,
+      "sha256": "5f2b69ac7d52b5509a8b08bd05fb3a353d62325c98cafbc8206e99a32749d530"
+    },
+    {
+      "path": "training/training/scripts/plot_velocity_coverage.py",
+      "size_bytes": 4876,
+      "sha256": "08ec1404a4937fb2226e83c92f85c95543b4b1a34383b8ab63c7b3955b9aba05"
+    },
+    {
+      "path": "training/training/scripts/plot_velocity_exploration_training.py",
+      "size_bytes": 4862,
+      "sha256": "bf6dd8dc78887f444b6ca886e81a23126e90a4cca72937700cd6bd5beb2bff2b"
+    },
+    {
+      "path": "training/training/scripts/plot_velocity_periodic_evaluation.py",
+      "size_bytes": 2230,
+      "sha256": "001195428481610763c8dbbee65a8f881803383bebcaebb6d02904b7b2714192"
+    },
+    {
+      "path": "training/training/scripts/plot_velocity_reward_breakdown.py",
+      "size_bytes": 4077,
+      "sha256": "60cd2e65eef1bc05fcdeb49e03147a88c7307e14992d4899933bf45fefaea5c6"
+    },
+    {
+      "path": "training/training/scripts/ppo.py",
+      "size_bytes": 22247,
+      "sha256": "ec15db75b34a7de5add310918087718f109db624ec5e3c5b32e514e3776915a4"
+    },
+    {
+      "path": "training/training/scripts/prepare_c1b_duration_probe.py",
+      "size_bytes": 5542,
+      "sha256": "b9d96689d6027d6344a330349da0c14e1157a69598a649786275982d41532d99"
+    },
+    {
+      "path": "training/training/scripts/prepare_c1b_panorama_probe.py",
+      "size_bytes": 5832,
+      "sha256": "48fc5a998eef15611f1fabebd8ad35062b9a3a57cc41db1278b5049c1256a8c9"
+    },
+    {
+      "path": "training/training/scripts/prepare_c1b_straight_pilot.py",
+      "size_bytes": 5779,
+      "sha256": "eb917a9df0ac84f99b066679395f07fe938acaeabc30fd9eed88e62ffdc42c8c"
+    },
+    {
+      "path": "training/training/scripts/prepare_stable_completion_layouts.py",
+      "size_bytes": 2841,
+      "sha256": "142665266d7ba75b1ce64b4f9a87b69131cbaec231d37c61b3ffe119e54b78bc"
+    },
+    {
+      "path": "training/training/scripts/preview_isaac_planned_site.py",
+      "size_bytes": 17330,
+      "sha256": "1446e452582fbf5e9e62a921d5ed6dbab903d223db00b9fd5571191fa2873c76"
+    },
+    {
+      "path": "training/training/scripts/probe_observed_viewpoint_teacher.py",
+      "size_bytes": 9730,
+      "sha256": "340c42aba4d2b838ff3c1938aa4e499665610fe0221c0280d757983620bb4d49"
+    },
+    {
+      "path": "training/training/scripts/profile_candidate_frontend.py",
+      "size_bytes": 4000,
+      "sha256": "85e0a6e373a9590acae1758d2bccffa50a4b14ef209e066c42a968431d8cc8a9"
+    },
+    {
+      "path": "training/training/scripts/queue_vector_continuation.py",
+      "size_bytes": 10999,
+      "sha256": "4c0bdc16a284963d321a979dac2acb4e198ec0ea4667c2c0c3b41881f2fa2091"
+    },
+    {
+      "path": "training/training/scripts/refresh_velocity_evaluation_viewer.py",
+      "size_bytes": 4902,
+      "sha256": "3688440878830c41aaceca9b4180e1f42f36e1ac6f02fc16fd37c1a54c3f04d1"
+    },
+    {
+      "path": "training/training/scripts/render_velocity_evaluation.py",
+      "size_bytes": 16054,
+      "sha256": "e35a4df8ab1fa6a4e7d7593cc82a9f8e3ca676b9d58f5f835ba20fc24b02923f"
+    },
+    {
+      "path": "training/training/scripts/replay_depth_boundary_hypotheses.py",
+      "size_bytes": 6255,
+      "sha256": "f6c09a1b62cbecd39ab7dfc64354f2fd5361d12670acf300dc8068df2b4da082"
+    },
+    {
+      "path": "training/training/scripts/replay_failed_trajectory.py",
+      "size_bytes": 3707,
+      "sha256": "bb997fea560358ee45259d0ba7eb0d24ce1e50b8149c458d955bd3978a3f76af"
+    },
+    {
+      "path": "training/training/scripts/replay_task_completion.py",
+      "size_bytes": 3993,
+      "sha256": "0e7351dfcba128de90ef6ae77501056d8ba9d56dee2ac1402e2f63f370eb01c5"
+    },
+    {
+      "path": "training/training/scripts/resume_residual_epoch_pilot.py",
+      "size_bytes": 13768,
+      "sha256": "15284b98531d2cbdf81e2ea8ada1e454e5c4ac41c96fb2001d104be8933e9f5d"
+    },
+    {
+      "path": "training/training/scripts/retarget_vector_training.py",
+      "size_bytes": 7861,
+      "sha256": "3617f5ea1866c5404e414d8c10fb5a644fceab830aa1917fc08bb3dcc2b8d763"
+    },
+    {
+      "path": "training/training/scripts/review_heldout_cardinal_gate.py",
+      "size_bytes": 11409,
+      "sha256": "5cdeeb2cfe30ffbc3358a29ac9527b1b6bb189d92513f2cdfa9ffb4ef431d44a"
+    },
+    {
+      "path": "training/training/scripts/review_map_outer_boundary.py",
+      "size_bytes": 7744,
+      "sha256": "88eadb3bf73cce21fd1103081d55a38b21ed5081edec551fefc5ae837b599a1d"
+    },
+    {
+      "path": "training/training/scripts/review_native_residual_views.py",
+      "size_bytes": 9018,
+      "sha256": "b96a5ba7efb578e5dd5364195b0011821b40a164f97c1d792d2b76ef55506b15"
+    },
+    {
+      "path": "training/training/scripts/review_stable_task_completion.py",
+      "size_bytes": 9430,
+      "sha256": "461ebd4ead217a2067f5aa6727d9305359762e89a472a5b3847d730d67ba33c2"
+    },
+    {
+      "path": "training/training/scripts/review_task_classification_hysteresis.py",
+      "size_bytes": 11192,
+      "sha256": "6f7382f25e13b8ad2e681b1b2e73b2e3f2366fc48cb4022bf266d7defce0d8a1"
+    },
+    {
+      "path": "training/training/scripts/review_task_completion_checkpoints.py",
+      "size_bytes": 6146,
+      "sha256": "b430ccca5d57fd5e29dbcf1a91e1fb0c192bc1ce562528c1614a35310166419a"
+    },
+    {
+      "path": "training/training/scripts/review_velocity_training_evidence.py",
+      "size_bytes": 17916,
+      "sha256": "ee60b0e88004d3435a83604b54214d50bd7e46ff0a14ecd275e1b6c046f3659e"
+    },
+    {
+      "path": "training/training/scripts/review_zero_progress_cooldown.py",
+      "size_bytes": 10244,
+      "sha256": "dd7ead34978b34d99e467423986ec7c475e6d781cb1c3faa43a441110c262162"
+    },
+    {
+      "path": "training/training/scripts/run_candidate_validation.py",
+      "size_bytes": 8295,
+      "sha256": "dbaca40ae113bd465e6342cb8769fc5624a88f8fadda594de1c8594519aa81d5"
+    },
+    {
+      "path": "training/training/scripts/run_cardinal_checkpoint_gate.py",
+      "size_bytes": 9031,
+      "sha256": "55683f53f65315f785d7f2c1a74283939627f270b950b05f860c8fa1a0aea777"
+    },
+    {
+      "path": "training/training/scripts/run_depth10_long_training.py",
+      "size_bytes": 17445,
+      "sha256": "690250e7d210a90c1e648d6233e1e6efd6d2bcf662d33684c5d1208c088adca2"
+    },
+    {
+      "path": "training/training/scripts/run_epoch_geometry_followup.py",
+      "size_bytes": 8538,
+      "sha256": "d2f88ccd7a8345cb9acc342833cf1a3cb06d63830e2a6392e18a6dd8ff0352b5"
+    },
+    {
+      "path": "training/training/scripts/run_navrl_isaac_python.sh",
+      "size_bytes": 1035,
+      "sha256": "4439841b15beebe075613e85c99aa2c9ebb605e432a4198d20863e363e167009"
+    },
+    {
+      "path": "training/training/scripts/run_outdoor_bridge.py",
+      "size_bytes": 15395,
+      "sha256": "82881108b2565cfbba7b14d7b98e2960485a802ff1e77d0924a0d25098c355eb"
+    },
+    {
+      "path": "training/training/scripts/run_outward_task_course.py",
+      "size_bytes": 13042,
+      "sha256": "f673784b45800268276284b2c6f346745752ee3779454a595da3e551629ac557"
+    },
+    {
+      "path": "training/training/scripts/run_residual_epoch_review.py",
+      "size_bytes": 16940,
+      "sha256": "4ee8e709d8c41830e9d88e62aa4d1ada81b6bf82e997125675646d64c461e1ea"
+    },
+    {
+      "path": "training/training/scripts/run_su17_three_agent_gate.py",
+      "size_bytes": 9243,
+      "sha256": "d69becd09a805c81e99cd48e487548d9f0d147c42287a48f6aa15b2680804adf"
+    },
+    {
+      "path": "training/training/scripts/run_survivor_checkpoint_evaluation.py",
+      "size_bytes": 7829,
+      "sha256": "55931506c5e602c7ea526bf3ab8e5405107db73291c1e37ac6e341a176357d94"
+    },
+    {
+      "path": "training/training/scripts/run_vector_long_training.py",
+      "size_bytes": 12814,
+      "sha256": "8b0c3e3b5e72400c61e6426c88f2ce141613ac3424109b1821f00234bcf716a1"
+    },
+    {
+      "path": "training/training/scripts/run_vector_scaling_review.py",
+      "size_bytes": 7248,
+      "sha256": "b579dc923e7e9096f7a6a47db003272fb72e485ad025f36ad703a4b31ea456c7"
+    },
+    {
+      "path": "training/training/scripts/run_velocity_duration_probe_at_boundary.py",
+      "size_bytes": 10358,
+      "sha256": "cf7c6282bb5e277659486f06893403f8830b9b3192a724889721a6e0fb73386b"
+    },
+    {
+      "path": "training/training/scripts/run_velocity_generalization_audit.py",
+      "size_bytes": 11076,
+      "sha256": "d509ba82bfea3cd371138302418e40014fb440638fda253d39e6654e289928b8"
+    },
+    {
+      "path": "training/training/scripts/run_velocity_long_continuation.py",
+      "size_bytes": 13774,
+      "sha256": "513bcf56f9bfeb56e99cdedc83f376960ef9dff3230d32c9250d4e26a2c9cda3"
+    },
+    {
+      "path": "training/training/scripts/run_velocity_periodic_training.py",
+      "size_bytes": 28064,
+      "sha256": "a1d70e07de927b44738ed14a956a58c6d2aa36f1a09f3ab9e4fc6ad1309dd31d"
+    },
+    {
+      "path": "training/training/scripts/run_velocity_reference_ab.py",
+      "size_bytes": 10831,
+      "sha256": "abf8bb893275f9c2de0744bc4fd1580bb0bff945f9b4f02c2f439a2c4461ea0f"
+    },
+    {
+      "path": "training/training/scripts/run_velocity_stability_gate.py",
+      "size_bytes": 18227,
+      "sha256": "b749d042369bfe137453d76d752f428dcdfacae6a045acb4fa9e66e477d97275"
+    },
+    {
+      "path": "training/training/scripts/run_viewpoint_teacher_gate.py",
+      "size_bytes": 8215,
+      "sha256": "d20019780a5f5e18e027f8862fadc58a7d98845eb46c3d8e1ee24a2a9ea607c0"
+    },
+    {
+      "path": "training/training/scripts/run_viewpoint_teacher_matched.py",
+      "size_bytes": 13450,
+      "sha256": "ee60ec4b489724f5104fd8740bb33fff7ece412d217332d48255bf1a30616030"
+    },
+    {
+      "path": "training/training/scripts/select_epoch4_working_baseline.py",
+      "size_bytes": 8842,
+      "sha256": "a2d30bf5acdc3efd05222bf921f4a3205f9e5237d2cc5e7d61872aa7c1e99f4b"
+    },
+    {
+      "path": "training/training/scripts/show_velocity_long_run.py",
+      "size_bytes": 4745,
+      "sha256": "c8a594ff4d3a783fbc9289d5a1209508636207125f54a0ce21c93d2dc9400f6d"
+    },
+    {
+      "path": "training/training/scripts/status_candidate_parallel.py",
+      "size_bytes": 3275,
+      "sha256": "06d72cb6e82a3f23a3a5638541257bdc3f656c5960c8539aea9e21a7e56668c1"
+    },
+    {
+      "path": "training/training/scripts/summarize_c0_scan_course.py",
+      "size_bytes": 7001,
+      "sha256": "163edbdc73da8c01394809b08df626780fb587a852d24e006d518ec03a48f6bd"
+    },
+    {
+      "path": "training/training/scripts/summarize_c1_continuation.py",
+      "size_bytes": 13391,
+      "sha256": "808a3f409925c7e3ed67909ddff44853926611106a9a7043beb1907bfdbf9be7"
+    },
+    {
+      "path": "training/training/scripts/summarize_c1_local_move.py",
+      "size_bytes": 4835,
+      "sha256": "8cb1358fc2f09ab9be56e72bc34c49f430da6351f3e75985188b8a330b14c10d"
+    },
+    {
+      "path": "training/training/scripts/summarize_c1b_straight_pilot.py",
+      "size_bytes": 8156,
+      "sha256": "96cccfae2a2a85f667b0c953daeb13acb23e6108ed04fde313a9c6fe2b0e1192"
+    },
+    {
+      "path": "training/training/scripts/summarize_candidate_validation.py",
+      "size_bytes": 9712,
+      "sha256": "9ab81e3b3cfc15dc66cc71f91bd489b971505c1ae68c24b2a02908b2bc6b823f"
+    },
+    {
+      "path": "training/training/scripts/summarize_checkpoint_evaluations.py",
+      "size_bytes": 7639,
+      "sha256": "eb2bb5b7e856948e31fd4230f668e3dddb4927844e1c989db5cbdd8bb22391ef"
+    },
+    {
+      "path": "training/training/scripts/summarize_completed_training.py",
+      "size_bytes": 7907,
+      "sha256": "6eddfc01507d6244ad0c73925168e5729fbc8a1a37c3271864259632543e324c"
+    },
+    {
+      "path": "training/training/scripts/summarize_depth_range_evaluations.py",
+      "size_bytes": 3700,
+      "sha256": "c2c54e4dd622fe14744f1c4c40c04a0ff3d9412d413dc8daf0fd6768ab430ab9"
+    },
+    {
+      "path": "training/training/scripts/summarize_epoch_pilot.py",
+      "size_bytes": 14030,
+      "sha256": "77cc65aaedebde698192eab0a3320afa28b07c5c2435dc59db81a454d8a55bcf"
+    },
+    {
+      "path": "training/training/scripts/summarize_evaluation_productivity.py",
+      "size_bytes": 8327,
+      "sha256": "2c0c2a39cc92d40813d5a443a9ab24b5c871bbabb008852af124aefd0bd27c99"
+    },
+    {
+      "path": "training/training/scripts/summarize_outward_course.py",
+      "size_bytes": 6932,
+      "sha256": "d5e1c672dc93ceb09849903bcfe1bff30d155ac8e9f4d150267fd76f9e8d3b23"
+    },
+    {
+      "path": "training/training/scripts/summarize_outward_evaluation.py",
+      "size_bytes": 5687,
+      "sha256": "3560d1344401e510c4f6e199bd6b700785b9c097091268097e44f84a474adfe6"
+    },
+    {
+      "path": "training/training/scripts/summarize_sampling_comparison.py",
+      "size_bytes": 3455,
+      "sha256": "93f5613c3d151a771c4b6bcd4a004c0acb902c82cf94a0518b60c33f55f2bf76"
+    },
+    {
+      "path": "training/training/scripts/summarize_task_navigation.py",
+      "size_bytes": 4060,
+      "sha256": "5237e030f48c38d33beb5eff05d5d41289309cb933c9a29ff551e06310c383bc"
+    },
+    {
+      "path": "training/training/scripts/summarize_training_motion_information.py",
+      "size_bytes": 6727,
+      "sha256": "537e44f4ec4c896278fc754fa892fe4b08e94ec1a9f70ee899b3e7dd9cf987e0"
+    },
+    {
+      "path": "training/training/scripts/summarize_training_task_saturation.py",
+      "size_bytes": 7811,
+      "sha256": "e56b0ab896780b0e92057afa0e548d1bbefaa324d01f2ecb43056cf4fc6678b0"
+    },
+    {
+      "path": "training/training/scripts/summarize_vector_scaling.py",
+      "size_bytes": 4551,
+      "sha256": "34e1b55eb3b792edf8d1728e737f600a411dba42e60cdc5b98f3a15371e1823e"
+    },
+    {
+      "path": "training/training/scripts/train.py",
+      "size_bytes": 13985,
+      "sha256": "8297d543c598d62dde58f40219c0ad0109468e8948a7d0252be902eb31dbd1da"
+    },
+    {
+      "path": "training/training/scripts/train_candidate_parallel.py",
+      "size_bytes": 27358,
+      "sha256": "ac867679d0d26bf8c2f8ef6f88d18036a3e4eb5e19baed5b56d3fbb014e1358f"
+    },
+    {
+      "path": "training/training/scripts/train_isaac_single_ppo.py",
+      "size_bytes": 8806,
+      "sha256": "772cd68b9c1f1f3c461addd8c9841332a7e8686303ffb51c3ea12ab90633f37c"
+    },
+    {
+      "path": "training/training/scripts/train_rmappo.py",
+      "size_bytes": 1802,
+      "sha256": "94066ee72cdc3c015940c21a248cf1b07cc58cfbbdfb684b5deb435b3a05ccb4"
+    },
+    {
+      "path": "training/training/scripts/train_vector_candidate_pilot.py",
+      "size_bytes": 28730,
+      "sha256": "45d66d49d0a95dcb390e9e9a1e097a4bf23ccb2ee88c81eac82c31081b8c18aa"
+    },
+    {
+      "path": "training/training/scripts/train_velocity_exploration.py",
+      "size_bytes": 11001,
+      "sha256": "75b4d5c0fed07baaf717a88dc02ebfedd890cc46523c8dc216b1ee11b6d4f30b"
+    },
+    {
+      "path": "training/training/scripts/utils.py",
+      "size_bytes": 19153,
+      "sha256": "541704b820f73a14f0cbcd7d799cd27ccd1fc763bb6353d3cf9e761de9c5be58"
+    },
+    {
+      "path": "training/training/scripts/validate_observed_viewpoint_reference.py",
+      "size_bytes": 8443,
+      "sha256": "9db38f1654d3a3eb6ba3b4ba5ee7e62169c02339f159863b14fca51dc3336788"
+    },
+    {
+      "path": "training/training/scripts/verify_batched_mapping.py",
+      "size_bytes": 7962,
+      "sha256": "10bb657981ad6cf59b1e70be105ab0074f759f3feb6faa464cd130871cf5c3fa"
+    },
+    {
+      "path": "training/training/scripts/verify_candidate_frontend.py",
+      "size_bytes": 3872,
+      "sha256": "547c65cd6bd026977ef071a4535e879ca7f0485dd807282e014d40e12f692746"
+    },
+    {
+      "path": "training/training/scripts/verify_native_scene_clearance.py",
+      "size_bytes": 5671,
+      "sha256": "5e030b1158ebefcd88041b604e5be910a2114423997ed3aac1dd78eb68fbdd9f"
+    },
+    {
+      "path": "training/training/scripts/visualize_fused_map_snapshots.py",
+      "size_bytes": 13722,
+      "sha256": "6b421b54c23e406c8a4e3b87c47d95b8306d0b8d4d3898c0ec801b2276164ef4"
+    },
+    {
+      "path": "training/training/scripts/wall_follow_teacher.py",
+      "size_bytes": 56019,
+      "sha256": "3a94b857cd4b120ab365012eb99cc4d3d4b345ff5e928eb0a2275bda7ad86a08"
+    },
+    {
+      "path": "training/training/scripts/watch_velocity_evaluation_media.py",
+      "size_bytes": 7207,
+      "sha256": "1a2993ed538b7b5fa761a5db238a146131d0a198b25c4ee8023f2bd27b507371"
+    },
+    {
+      "path": "training/training/tests/fixtures/endpoint_wait_stop.json",
+      "size_bytes": 10911,
+      "sha256": "317fb5cb90a6a29fc461b201b8ee3b184eeae68e204545a36a63c45d2aaa704f"
+    },
+    {
+      "path": "training/training/tests/fixtures/endpoint_wait_stop.npz",
+      "size_bytes": 1491,
+      "sha256": "4633d9b06cdd7c63ed0b71bb6e6bef0fbb682fc75060fabff3136afe90e8b2f5"
+    },
+    {
+      "path": "training/training/tests/fixtures/flight_boundary_turn.json",
+      "size_bytes": 6094,
+      "sha256": "92f30393aa538ea29b8705408c86b55858df501faf4eea1505b062175d976f67"
+    },
+    {
+      "path": "training/training/tests/fixtures/flight_boundary_turn.npz",
+      "size_bytes": 2348,
+      "sha256": "f50295d00069ebeae096fe323f4ed20197379ef273179c48c63128eae23215af"
+    },
+    {
+      "path": "training/training/tests/fixtures/forest_retiming_README.md",
+      "size_bytes": 1092,
+      "sha256": "2d0566660d56592dceb5735a312febbd50b490ad9e19f18b99895ca795c0b510"
+    },
+    {
+      "path": "training/training/tests/fixtures/forest_retiming_case.json",
+      "size_bytes": 1335,
+      "sha256": "4b616ff705281b8acd1cc970d2ebb30a232cb505e78202cf90266504dfe28f80"
+    },
+    {
+      "path": "training/training/tests/fixtures/forest_retiming_map.npz",
+      "size_bytes": 4815,
+      "sha256": "289c8e2905e529cb9ac32c05275decfcaecdda346de6093f04169e008088054c"
+    },
+    {
+      "path": "training/training/tests/fixtures/holding_plan_rejection.json",
+      "size_bytes": 8390,
+      "sha256": "2f8daf3f42432286c8d70782c4131254f72ca3c886d2947a381a22af39c40258"
+    },
+    {
+      "path": "training/training/tests/fixtures/holding_plan_rejection.npz",
+      "size_bytes": 1206,
+      "sha256": "1555693ab4f378d657877fdc48cb9f97a7d8db7d014db9c0136308566eb6defe"
+    },
+    {
+      "path": "training/training/tests/fixtures/low_speed_wait_stop.json",
+      "size_bytes": 2322,
+      "sha256": "33f2ad2ace43446e70873ffe448281e6a1a09a1d3ed3988f874d75d7135c3c7c"
+    },
+    {
+      "path": "training/training/tests/fixtures/low_speed_wait_stop.npz",
+      "size_bytes": 1450,
+      "sha256": "67d8a1c52d77849991be6e890fbbb258915b7fc4dbd7a35e66f02c7edf55bf07"
+    },
+    {
+      "path": "training/training/tests/fixtures/moving_wait_stop.json",
+      "size_bytes": 13091,
+      "sha256": "8f9f646758c34a193708019d7474a24eb3b7892d805244996f8a6f98b4da292f"
+    },
+    {
+      "path": "training/training/tests/fixtures/moving_wait_stop.npz",
+      "size_bytes": 1268,
+      "sha256": "fd6abfa3daf25bdc3afaa03f0ce153bf48eab4f61f15bd9b12e3e67d18bdb4f4"
+    },
+    {
+      "path": "training/training/tests/fixtures/routing_start_boundary.json",
+      "size_bytes": 864,
+      "sha256": "32053926823cc8da3f6b713a7c7b1b55c8c68aa9ec05990d65e597fb1332e105"
+    },
+    {
+      "path": "training/training/tests/fixtures/routing_start_boundary.npz",
+      "size_bytes": 1123,
+      "sha256": "1700a6bf10736c5b4b4fac68e3e0ad2112cb614e8a14a446ff9dbaac1449fb4f"
+    },
+    {
+      "path": "training/training/tests/fixtures/tracking_boundary_overshoot.json",
+      "size_bytes": 10988,
+      "sha256": "8755de46b3b11b6556d1180ca4bd43a823540d2b3f3e4b6d513beb91d551aa4c"
+    },
+    {
+      "path": "training/training/tests/fixtures/tracking_boundary_overshoot.npz",
+      "size_bytes": 2279,
+      "sha256": "feb79fd09d11c5b704399f9d103a8def6744a767628bfb0384834c6b85fdb351"
+    },
+    {
+      "path": "training/training/tests/test_active_observation.py",
+      "size_bytes": 3312,
+      "sha256": "b2260434aca3fef913410391df59a0c6c0cd0a781d96a239eb2a7f373d35a4be"
+    },
+    {
+      "path": "training/training/tests/test_adaptive_viewpoint_diagnostic.py",
+      "size_bytes": 1420,
+      "sha256": "dde19a97abdb6c86681fcd870dc42788502940d1ff53424bbedc76088d590524"
+    },
+    {
+      "path": "training/training/tests/test_arrival_reward.py",
+      "size_bytes": 4069,
+      "sha256": "62f5f73105c4870d06060d2f43900488e972a99f4a57fe2a79c4743b3518f648"
+    },
+    {
+      "path": "training/training/tests/test_batched_depth_fusion.py",
+      "size_bytes": 6626,
+      "sha256": "92c5408e958fbd2692bb56e380bfccc8cde3e447b885561e0010f7c628bc7c07"
+    },
+    {
+      "path": "training/training/tests/test_batched_map_ops.py",
+      "size_bytes": 3471,
+      "sha256": "6de1b2a0fcf75711f5dc92f1ffeb0ee1cd1cb3bede5eb9ae9eaa00c39cd82ceb"
+    },
+    {
+      "path": "training/training/tests/test_batched_unknown_queries.py",
+      "size_bytes": 2385,
+      "sha256": "321695f05413d3a2514d1c8ec0bade7c8708fb89c17dc65e0caf6c5ff3147669"
+    },
+    {
+      "path": "training/training/tests/test_c1b_straight_progress.py",
+      "size_bytes": 1915,
+      "sha256": "6963ef4f3a7993efe2117e9db9d10810c4a8057953149a2f9a639fc75a51bf05"
+    },
+    {
+      "path": "training/training/tests/test_camera_projection.py",
+      "size_bytes": 1664,
+      "sha256": "05713ac642c3745cdd7941f8fa3821a299ae70addf8ae6da3a8c69b62c67cd1b"
+    },
+    {
+      "path": "training/training/tests/test_candidate_execution_safety.py",
+      "size_bytes": 4501,
+      "sha256": "ac9b30e5306b2b882b19a9350275681ceff8cad97f30ffd656c131a162d6c6d7"
+    },
+    {
+      "path": "training/training/tests/test_candidate_ppo.py",
+      "size_bytes": 11839,
+      "sha256": "6ef965fae5363a4720f37773fa1a97fd4a56eb949344ebdc47571fd1773045d0"
+    },
+    {
+      "path": "training/training/tests/test_candidate_validation_suite.py",
+      "size_bytes": 2805,
+      "sha256": "995b5944194e7e1659c88cf9f94244f245f2c48d94a13a19309bdfd8023a40fb"
+    },
+    {
+      "path": "training/training/tests/test_candidate_wait_stop.py",
+      "size_bytes": 6342,
+      "sha256": "afd3bcdd93a72f20dae2cd98cc0de50f540cc0d51be4b7443b7ca991ae0fcfd2"
+    },
+    {
+      "path": "training/training/tests/test_contact_monitor.py",
+      "size_bytes": 3624,
+      "sha256": "00fa44d62713ff1d4890ecaf98866f182c0695ab0816a03b4e26a49508f9a078"
+    },
+    {
+      "path": "training/training/tests/test_control_barrier_audit.py",
+      "size_bytes": 2148,
+      "sha256": "30247c07f48f73a8bcc3a45415bd12a31e45b43a717dbd1a3dd02781620a8cd7"
+    },
+    {
+      "path": "training/training/tests/test_coverage_completion.py",
+      "size_bytes": 5274,
+      "sha256": "40d160cec5e3fc5e46e2d0cf7755bc9d4283ceb07334e8aebce5da13ce594ff5"
+    },
+    {
+      "path": "training/training/tests/test_critic_contract.py",
+      "size_bytes": 7633,
+      "sha256": "1e3642dc5a9ae1ae9bbf2af4063ecd003c359e0558dcac96b5378788025a977e"
+    },
+    {
+      "path": "training/training/tests/test_curriculum_goals.py",
+      "size_bytes": 8676,
+      "sha256": "69645c6bc1a9430b771573eb80d3e2ca23504e4c568094d450b5f57ea9e00aab"
+    },
+    {
+      "path": "training/training/tests/test_depth_return_semantics.py",
+      "size_bytes": 4731,
+      "sha256": "fd09425284aa445adf47af4da3c895a0e5fc0ca4389a7f5e6ab8f69de0117e7a"
+    },
+    {
+      "path": "training/training/tests/test_epoch_clearance_recovery.py",
+      "size_bytes": 2197,
+      "sha256": "2ddd6b702a23abf971e9bbc8a1c59672e44a7d4b637c8b013b2df1a35b0c4b47"
+    },
+    {
+      "path": "training/training/tests/test_epoch_plot_recovery.py",
+      "size_bytes": 3729,
+      "sha256": "7828d2b204a8e9d0f1d96d2800d30e2b38d0b1c41651bc9a5a3d27502a40ace9"
+    },
+    {
+      "path": "training/training/tests/test_epoch_report.py",
+      "size_bytes": 1097,
+      "sha256": "5043f8b1607b3d1824ba7ffe45daa56d0eb9cc7ab50e9e13c05a65df021f81f6"
+    },
+    {
+      "path": "training/training/tests/test_eval_visualization.py",
+      "size_bytes": 3910,
+      "sha256": "26cedd4f55b837c8a5ae66bd83cdc080e4aa459a656e5f77fe0cd8a24f4b2177"
+    },
+    {
+      "path": "training/training/tests/test_evaluation_sampling.py",
+      "size_bytes": 1454,
+      "sha256": "be1842c40bfe5808a97aa810b57bc1fa2f95ddf4fb689293fdb357222ebb84d0"
+    },
+    {
+      "path": "training/training/tests/test_execution_feedback.py",
+      "size_bytes": 8223,
+      "sha256": "a44c4621ea5ae511d10952eea593e537508e154072707e5fbf1d74dccffeef18"
+    },
+    {
+      "path": "training/training/tests/test_explorable_volume.py",
+      "size_bytes": 9712,
+      "sha256": "4e4f5f46c5742500d09a1431f70a2dd1d64bf8f0fd4ab98510fc947b1864bad6"
+    },
+    {
+      "path": "training/training/tests/test_exploration_mission.py",
+      "size_bytes": 4750,
+      "sha256": "50ef846b807d97fb92e518b54c22fa762ad34c7448e661901fbc6f22f3e7fde8"
+    },
+    {
+      "path": "training/training/tests/test_exploration_v3.py",
+      "size_bytes": 11002,
+      "sha256": "188108ac722799567ab13aac25a8ace008330b59e7632510dde843dbd50e3373"
+    },
+    {
+      "path": "training/training/tests/test_flight_bounds.py",
+      "size_bytes": 3504,
+      "sha256": "5dc21df3b8de7057e6017d4dc62031a387ef36a3bce354e2eba8153fedec5f58"
+    },
+    {
+      "path": "training/training/tests/test_frontier_transfer_boundary_v2.py",
+      "size_bytes": 9827,
+      "sha256": "937fd265212855dd177a43d843765f6d69dcbf2511a15b9d1f35af72525e3917"
+    },
+    {
+      "path": "training/training/tests/test_ground_surface_boundary.py",
+      "size_bytes": 2886,
+      "sha256": "738788762742afd63b039f4882a33432af43ee76d0327eff413095725abd56b0"
+    },
+    {
+      "path": "training/training/tests/test_isaac_single_backend.py",
+      "size_bytes": 12229,
+      "sha256": "7b3d3eb35bca3d8d20a27e9a15234ca79615e6228876846d35d615da2e7056eb"
+    },
+    {
+      "path": "training/training/tests/test_isaac_single_probe.py",
+      "size_bytes": 8208,
+      "sha256": "c42cd5a2038fe1503b09daf84133fb8e6d3886bfecb161c212cd58699f33ee25"
+    },
+    {
+      "path": "training/training/tests/test_isaac_startup_isolation.py",
+      "size_bytes": 7013,
+      "sha256": "88038941640abce60337ca378f982445e56e591981b861b6e1035ef889d0f779"
+    },
+    {
+      "path": "training/training/tests/test_joint_timeout_audit.py",
+      "size_bytes": 2657,
+      "sha256": "20767e7b6163ff50c7b07bad083381678151d3fac9b42f9c9096f7b5912166bd"
+    },
+    {
+      "path": "training/training/tests/test_large_patch_cleanup.py",
+      "size_bytes": 12336,
+      "sha256": "d514a2fc84c63a840d0eb2888e14aea5375ada57b21019df5160e9066a5c4091"
+    },
+    {
+      "path": "training/training/tests/test_late_coverage_information_gain.py",
+      "size_bytes": 8385,
+      "sha256": "f58df7f7be56dd000893bd43d72ec420955c4902e37785712f8dce1b9cf751d4"
+    },
+    {
+      "path": "training/training/tests/test_low_speed_braking.py",
+      "size_bytes": 2340,
+      "sha256": "13106e1f04bb6c10c767b482efccaf415f9badc0ba31ab88e1b6b24412a96ed7"
+    },
+    {
+      "path": "training/training/tests/test_map_exchange.py",
+      "size_bytes": 5143,
+      "sha256": "fd5124a9f80def011394c68e73a72e82719ff5cedae291d182ea735db236d581"
+    },
+    {
+      "path": "training/training/tests/test_measured_progress_reward.py",
+      "size_bytes": 5938,
+      "sha256": "0221e25fc6f19f167abd868e4b09214bf69c72dac5ab0442cd09aa085515447d"
+    },
+    {
+      "path": "training/training/tests/test_mid360.py",
+      "size_bytes": 20951,
+      "sha256": "3a8ef4612140649666f7d3ef7e17093a939b0b40d68dde7a653d1c5db3b4a99d"
+    },
+    {
+      "path": "training/training/tests/test_mid360_multimodal.py",
+      "size_bytes": 11565,
+      "sha256": "4c119eb3500b6ee1a48d4e09fa81ae59a04da23e320b54ed7618ec2fa598e629"
+    },
+    {
+      "path": "training/training/tests/test_mid360_scoring.py",
+      "size_bytes": 9455,
+      "sha256": "08e00f6ecc9d35f496d0c77a38a0013baefaa32e5768510491b25684ad5d0c4a"
+    },
+    {
+      "path": "training/training/tests/test_minimal_learning.py",
+      "size_bytes": 3827,
+      "sha256": "243efaa71d3ca2dc8a45275b1cce86d2ed82432934a593a9e9009f4d586f4db1"
+    },
+    {
+      "path": "training/training/tests/test_native_trajectory.py",
+      "size_bytes": 9415,
+      "sha256": "bb72b018efae90d98a068b8554daf6bbc7911cf510d8af254493d2fd07a06eb3"
+    },
+    {
+      "path": "training/training/tests/test_navigation_v2.py",
+      "size_bytes": 10594,
+      "sha256": "bf9a0c829a9912cc01370c3d104450ac27d0a4a30f5bc86ec39dee4f7e1d4b1e"
+    },
+    {
+      "path": "training/training/tests/test_near_goal_yaw.py",
+      "size_bytes": 2374,
+      "sha256": "130779f0d64b432d8cf0850437a3122b612fe6f71da7179494cb1bc59a98aa78"
+    },
+    {
+      "path": "training/training/tests/test_observation_attempt.py",
+      "size_bytes": 2820,
+      "sha256": "582d47b4e3ec100fde509e989ac2d37ae84cb83d59048812846f166dec615a95"
+    },
+    {
+      "path": "training/training/tests/test_observation_memory.py",
+      "size_bytes": 5604,
+      "sha256": "948e9e6453d5d9548dd690f374b6995cddc5d728da312c1eb2e6e0e63c5c2070"
+    },
+    {
+      "path": "training/training/tests/test_observed_viewpoint_reference.py",
+      "size_bytes": 8005,
+      "sha256": "1c54d00e56da001382451c026f35807a24ae097411072f0e6349009d8db2493e"
+    },
+    {
+      "path": "training/training/tests/test_observed_viewpoint_teacher.py",
+      "size_bytes": 7078,
+      "sha256": "3914de03387e0b6b4bf6719285ec9d19ed41ae5e0f95996162d51dbe440e0150"
+    },
+    {
+      "path": "training/training/tests/test_outdoor_bridge_queue.py",
+      "size_bytes": 3913,
+      "sha256": "8e425d858ce60c9cd4fb75af26e20fc4e0514ee3509e8c5fbe0bbfabefd1d16f"
+    },
+    {
+      "path": "training/training/tests/test_outdoor_curriculum.py",
+      "size_bytes": 3079,
+      "sha256": "782ed3308984b4b9fe21f242ef33b2aaecc91a73cb23a34edfeebbdd6ef84071"
+    },
+    {
+      "path": "training/training/tests/test_outer_boundary_hypothesis.py",
+      "size_bytes": 1581,
+      "sha256": "6a0372ddbeea94b2fa3ec571f6215abec0a10286106595504751943f2d8e7f19"
+    },
+    {
+      "path": "training/training/tests/test_panoramic_observation.py",
+      "size_bytes": 3970,
+      "sha256": "804b56f546f1a6571b1efd6b7b77c6dfac029c6783d74b129728d28022455c38"
+    },
+    {
+      "path": "training/training/tests/test_parallel_candidate_ppo.py",
+      "size_bytes": 3539,
+      "sha256": "741299c910d100bffa19dbc5a788b7cc157d5d4e3894202cdcc77773763c75c5"
+    },
+    {
+      "path": "training/training/tests/test_parallel_partial_audit.py",
+      "size_bytes": 5352,
+      "sha256": "61af4c76e3b79824eedbfce751064dddb1d0c5247a62bdf1311db686664e70bc"
+    },
+    {
+      "path": "training/training/tests/test_parallel_resume.py",
+      "size_bytes": 6334,
+      "sha256": "d4c3250a8a569a123a19ed8a14f65b1e0195fc7c390908861d43b62b8b8da534"
+    },
+    {
+      "path": "training/training/tests/test_pedestrians.py",
+      "size_bytes": 15407,
+      "sha256": "e4a206e37ea5242d603df90d837aa463ecdc1d79a0f94b9e6f7eda989ed6a603"
+    },
+    {
+      "path": "training/training/tests/test_peer_communication.py",
+      "size_bytes": 6985,
+      "sha256": "e13bc7849ee00dbe8df4754d96969464e60fafd4ab2bf777379d6090753b44b9"
+    },
+    {
+      "path": "training/training/tests/test_planned_scene_launch_envelope.py",
+      "size_bytes": 978,
+      "sha256": "9ef11a3af12ad4176187faae2251888cc74d7158ba2c3bf19f31ec36edf2dd07"
+    },
+    {
+      "path": "training/training/tests/test_planning_faults.py",
+      "size_bytes": 2624,
+      "sha256": "72dd16382db879c3da21bcfc47527bff6a0b8e78456e678660ba4de9db2b32cc"
+    },
+    {
+      "path": "training/training/tests/test_racer_rmappo.py",
+      "size_bytes": 9945,
+      "sha256": "d5e5cffcf5c005ca2bf0e2ce1ac3076ffce8dde56f5233f0301071f15533bd49"
+    },
+    {
+      "path": "training/training/tests/test_region_benchmark.py",
+      "size_bytes": 2583,
+      "sha256": "1b14d6179ff1aecf5aba987413d4bdad03f8df5d9c787ba4379c9531a2f920d5"
+    },
+    {
+      "path": "training/training/tests/test_region_feedback_rule.py",
+      "size_bytes": 2742,
+      "sha256": "f21569d47f3d8f2aaba7bb10a9c45db5e2323afcefa5da5fa6e1ef0c8a27d1c9"
+    },
+    {
+      "path": "training/training/tests/test_region_tasks.py",
+      "size_bytes": 9682,
+      "sha256": "a48b5cab58adfeae2770facb5ca97aebe208780cf219bfa1e913b7f21d5773e4"
+    },
+    {
+      "path": "training/training/tests/test_residual_epoch_review.py",
+      "size_bytes": 1992,
+      "sha256": "675e2ae04b38572e9fe26384c713e81bfa360099da3347ebfaaf345af6f80ceb"
+    },
+    {
+      "path": "training/training/tests/test_residual_layout_failure.py",
+      "size_bytes": 2604,
+      "sha256": "ce24227939f1cfd9d902bb2923c06a95600c538fa1380f22940233e538faf23c"
+    },
+    {
+      "path": "training/training/tests/test_residual_views.py",
+      "size_bytes": 5190,
+      "sha256": "efdd17bdf2e603bdc2000d030e35be39e3221ec927ad2f87c16ce0d50a9c1b0c"
+    },
+    {
+      "path": "training/training/tests/test_reviewed_epoch_eligibility.py",
+      "size_bytes": 1907,
+      "sha256": "7ff0778a7116eaa7650e1ba149d94b12550658a0008bbf21997448e10345ae35"
+    },
+    {
+      "path": "training/training/tests/test_reward_scale_diagnostic.py",
+      "size_bytes": 2125,
+      "sha256": "e1bebe687a5794099e82f68eedfab3e2172d217fc8a47a6dd2fa5af2cfd3a99e"
+    },
+    {
+      "path": "training/training/tests/test_routing_start_recovery.py",
+      "size_bytes": 6630,
+      "sha256": "a750bbc4c75855294cbeb3f3f4c2dcc2f0f5dff5de18fd06e712b695a894582d"
+    },
+    {
+      "path": "training/training/tests/test_rule_guidance.py",
+      "size_bytes": 6201,
+      "sha256": "6244159d72069356646b6ebe726e4d2f3eda24a5398de4c46be6eadf4063ad0c"
+    },
+    {
+      "path": "training/training/tests/test_scaling_continuation.py",
+      "size_bytes": 8211,
+      "sha256": "69535a4dfd79450f5ec2354ab402a04d1572a154a3a79a04e7f3bef3847e624f"
+    },
+    {
+      "path": "training/training/tests/test_scan_curriculum.py",
+      "size_bytes": 4942,
+      "sha256": "7309dee41e4b0430e3a29dea1349460c0dad5cabfc8d95c41c7606659623899f"
+    },
+    {
+      "path": "training/training/tests/test_scene_clearance.py",
+      "size_bytes": 3995,
+      "sha256": "f19469f716ba88c5143e417d61941df267b32aa040bd0c882a88a5f859274a56"
+    },
+    {
+      "path": "training/training/tests/test_shared_depth.py",
+      "size_bytes": 2935,
+      "sha256": "756a6aedb12dc906a558dde828e440e2d918c5e9f92ece5c34e6a67c1bfbccf8"
+    },
+    {
+      "path": "training/training/tests/test_shared_swarm_probe.py",
+      "size_bytes": 2159,
+      "sha256": "c5c3a925343f5886a4e9192941fef069a31a07251afd404980de02c241833887"
+    },
+    {
+      "path": "training/training/tests/test_student_viewpoint_policy.py",
+      "size_bytes": 17794,
+      "sha256": "c684ee27ca437542e57be81bad9bbcd597046dbf49b531c74416fbb3c1e8eeab"
+    },
+    {
+      "path": "training/training/tests/test_su17_flight_model.py",
+      "size_bytes": 5423,
+      "sha256": "2251e635d0adb01426112be1db146ec17dd9e383c515f76bac4f588bd5809d44"
+    },
+    {
+      "path": "training/training/tests/test_su17_yaw_control.py",
+      "size_bytes": 5158,
+      "sha256": "0fea7faa7b533dfae551150e81cc6c564e9acd35fb6875fb5df5dc74700fd9b5"
+    },
+    {
+      "path": "training/training/tests/test_successor_evidence.py",
+      "size_bytes": 3619,
+      "sha256": "b665accd16488580a40e505dbad8efb089a042f1638473e3de060e4350858e6b"
+    },
+    {
+      "path": "training/training/tests/test_survivor_evaluation.py",
+      "size_bytes": 6664,
+      "sha256": "f3d006044c517573ea675577a88d08bd3c40b7a45c4a7c84d8ab6027a4b4d061"
+    },
+    {
+      "path": "training/training/tests/test_task_completion.py",
+      "size_bytes": 6597,
+      "sha256": "28f758ac478b625f1743aada562b13c13b12e384c7da1bfb74a6c5e525003840"
+    },
+    {
+      "path": "training/training/tests/test_task_navigation.py",
+      "size_bytes": 6974,
+      "sha256": "f27fff9cfc164a124a41ec856937d5bcdcef25c98d29ef5f89f144642cef0b51"
+    },
+    {
+      "path": "training/training/tests/test_task_potential.py",
+      "size_bytes": 5418,
+      "sha256": "b98b89c9d3893479030b8746659d1e11e60bddd493d4a078beb46be59dd06b39"
+    },
+    {
+      "path": "training/training/tests/test_team_coverage_milestones.py",
+      "size_bytes": 9177,
+      "sha256": "cbb100bff0979f9559a71c12ddf976726dba51b9aef84f9fec6dc41992c9ed4a"
+    },
+    {
+      "path": "training/training/tests/test_tracking_boundary_margin.py",
+      "size_bytes": 4276,
+      "sha256": "2c30cf4d78e2bdd5a51123818c3ac9465093cb8194b31e1ea27517d97f5f4c19"
+    },
+    {
+      "path": "training/training/tests/test_vector_candidate.py",
+      "size_bytes": 3829,
+      "sha256": "1314bc96c4e2fd304a0620a9099da6a8377c9f254ccc0d2c1241cd3d6cc32cb3"
+    },
+    {
+      "path": "training/training/tests/test_vector_checkpoint.py",
+      "size_bytes": 15865,
+      "sha256": "43a4298518b9c3a806135ff4213577c46633a255bd2801ae786426ae7c6f4945"
+    },
+    {
+      "path": "training/training/tests/test_vector_control_barrier.py",
+      "size_bytes": 5096,
+      "sha256": "6d6f9f2315fb43dda019aa68b5b6c029fae8fa7ef1aeb8bfe3dd72e3c447a83d"
+    },
+    {
+      "path": "training/training/tests/test_vector_episode.py",
+      "size_bytes": 2942,
+      "sha256": "bde5d77a53929d242853d3f51d44fe6c73ff2ee5e32f5cd173de9b1ac6185563"
+    },
+    {
+      "path": "training/training/tests/test_vector_long_driver.py",
+      "size_bytes": 2870,
+      "sha256": "3e1e7e5dafee6c60177a0794a90f6761a3451d22a3a82ce73e732b508385d247"
+    },
+    {
+      "path": "training/training/tests/test_vector_retarget.py",
+      "size_bytes": 3242,
+      "sha256": "776b5fc695a97c57b380891ee30df6658120cb003ff243a07ecb91a4dd09ca45"
+    },
+    {
+      "path": "training/training/tests/test_vector_training_distribution.py",
+      "size_bytes": 2515,
+      "sha256": "24961e2e683a788ce3455213f6adf37b46561b85fede1c3b66e89f4d989bd3b4"
+    },
+    {
+      "path": "training/training/tests/test_velocity_agent_metrics.py",
+      "size_bytes": 1601,
+      "sha256": "6b311116588d2d45d028f7bfa3056147377c45fc3101235f713a186b4abedd66"
+    },
+    {
+      "path": "training/training/tests/test_velocity_coverage_diagnostics.py",
+      "size_bytes": 9481,
+      "sha256": "bc1bc619e4619503f8bfb4220434045dbbfc56c73d0d5c4efa6f9d8e9f9b5605"
+    },
+    {
+      "path": "training/training/tests/test_velocity_duration_boundary.py",
+      "size_bytes": 1051,
+      "sha256": "b3a85ea67885d0684b639d8f486d6b30e336ad1c3e5e6ec27c417caa887880fe"
+    },
+    {
+      "path": "training/training/tests/test_velocity_episode_clock.py",
+      "size_bytes": 4297,
+      "sha256": "7c6fffec1978317233386aba7a828437adcf0d3dfed0bb306fd0b4bb33f0db39"
+    },
+    {
+      "path": "training/training/tests/test_velocity_evaluation_media.py",
+      "size_bytes": 3387,
+      "sha256": "c23d7ca1ef1a0d6fe85bcabb1067e140acb9d8e32a559e7c883be8ad077d7a30"
+    },
+    {
+      "path": "training/training/tests/test_velocity_evaluation_pause.py",
+      "size_bytes": 3535,
+      "sha256": "da1eb19c0390e19995c04b36915d4fe3aa4e918f2ce2a5391ff3f8816aff68b7"
+    },
+    {
+      "path": "training/training/tests/test_velocity_exploration_v1.py",
+      "size_bytes": 27314,
+      "sha256": "e8652f8533ec9325bab251a36b7fb11df965465b1c542c6ced9742c93cdad48e"
+    },
+    {
+      "path": "training/training/tests/test_velocity_gradient_diagnostics.py",
+      "size_bytes": 2832,
+      "sha256": "494116577e88b38c21c7f758ed089e50fd8da25993be27d6af4b54b3e718d4ff"
+    },
+    {
+      "path": "training/training/tests/test_velocity_imitation.py",
+      "size_bytes": 8281,
+      "sha256": "21b500ed0b3b9194fee8329a91555dc714cb5466ff92efec02080b8097922d56"
+    },
+    {
+      "path": "training/training/tests/test_velocity_long_continuation.py",
+      "size_bytes": 2380,
+      "sha256": "1a5b0716519885249f9a274134766ebf254367d9297b5eb05a606ffb61326039"
+    },
+    {
+      "path": "training/training/tests/test_velocity_loop_recovery_v3.py",
+      "size_bytes": 9078,
+      "sha256": "23f7e964f8f0509918614c5b390e6571a93fd6e8282ac36750ab1955a47836ce"
+    },
+    {
+      "path": "training/training/tests/test_velocity_native_timing.py",
+      "size_bytes": 3459,
+      "sha256": "9d1b2ea75778466b21d7adf88f61b1061408c1e5e87be5df6f83980358d12b14"
+    },
+    {
+      "path": "training/training/tests/test_velocity_periodic_training.py",
+      "size_bytes": 6694,
+      "sha256": "ee582947fc10f4444daf8ce87b3ad49eb2f1e11fab4ab6661566f4fabc5631c9"
+    },
+    {
+      "path": "training/training/tests/test_velocity_reference.py",
+      "size_bytes": 4553,
+      "sha256": "084ce4088432fbea22de910d9e952ed706ca2ac5a46f2635a47f034f6cb04914"
+    },
+    {
+      "path": "training/training/tests/test_velocity_reference_ab.py",
+      "size_bytes": 1588,
+      "sha256": "06fa95aac20167e8b42502b9d2a7d637b1e288fb533e7ce81b7b1d590ec4ddad"
+    },
+    {
+      "path": "training/training/tests/test_velocity_resident_driver.py",
+      "size_bytes": 7887,
+      "sha256": "05d8c743cb83e3ca01472669b49d6a319e98f97e20fd5c0b8f428558cbdaefdf"
+    },
+    {
+      "path": "training/training/tests/test_velocity_stability_gate.py",
+      "size_bytes": 5474,
+      "sha256": "8ccb07fb96548a1b66cdace6010df922c723a9a4c66b36a2f7317f144062cdb6"
+    },
+    {
+      "path": "training/training/tests/test_velocity_training_diagnostics.py",
+      "size_bytes": 3360,
+      "sha256": "e6831d6cb22456f514a6e2a3e23d1ba133155992a2f4721327ac52eb0ee14166"
+    },
+    {
+      "path": "training/training/tests/test_velocity_volume95_fresh.py",
+      "size_bytes": 4505,
+      "sha256": "194d405cb8b769e22f9bc058369412525d14f73a699c52ee67de517f2f40b67f"
+    },
+    {
+      "path": "training/training/tests/test_view_retry.py",
+      "size_bytes": 9479,
+      "sha256": "55ba323a51f696aba14cd18e8de73bfd1b364e14e9dccca5cce89e5b507fd12e"
+    },
+    {
+      "path": "training/training/tests/test_viewpoint_teacher_matched.py",
+      "size_bytes": 2140,
+      "sha256": "a84cf8d73aa326ac9fdfa2e69a980cd376bff4193d11073942f7c42786aa5e8d"
+    },
+    {
+      "path": "training/training/tests/test_volume90_deployment_contract.py",
+      "size_bytes": 1813,
+      "sha256": "3af0723b22ea9845c3851ad10f8470768024d0787a693d5ec325a58738df484b"
+    },
+    {
+      "path": "training/training/tests/test_wall_teacher.py",
+      "size_bytes": 15440,
+      "sha256": "cc32d07af81688805033a67935c6cc39e3d2457ff2e4f84c1067d6172606fb71"
+    },
+    {
+      "path": "training/training/tests/test_whole_voxel_clearance.py",
+      "size_bytes": 4389,
+      "sha256": "0577a34e2bce475ef7b0a52b32ddfc479e50af2c51e1a42ea0fd060066939c92"
+    },
+    {
+      "path": "智能体开发交接_20261211.md",
+      "size_bytes": 28114,
+      "sha256": "1a66230b13749cea3dda7d481f26f00f7027413179f1534f88c21abfbc619bcf"
+    }
+  ]
+}

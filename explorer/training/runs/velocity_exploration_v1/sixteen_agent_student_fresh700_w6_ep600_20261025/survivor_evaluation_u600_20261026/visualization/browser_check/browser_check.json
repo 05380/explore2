@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "viewer initializes without error",
+    "actual u600 survivor reports",
+    "all three real maps complete",
+    "sixteen rows and correct retirement label",
+    "success separated from all-safe",
+    "teacher-free and wreck model disclosed",
+    "dead drones marked at end",
+    "rewind restores pre-failure alive display",
+    "three dimensional replay",
+    "mobile does not overflow"
+  ],
+  "javascript_errors": [],
+  "url": "http://127.0.0.1:8765/survivor_evaluation_u600_20261026/evaluation_web/index.html",
+  "actual_reports": 3
+}

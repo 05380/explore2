@@ -1,0 +1,42 @@
+{
+  "source_repository": "https://gitee.com/h287342/drone",
+  "commit": "4fa3fcdc7c361fa9026ae2dca370beed865d8151",
+  "date": "2026-10-16",
+  "adaptations": [
+    "px4_velocity_controller.py adapts type/helper imports and adds optional world-Z yaw-rate feedforward transformed into body XYZ; the None path preserves upstream heading-only arithmetic.",
+    "tensor_math.py contains the four required pure-torch helpers from the locked local MIT OmniDrones utils/torch.py.",
+    "isaac_model.py ports body-property initialization and aggregate-rotor-wrench apply_action from this commit's 1v1/third_party/omni_drones_v26/omni_drones/robots/drone/multirotor.py to Isaac 2023.1.",
+    "Body properties are authored in USD before PhysX initialization, then checked/set through tensors: Isaac 2023.1 otherwise integrates its first tick with the old Iris mass.",
+    "Mapping keeps its metre-sized collision envelope and D455M mount; Iris visual scale follows the upstream SU17 proxy.",
+    "flight_model.py selects every mapping drone for velocity_pid_v2, resets PID per world, and adds position correction only for trajectory callers.",
+    "2026-10-17: velocity_pid.py forwards optional yaw-rate reference without changing translation PID calculations. flight_model.py selects heading_only_v1 or rate_feedforward_v1, adapts all W x A agents and applies yaw-only gains; reference integration bounds wrapped heading error in velocity entry points. Adapted from the local 建图/核心文件/jiantu controller for separate Isaac 2023.1 A/B validation."
+  ],
+  "files": {
+    "px4_velocity_controller.py": {
+      "source_path": "1v1/third_party/omni_drones_v26/omni_drones/controllers/px4_velocity_controller.py",
+      "source_sha256": "ce8d27300e91b36a21a13df051146029e2eb6c7ce59102b65285f11c94129665",
+      "vendored_sha256": "d3cad92982650cf68a32a92c893af09f5ce76aa848678db9b9387a43eb4c8a37"
+    },
+    "px4_velocity_controller_su17.yaml": {
+      "source_path": "1v1/third_party/omni_drones_v26/omni_drones/controllers/px4_velocity_controller_su17.yaml",
+      "source_sha256": "cdd279edf8d664534d51feca6cc224b1bf190ed360ee6f88643cbc45996adbd2",
+      "vendored_sha256": "cdd279edf8d664534d51feca6cc224b1bf190ed360ee6f88643cbc45996adbd2"
+    },
+    "parameters.yaml": {
+      "source_path": "1v1/third_party/omni_drones_v26/omni_drones/robots/assets/usd/su17.yaml",
+      "source_sha256": "b7aa590e1801b74bbe5a454c9e444a4bacaeaabd3cda1e44eb610794e7bf3de8",
+      "vendored_sha256": "b7aa590e1801b74bbe5a454c9e444a4bacaeaabd3cda1e44eb610794e7bf3de8"
+    },
+    "velocity_pid.py": {
+      "source_path": "1v1/src/one_v_one/velocity_control.py",
+      "source_sha256": "f62e41a1d0bbff58f3bccab184a714184a97f7c91fe19e02285f9cdd0729e61f",
+      "vendored_sha256": "d9f8e986a8db5eafbdb64737ad44da113a7a943e680860d826c5615776c2ee2d"
+    },
+    "rotor_group.py": {
+      "source_path": "1v1/third_party/omni_drones_v26/omni_drones/actuators/rotor_group.py",
+      "source_sha256": "2b579fa86ef74cc9cc07a7c95b92a88fce0d0cfff133ff49ed08af9563ea5db4",
+      "vendored_sha256": "2b579fa86ef74cc9cc07a7c95b92a88fce0d0cfff133ff49ed08af9563ea5db4"
+    }
+  },
+  "local_adaptations_updated": "2026-10-17"
+}

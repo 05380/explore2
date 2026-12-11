@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "verified_at": "2026-10-25T09:01:32.493657+00:00",
+  "update": 1,
+  "agent_transitions": 24576,
+  "minibatch_updates": 96,
+  "wall_seconds": 68.75457089487463,
+  "approx_kl": 0.004124890461146909,
+  "early_stop_kl": 0.0,
+  "pose_imitation_loss": 0.15383886786488196,
+  "goal_head_gradient_norm": 0.34293487458489835,
+  "episode_terminations_in_rollout": 6,
+  "reward_mean": -0.3116033673286438,
+  "all_metrics_finite": true,
+  "frozen_source_files": 649,
+  "frozen_source_unchanged": true,
+  "full_mission_evaluation_completed": false
+}

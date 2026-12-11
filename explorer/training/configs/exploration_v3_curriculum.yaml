@@ -1,0 +1,168 @@
+# Development contract; NOT an automatic curriculum scheduler.
+# Executable stages declare task_config or a frozen suite_protocol/suite_driver.
+schema: exploration_v3_curriculum_plan_v1
+progression: manual_evidence_gated
+simulator: isaac_sim
+final_scene:
+  preview_config: planned_site_preview.yaml
+  world_size_m: [150.0, 150.0, 5.0]
+  agents: 16
+  buildings: 12
+  trees: 140
+  courtyard_walls: 8
+  launch_clear_size_m: [10.0, 10.0]
+  random_positions_and_yaw: true
+  preview_is_training_environment: false
+invariants:
+  camera_depth_m: [0.2, 5.0]
+  obstacle_outer_gap_m: 1.0
+  peer_outer_gap_m: 1.0
+  vehicle_config: exploration_v3_vehicle.yaml
+  decision_hz: 1.0
+  policy_pose_slots: 64
+  special_actions: [CONTINUE, WAIT]
+  actor_uses_scene_truth: false
+  reward_uses_measured_deduplicated_information: true
+  deployed_rule_region_allocation_and_assistance: true
+promotion_protocol:
+  # These apply before a stage is called mastered, not before a pilot starts.
+  minimum_evaluation_layouts_or_starts: 5
+  minimum_successful_evaluation_cases: 4
+  evaluation_modes: [greedy, seeded_categorical]
+  compare_to: [initial_weights, rule_feasibility]
+  no_collision_or_clearance_violation: true
+  newly_opened_cells_must_be_physically_entered: true
+  training_and_evaluation_layout_seeds_separate: true
+  retain_simpler_environment_rollouts_when_increasing_difficulty: true
+  increase_one_difficulty_axis_at_a_time: true
+stages:
+  - id: C0
+    name: stationary_active_observation
+    status: pilot_verified_not_mastered
+    agents: 1
+    task_config: exploration_v3_c0_scan.yaml
+    effective_xy_extent_m: [8.0, 8.0]
+    visible_room_boundaries_and_ceiling: true
+    interior_obstacles: 0
+    translation: false
+    candidate_headings: 8
+    episode_seconds: 32
+    competence: complementary real depth observations
+  - id: C1a
+    name: nearby_move_and_observe
+    status: five_case_validation_completed_not_promoted
+    validation_suite: ../experiments/c1_validation/suite.yaml
+    validation_evidence: ../runs/exploration_v3/c1_validation_20261008_five_cases/verification.json
+    # PPO passed the same 4/5 cases in both modes; frozen joint gate failed (rule: 1/5).
+    # Prospective C1b feasibility pilot requires a new protocol; no automatic promotion.
+    agents: 1
+    task_config: exploration_v3_c1_local_move.yaml
+    heldout_config: exploration_v3_c1_local_move_shift.yaml
+    effective_xy_extent_m: [8.0, 8.0]
+    visible_room_boundaries_and_ceiling: true
+    interior_obstacles: 0
+    nearby_positions: 4
+    max_local_translation_m: 1.5
+    candidate_headings_per_position: 4
+    current_position_heading_choices: 4
+    maximum_valid_pose_choices: 20
+    episode_seconds: 96
+    competence: distinct reached observation positions with new information
+    spatial_promotion: opened safe cells AND measured arrival/observation in those cells
+  - id: C1b
+    name: short_corridor_then_single_corner
+    status: outward_fixed_task_ablation_training_not_promoted
+    pilot_scene_extents_m: [[12.0, 8.0], [10.0, 8.0]]
+    pilot_evidence:
+      - ../runs/exploration_v3/c1b_straight_20261008_pilot/pilot_summary.json
+      - ../runs/exploration_v3/c1b_straight10_20261008_pilot/pilot_summary.json
+      - ../runs/exploration_v3/c1b_panorama_20261009/panorama_probe_summary.json
+      - ../runs/exploration_v3/c1b_panorama360_20261009/duration_summary.json
+      - ../runs/exploration_v3/c1b_arrival_parallel_20261009/brake_regression_summary.json
+      - ../runs/exploration_v3/c1b_arrival_parallel_20261009/initial_learning_comparison.json
+    # Panorama proposals improve local progress, but all 96 s outward gates still fail.
+    # Low-speed braking fix: same seed passed the complete 360 s single-scene gate.
+    # Earlier failed runs remain; greedy robustness and mastery are not established.
+    # Arrival-shaping and 2/3/4 independent-world scaling are a separate pilot.
+    agents: 1
+    effective_xy_extent_m: [12.0, 8.0]
+    interior_occluding_walls: [0, 1]
+    open_passage_width_m: [4.0, 5.0]
+    trees: 0
+    buildings: 0
+    episode_seconds: [96, 180, 360]
+    competence: sustained new-cell exploration through a simple occlusion
+  - id: C1c
+    name: roofless_and_open_outdoor_bridge
+    status: native_diagnostics_queued_not_promoted
+    agents: 1
+    suite_driver: ../training/scripts/run_outdoor_bridge.py
+    suite_protocol: ../runs/exploration_v3/c1c_outdoor_bridge_20261010/protocol.json
+    suite_status: ../runs/exploration_v3/c1c_outdoor_bridge_20261010/status.json
+    depends_on_course: c1b_outward_task_20261010_v2
+    open_outdoor_extent_m: [20.0, 20.0]
+    scenes: [roofless_courtyard, outdoor_trees, outdoor_mixed, outdoor_mixed_heldout]
+    open_outdoor_trees: 4
+    open_outdoor_buildings: [0, 1]
+    open_outdoor_boundary_walls: 0
+    ceiling: false
+    scene_geometry: simple_visible_collision_proxies
+    layout_seeds: [17, 41]
+    episode_seconds: 360
+    evaluations: 8
+    policy_updates: 0
+    competence: observed safe-space expansion and actual outward observation without enclosing walls
+  - id: C2a
+    name: sparse_small_random_trees
+    status: planned_not_connected
+    agents: 1
+    effective_xy_extent_m: [20.0, 20.0]
+    trees: [6, 10]
+    buildings: 0
+    courtyard_walls: [0, 1]
+    require_rule_sensor_observability_gate: true
+    competence: explore varied tree placements without memorizing one map
+  - id: C2b
+    name: small_random_mixed_site
+    status: planned_not_connected
+    agents: 1
+    effective_xy_extent_m: [40.0, 40.0]
+    trees: [14, 24]
+    buildings: [1, 2]
+    courtyard_walls: [0, 2]
+    require_rule_sensor_observability_gate: true
+    competence: move around a house and continue measured exploration
+  - id: C3a
+    name: two_then_four_agents_shared_map
+    status: planned_not_connected
+    agents: [2, 4]
+    effective_xy_extent_m: [40.0, 40.0]
+    trees: [14, 24]
+    buildings: [1, 2]
+    courtyard_walls: [0, 2]
+    competence: de-duplicated team progress, shared-map replanning and yielding
+  - id: C3b
+    name: four_then_eight_agents_larger_site
+    status: planned_not_connected
+    agents: [4, 8]
+    effective_xy_extent_m: [80.0, 80.0]
+    trees: [40, 70]
+    buildings: [3, 5]
+    courtyard_walls: [2, 4]
+    competence: assigned-region completion and assistance with communication
+  - id: C3c
+    name: sixteen_agent_final_site
+    status: planned_not_connected
+    agents: 16
+    effective_xy_extent_m: [150.0, 150.0]
+    trees: 140
+    buildings: 12
+    courtyard_walls: 8
+    randomized_layout_seeds: true
+    competence: full team exploration with region assistance and physical safety
+notes:
+  - Counts in planned stages are initial ranges; freeze each stage protocol before training.
+  - Empty space is not automatically easier with a 5 m front camera; invalid returns remain unknown.
+  - Test observability and certified connectivity before training a larger or sparser layout.
+  - Do not increase map area, occlusion, drone count and sensor noise simultaneously.
+  - Simpler-stage rollouts must be recollected with the current PPO policy; do not replay stale trajectories as on-policy data.

@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "training_steps": 3840,
+  "training_episodes": 40,
+  "updates": 40,
+  "independent_standard_evaluations": 6,
+  "recomputation_counts": {
+    "transitions_recomputed": 4608,
+    "episodes_checked": 46
+  },
+  "segments": [
+    {
+      "end": 768,
+      "mean_return": -0.3745096038317105,
+      "episodes_with_new_cell_observation": 4
+    },
+    {
+      "end": 1536,
+      "mean_return": 0.21173693020909598,
+      "episodes_with_new_cell_observation": 5
+    },
+    {
+      "end": 2304,
+      "mean_return": 0.02988591777536337,
+      "episodes_with_new_cell_observation": 3
+    },
+    {
+      "end": 3072,
+      "mean_return": 0.30013750728045346,
+      "episodes_with_new_cell_observation": 6
+    },
+    {
+      "end": 3840,
+      "mean_return": 0.8372628241344542,
+      "episodes_with_new_cell_observation": 6
+    }
+  ],
+  "script_sha256": "28d3fb55e20049a0abe00a637d681ccdbbc5462720eb3f05022a541dcdfcc0d6",
+  "scope": "Real audited C1a data only. Two parallel independent single-drone worlds, one training seed, no smoothing, no synthetic points. Curves do not establish convergence or multi-agent success."
+}

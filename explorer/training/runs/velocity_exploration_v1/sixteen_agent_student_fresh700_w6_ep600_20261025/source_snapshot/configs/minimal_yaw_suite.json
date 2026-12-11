@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "minimal_yaw_0.8",
+  "path_clearance_m": 0.5,
+  "cases": [
+    {
+      "id": "yaw_negative",
+      "group": "yaw",
+      "position_m": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "yaw_rad": -0.8
+    },
+    {
+      "id": "yaw_positive",
+      "group": "yaw",
+      "position_m": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "yaw_rad": 0.8
+    }
+  ],
+  "allow_yaw_only": true
+}

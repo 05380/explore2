@@ -1,0 +1,21 @@
+{
+  "requested_at": "2026-10-26T04:35:22.033212+00:00",
+  "checkpoint": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/resident_train/checkpoint_000600.pt",
+  "checkpoint_sha256": "9274b2e71b6fff8eefe2849f54ec2259964b32ad3c46e1f8a9803dd7d2445935",
+  "checkpoint_update": 600,
+  "checkpoint_agent_transitions": 14745600,
+  "evaluation_layout_seeds": [
+    20261020,
+    20261021,
+    20261022
+  ],
+  "episode_seconds": 600,
+  "steps": 6000,
+  "worlds": 1,
+  "agents_per_world": 16,
+  "collision_protocol": "individual_retirement_v1",
+  "baseline_run": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025",
+  "coverage_denominator": "same complete explorable free volume",
+  "training_or_weight_updates": false,
+  "controlled_fault_injection_only_in_preflight": true
+}

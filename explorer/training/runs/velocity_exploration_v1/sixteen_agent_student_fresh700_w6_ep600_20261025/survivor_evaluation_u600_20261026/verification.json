@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checkpoint_unchanged": true,
+  "frozen_source_unchanged": true,
+  "frozen_source_files": 654,
+  "native_jobs_exit_zero": true,
+  "maps": [
+    {
+      "seed": 20261020,
+      "pre_failure_prefix_max_position_difference_m": 0.0,
+      "prefix_samples": 327,
+      "failure_events": [
+        {
+          "agent": 1,
+          "time_s": 326.5,
+          "max_post_failure_position_change_m": 0.0,
+          "orphan_region_live_owner": 2
+        }
+      ],
+      "episode_ids": [
+        0
+      ],
+      "coverage_denominator_unchanged": true,
+      "final_coverage": 0.9245235919952393,
+      "surviving_agents": 15,
+      "static_collision_events": 1,
+      "peer_collision_events": 0
+    },
+    {
+      "seed": 20261021,
+      "pre_failure_prefix_max_position_difference_m": 0.0,
+      "prefix_samples": 601,
+      "failure_events": [],
+      "episode_ids": [
+        0
+      ],
+      "coverage_denominator_unchanged": true,
+      "final_coverage": 0.9616744518280029,
+      "surviving_agents": 16,
+      "static_collision_events": 0,
+      "peer_collision_events": 0
+    },
+    {
+      "seed": 20261022,
+      "pre_failure_prefix_max_position_difference_m": 0.0,
+      "prefix_samples": 117,
+      "failure_events": [
+        {
+          "agent": 4,
+          "time_s": 116.30000305175781,
+          "max_post_failure_position_change_m": 0.0,
+          "orphan_region_live_owner": 3
+        },
+        {
+          "agent": 5,
+          "time_s": 116.30000305175781,
+          "max_post_failure_position_change_m": 0.0,
+          "orphan_region_live_owner": 6
+        }
+      ],
+      "episode_ids": [
+        0
+      ],
+      "coverage_denominator_unchanged": true,
+      "final_coverage": 0.8689663410186768,
+      "surviving_agents": 14,
+      "static_collision_events": 0,
+      "peer_collision_events": 1
+    }
+  ],
+  "mean_coverage": 0.9183881282806396,
+  "baseline_mean_coverage": 0.7819876670837402,
+  "recovery_success_rate": 0.6666666666666666,
+  "strict_collision_free_success_rate": 0.3333333333333333,
+  "browser_checks": 10,
+  "javascript_errors": [],
+  "viewer_url": "http://127.0.0.1:8765/survivor_evaluation_u600_20261026/evaluation_web/index.html"
+}

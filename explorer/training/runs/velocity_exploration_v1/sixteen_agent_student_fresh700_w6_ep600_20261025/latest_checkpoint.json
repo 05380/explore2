@@ -1,0 +1,9 @@
+{
+  "checkpoint": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/resident_train/checkpoint_final.pt",
+  "long_run_update": 700,
+  "start": 0,
+  "end": 700,
+  "updates": 700,
+  "global_update": 700,
+  "agent_transitions": 17203200
+}

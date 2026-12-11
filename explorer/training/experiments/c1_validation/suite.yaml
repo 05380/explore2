@@ -1,0 +1,54 @@
+schema: c1a_validation_suite_v1
+scope: Five predeclared held-out starts or small room variations; no training.
+parent_run: ../../runs/exploration_v3/c1_continue_20261008_t_bcccis
+base_task: ../../configs/exploration_v3_c1_local_move.yaml
+checkpoints:
+  before: ../../runs/exploration_v3/c1_continue_20261008_t_bcccis/input_policy.pt
+  after: ../../runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/candidate_policy.pt
+steps: 96
+sampling_seed: 23
+max_parallel_native: 3
+minimum_free_gib: 20
+cases:
+  - id: southeast_start
+    room_center_xy_m: [0.0, 0.0]
+    room_half_size_xy_m: [4.0, 4.0]
+    spawn_position_m: [0.35, -0.35, 2.5]
+  - id: northwest_start
+    room_center_xy_m: [0.0, 0.0]
+    room_half_size_xy_m: [4.0, 4.0]
+    spawn_position_m: [-0.45, 0.25, 2.5]
+  - id: room_east
+    room_center_xy_m: [0.3, 0.0]
+    room_half_size_xy_m: [4.0, 4.0]
+    spawn_position_m: [-0.15, -0.15, 2.5]
+  - id: room_north
+    room_center_xy_m: [0.0, 0.3]
+    room_half_size_xy_m: [4.0, 4.0]
+    spawn_position_m: [0.15, 0.15, 2.5]
+  - id: rectangular_room
+    room_center_xy_m: [0.0, 0.0]
+    room_half_size_xy_m: [4.2, 3.8]
+    spawn_position_m: [0.0, 0.0, 2.5]
+case_gate:
+  minimum_new_voxels: 200
+  minimum_new_safe_cells: 2
+  minimum_distinct_new_cells_observed: 2
+  minimum_completed_goals: 2
+  minimum_path_length_m: 1.0
+  minimum_excursion_m: 0.6
+  minimum_outer_gap_m: 1.0
+  maximum_planner_failures: 0
+  maximum_safety_overrides: 0
+  maximum_safety_terminations: 0
+promotion_gate:
+  minimum_cases_passing_rule_and_both_final_modes: 4
+  minimum_improved_cases_per_mode: 3
+  all_native_and_independent_audits_passed: true
+  candidate_interface_reward_and_physics_unchanged: true
+notes:
+  - All starts use the existing zero-yaw reset; this suite does not test yaw generalization.
+  - A case is not replaced if rule or PPO fails its competence threshold.
+  - The same action seed is paired between the before and after models in each case.
+  - A failed competence threshold is recorded; native or integrity failure stops the suite.
+  - Passing this local C1a gate permits a C1b pilot, not a full-area or swarm success claim.

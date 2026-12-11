@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "verified_at": "2026-10-25T09:01:32.386452+00:00",
+  "actual_checkpoint": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/resident_train/checkpoint_start.pt",
+  "random_u0_checkpoint": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/checkpoint_initial_fresh.pt",
+  "actor_bitwise_matches": true,
+  "critic_bitwise_matches": true,
+  "update_index": 0,
+  "agent_transitions": 0,
+  "optimizer_empty": true,
+  "episode_seconds": 600.0,
+  "episode_steps": 6000,
+  "old_or_gate_checkpoint_loaded": false
+}

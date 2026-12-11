@@ -1,0 +1,352 @@
+# Experimental candidate proposal; defaults and camera calibration remain unchanged.
+# Tested with camera_wide90.yaml in candidate_access_20261006_p73c19l6.
+# PPO still chooses a frozen pose or CONTINUE/WAIT; this is not a learned model.
+schema: exploration_region_candidate_ppo_v2
+map:
+  frame_id: world
+  origin:
+  - -15.0
+  - -15.0
+  - 0.0
+  shape:
+  - 60
+  - 60
+  - 10
+  resolution: 0.5
+  surveyed_launch_min_m:
+  - -2.5
+  - -2.5
+  - 0.5
+  surveyed_launch_max_m:
+  - 2.5
+  - 2.5
+  - 4.5
+scene_override:
+  spawn_position_m:
+  - 0.0
+  - 0.0
+  - 2.5
+  obstacles:
+  - name: house_0
+    shape: box
+    position_m:
+    - 8
+    - 7
+    - 2.5
+    size_m:
+    - 4
+    - 5
+    - 5
+    color:
+    - 0.65
+    - 0.57
+    - 0.42
+  - name: house_1
+    shape: box
+    position_m:
+    - -8
+    - 7
+    - 2.25
+    size_m:
+    - 4
+    - 4
+    - 4.5
+    color:
+    - 0.65
+    - 0.57
+    - 0.42
+  - name: house_2
+    shape: box
+    position_m:
+    - 8
+    - -7
+    - 2.5
+    size_m:
+    - 5
+    - 4
+    - 5
+    color:
+    - 0.65
+    - 0.57
+    - 0.42
+  - name: house_3
+    shape: box
+    position_m:
+    - -8
+    - -8
+    - 2.5
+    size_m:
+    - 4
+    - 5
+    - 5
+    color:
+    - 0.65
+    - 0.57
+    - 0.42
+  - name: tree_0_trunk
+    shape: cylinder
+    position_m:
+    - 4.4
+    - 0
+    - 2.0999999999999996
+    size_m:
+    - 0.4
+    - 0.4
+    - 4.199999999999999
+    color:
+    - 0.35
+    - 0.21
+    - 0.1
+  - name: tree_0_crown
+    shape: sphere
+    position_m:
+    - 4.4
+    - 0
+    - 4.199999999999999
+    size_m:
+    - 2.8
+    - 2.8
+    - 2.8
+    color:
+    - 0.12
+    - 0.35
+    - 0.12
+  - name: tree_1_trunk
+    shape: cylinder
+    position_m:
+    - 3.8
+    - -5
+    - 2.1
+    size_m:
+    - 0.4
+    - 0.4
+    - 4.2
+    color:
+    - 0.35
+    - 0.21
+    - 0.1
+  - name: tree_1_crown
+    shape: sphere
+    position_m:
+    - 3.8
+    - -5
+    - 4.2
+    size_m:
+    - 2.4
+    - 2.4
+    - 2.4
+    color:
+    - 0.12
+    - 0.35
+    - 0.12
+  - name: tree_2_trunk
+    shape: cylinder
+    position_m:
+    - -4.4
+    - 4.2
+    - 2.1
+    size_m:
+    - 0.4
+    - 0.4
+    - 4.2
+    color:
+    - 0.35
+    - 0.21
+    - 0.1
+  - name: tree_2_crown
+    shape: sphere
+    position_m:
+    - -4.4
+    - 4.2
+    - 4.2
+    size_m:
+    - 2.6
+    - 2.6
+    - 2.6
+    color:
+    - 0.12
+    - 0.35
+    - 0.12
+  - name: tree_3_trunk
+    shape: cylinder
+    position_m:
+    - -3.8
+    - -5.4
+    - 2.15
+    size_m:
+    - 0.4
+    - 0.4
+    - 4.3
+    color:
+    - 0.35
+    - 0.21
+    - 0.1
+  - name: tree_3_crown
+    shape: sphere
+    position_m:
+    - -3.8
+    - -5.4
+    - 4.3
+    size_m:
+    - 2.6
+    - 2.6
+    - 2.6
+    color:
+    - 0.12
+    - 0.35
+    - 0.12
+  - name: tree_4_trunk
+    shape: cylinder
+    position_m:
+    - 0
+    - 8
+    - 2.15
+    size_m:
+    - 0.4
+    - 0.4
+    - 4.3
+    color:
+    - 0.35
+    - 0.21
+    - 0.1
+  - name: tree_4_crown
+    shape: sphere
+    position_m:
+    - 0
+    - 8
+    - 4.3
+    size_m:
+    - 3.0
+    - 3.0
+    - 3.0
+    color:
+    - 0.12
+    - 0.35
+    - 0.12
+  - name: tree_5_trunk
+    shape: cylinder
+    position_m:
+    - -8
+    - 0
+    - 2.0999999999999996
+    size_m:
+    - 0.4
+    - 0.4
+    - 4.199999999999999
+    color:
+    - 0.35
+    - 0.21
+    - 0.1
+  - name: tree_5_crown
+    shape: sphere
+    position_m:
+    - -8
+    - 0
+    - 4.199999999999999
+    size_m:
+    - 2.8
+    - 2.8
+    - 2.8
+    color:
+    - 0.12
+    - 0.35
+    - 0.12
+sensor:
+  kind: distance_to_image_plane
+  pixel_stride: 8
+  fusion_hz: 5.0
+planning:
+  clearance_mode: whole_voxel_euclidean
+  slots: 64
+  decision_hz: 1.0
+  local_route_m: 8.0
+  frontier_standoff_m: 3.0
+  tracking_margin_m: 0.15
+  reference_acceleration_fraction: 0.7
+execution:
+  backend: native_bspline
+  goal_position_tolerance_m: 0.2
+  goal_yaw_tolerance_rad: 0.2
+  max_arrival_speed_mps: 0.1
+mission:
+  goal_budget: 1000
+  min_completed_goals: 4
+  min_new_sensor_voxels: 500
+  min_path_length_m: 4.0
+  max_sim_time_s: 120.0
+  goal_timeout_s: 30.0
+  goal_cooldown_s: 30.0
+  max_plan_attempts: 12
+  require_exit_launch: true
+  candidate_utility: gain
+  min_continuous_outside_s: 10.0
+  min_max_excursion_m: 5.0
+  active_observation:
+    stagnation_s: 8.0
+    max_views: 56
+    max_positions: 8
+    subvoxel_offset_fraction: 0.48
+    selection: spatial_panorama_v1
+candidate_ppo:
+  seed: 7
+  device: cpu
+  total_steps: 32
+  rollout_steps: 16
+  episode_steps: 40
+  min_goal_commit_s: 4.0
+  epochs: 4
+  minibatch_size: 16
+  learning_rate: 0.0003
+  clip_ratio: 0.2
+  gamma: 0.99
+  gae_lambda: 0.95
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+  eval_steps: 16
+region_tasks:
+  grid_shape:
+  - 6
+  - 6
+  - 1
+  regions:
+    east:
+      lower:
+      - 5
+      - -5
+      - 0
+      upper:
+      - 15
+      - 5
+      - 5
+    north:
+      lower:
+      - -5
+      - 5
+      - 0
+      upper:
+      - 5
+      - 15
+      - 5
+    west:
+      lower:
+      - -15
+      - -5
+      - 0
+      upper:
+      - -5
+      - 5
+      - 5
+  training_region_cycle:
+  - east
+  - north
+  evaluation_region: east
+  reward:
+    assigned_weight: 1.0
+    shared_weight: 0.2
+comparison:
+  steps: 40
+  seed: 7
+  scope: single_scene_diagnostic_not_convergence
+diagnostic_scope: Matched 40s real-flight rule evaluations differing only in camera
+  FoV; no training or camera-default change

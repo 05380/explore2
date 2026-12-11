@@ -1,0 +1,246 @@
+candidate_ppo:
+  clip_ratio: 0.2
+  device: cpu
+  entropy_coef: 0.01
+  episode_steps: 96
+  epochs: 4
+  eval_steps: 96
+  gae_lambda: 0.95
+  gamma: 0.99
+  learning_rate: 0.0003
+  max_grad_norm: 0.5
+  min_goal_commit_s: 12.0
+  minibatch_size: 128
+  rollout_steps: 768
+  seed: 7
+  total_steps: 61440
+  value_coef: 0.5
+comparison:
+  scope: Fixed outward task with PPO choosing all concrete poses; no teacher action
+    substitution.
+  seed: 7
+  steps: 96
+  rule_selector: task_navigation_v1
+  network_action_mode: greedy
+  action_sampling_seed: 29
+diagnostic_scope: 96 s rule closed-loop diagnosis of task candidate coverage and settled
+  region arrival. No PPO learning claim.
+execution:
+  backend: native_bspline
+  goal_position_tolerance_m: 0.2
+  goal_yaw_tolerance_rad: 0.2
+  max_arrival_speed_mps: 0.1
+execution_feedback:
+  enabled: true
+map:
+  frame_id: world
+  origin:
+  - -15.0
+  - -15.0
+  - 0.0
+  resolution: 0.5
+  shape:
+  - 60
+  - 60
+  - 10
+  surveyed_launch_max_m:
+  - 2.5
+  - 2.5
+  - 4.5
+  surveyed_launch_min_m:
+  - -2.5
+  - -2.5
+  - 0.5
+mission:
+  active_observation:
+    selection: spatial_panorama_v1
+    max_positions: 8
+    max_views: 56
+    subvoxel_offset_fraction: 0.48
+  candidate_utility: gain
+  goal_budget: 1000
+  goal_cooldown_s: 30.0
+  goal_timeout_s: 30.0
+  max_plan_attempts: 12
+  max_sim_time_s: 360.0
+  min_completed_goals: 2
+  min_continuous_outside_s: 0.0
+  min_max_excursion_m: 0.6
+  min_new_sensor_voxels: 200
+  min_path_length_m: 1.0
+  require_exit_launch: false
+planning:
+  clearance_mode: whole_voxel_euclidean
+  continuous_start_recovery: true
+  decision_hz: 1.0
+  frontier_standoff_m: 3.0
+  local_route_m: 8.0
+  reference_acceleration_fraction: 0.7
+  slots: 64
+  tracking_margin_m: 0.15
+  retain_certified_hold_on_plan_rejection: true
+  braking_acceleration_fraction: 0.5
+  enforce_actual_dynamics: true
+  certified_wait_stop_max_s: 2.0
+region_tasks:
+  evaluation_region: east_patch
+  grid_shape:
+  - 12
+  - 12
+  - 1
+  regions:
+    east_patch:
+      lower:
+      - 2.5
+      - -2.5
+      - 0.0
+      upper:
+      - 5.0
+      - 2.5
+      - 5.0
+  reward:
+    assigned_weight: 10.0
+    shared_weight: 0.02
+  training_region_cycle:
+  - east_patch
+scene_override:
+  spawn_position_m:
+  - 0.0
+  - 0.0
+  - 2.5
+  obstacles:
+  - name: outdoor_tree_0_trunk
+    shape: cylinder
+    position_m:
+    - 3.6403424059046126
+    - -7.464539288410642
+    - 1.8
+    size_m:
+    - 0.5708291709127861
+    - 0.5708291709127861
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_0_crown
+    shape: sphere
+    position_m:
+    - 3.6403424059046126
+    - -7.464539288410642
+    - 3.8
+    size_m:
+    - 1.7270204568963197
+    - 1.7270204568963197
+    - 1.7270204568963197
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+  - name: outdoor_tree_1_trunk
+    shape: cylinder
+    position_m:
+    - -6.410454901817995
+    - 7.665560686213838
+    - 1.8
+    size_m:
+    - 0.45735547153346495
+    - 0.45735547153346495
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_1_crown
+    shape: sphere
+    position_m:
+    - -6.410454901817995
+    - 7.665560686213838
+    - 3.8
+    size_m:
+    - 2.016173062250352
+    - 2.016173062250352
+    - 2.016173062250352
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+  - name: outdoor_tree_2_trunk
+    shape: cylinder
+    position_m:
+    - -4.942108341736188
+    - -5.160197911693507
+    - 1.8
+    size_m:
+    - 0.5634007232454585
+    - 0.5634007232454585
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_2_crown
+    shape: sphere
+    position_m:
+    - -4.942108341736188
+    - -5.160197911693507
+    - 3.8
+    size_m:
+    - 1.8309789547669322
+    - 1.8309789547669322
+    - 1.8309789547669322
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+  - name: outdoor_tree_3_trunk
+    shape: cylinder
+    position_m:
+    - -0.7405979529078639
+    - 6.464545473667248
+    - 1.8
+    size_m:
+    - 0.5302332108999883
+    - 0.5302332108999883
+    - 3.6
+    color:
+    - 0.3
+    - 0.2
+    - 0.12
+  - name: outdoor_tree_3_crown
+    shape: sphere
+    position_m:
+    - -0.7405979529078639
+    - 6.464545473667248
+    - 3.8
+    size_m:
+    - 2.007462103434579
+    - 2.007462103434579
+    - 2.007462103434579
+    color:
+    - 0.18
+    - 0.4
+    - 0.14
+schema: exploration_task_navigation_ppo_v4
+sensor:
+  fusion_hz: 5.0
+  kind: distance_to_image_plane
+  pixel_stride: 8
+exploration_reward:
+  version: measured_progress_arrival_v2
+  connected_weight_per_m3: 0.002
+  voluntary_abandon_cost: 0.1
+  arrival_bonus: 0.1
+  max_arrivals_per_episode: 32
+outward_evaluation:
+  min_excursion_m: 3.0
+  min_continuous_outside_s: 10.0
+  far_view_min_x_m: 3.0
+task_navigation:
+  version: task_navigation_v1
+  slots: 16
+  max_positions: 4
+task_potential:
+  version: assigned_region_potential_v1
+  weight: 2.0
+  distance_scale_m: 8.0

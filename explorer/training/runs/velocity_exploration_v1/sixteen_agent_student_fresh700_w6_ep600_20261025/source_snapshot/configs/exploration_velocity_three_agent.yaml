@@ -1,0 +1,205 @@
+schema_version: 1
+policy:
+  version: velocity_exploration_v1
+  action_fields:
+  - body_vx
+  - body_vy
+  - world_vz
+  - yaw_rate
+  decentralized_execution: true
+  shared_actor: true
+  centralized_critic_during_training: true
+scenario:
+  size_m:
+  - 150.0
+  - 150.0
+  - 5.0
+  agents_per_world: 3
+  spawn: central_grid
+  buildings: 12
+  trees: 140
+  walls: 8
+  layout_style: irregular_clustered_v1
+  randomize_layout_each_reset: false
+  layout_randomization: full_complexity_static_pool_per_process
+  reshuffle_after_min_world_episodes: 32
+  rule_scheduler: three_radial_sectors_with_neighbor_support
+parallelism:
+  initial_worlds: 48
+  benchmark_world_counts:
+  - 8
+  - 12
+  - 16
+  - 24
+  - 32
+  - 40
+  - 48
+  reset_mode: independent_world
+  max_vram_fraction: 0.85
+  minimum_throughput_gain: 0.1
+timing:
+  physics_hz: 120.0
+  policy_hz: 10.0
+  map_fusion_hz: 5.0
+  scheduler_hz: 1.0
+  scheduler_event_triggered: true
+  episode_seconds: 240.0
+  episode_steps: 2400
+vehicle:
+  dimensions_m:
+  - 0.4
+  - 0.5
+  - 0.25
+  cruise_speed_mps: 1.5
+  max_speed_mps: 2.0
+  max_reverse_speed_mps: 0.3
+  max_lateral_speed_mps: 0.5
+  max_vertical_speed_mps: 0.5
+  max_acceleration_mps2: 2.0
+  max_yaw_rate_rps: 1.0
+  max_yaw_acceleration_rps2: 2.0
+  obstacle_surface_clearance_m: 1.0
+  inter_drone_surface_clearance_m: 1.0
+  inter_drone_distance_reference: surface_to_surface
+camera:
+  model: PXYZ-D455M
+  fixed_to_body: true
+  sensor_native_resolution:
+  - 640
+  - 360
+  simulation_render_resolution:
+  - 320
+  - 180
+  training_backend: warp_static_mesh
+  evaluation_backend: isaac_rtx
+  actor_resize:
+  - 64
+  - 40
+  min_depth_m: 0.2
+  max_depth_m: 10.0
+  miss_returns_clear_to_max_range: true
+observation:
+  depth_frame_stack: 4
+  local_map_channels:
+  - unknown
+  - free
+  - occupied
+  - assigned_region
+  - teammate_recent
+  local_map_shape_zyx:
+  - 8
+  - 32
+  - 32
+  local_map_resolution_m: 0.5
+  ego_dim: 15
+  task_dim: 12
+  neighbor_dim: 11
+  max_neighbors: 2
+  communication_radius_m: 30.0
+mapping:
+  resolution_m: 0.5
+  global_shape_zyx:
+  - 10
+  - 300
+  - 300
+  depth_pixel_stride: 4
+  evidence_free: -1
+  evidence_occupied: 2
+  evidence_limit: 6
+  safety_clearance_m: 1.0
+  responsibility_layout: radial_sectors
+  responsibility_regions: 3
+  responsibility_grid:
+  - 1
+  - 3
+  region_completion_fraction: 0.65
+  responsibility_reference_radius_m: 45.0
+  responsibility_coverage_mode: horizontal_columns
+network:
+  depth_feature_dim: 128
+  map_feature_dim: 128
+  attention_width: 128
+  attention_heads: 4
+  attention_layers: 2
+  gru_hidden_size: 256
+  initial_log_std: -0.7
+  critic_agent_state_dim: 32
+  critic_global_map_channels: 4
+reward:
+  total_scale: 0.25
+  assigned_new_voxel: 0.02
+  team_unique_new_voxel: 0.0008
+  information_gain_cap: 2.0
+  collision_terminal: -20.0
+  out_of_bounds_terminal: -20.0
+  near_obstacle_weight: 2.0
+  obstacle_surface_clearance_m: 1.0
+  predictive_obstacle_weight: 2.0
+  predictive_obstacle_horizon_s: 1.5
+  predictive_obstacle_samples: 3
+  near_peer_weight: 2.0
+  inter_drone_surface_clearance_m: 1.0
+  predictive_peer_weight: 3.0
+  predictive_peer_horizon_s: 5.0
+  rvo_peer_weight: 3.0
+  rvo_peer_horizon_s: 5.0
+  rvo_command_delay_s: 0.5
+  vehicle_dimensions_m:
+  - 0.4
+  - 0.5
+  - 0.25
+  action_delta_weight: 0.02
+  vertical_action_weight: 0.005
+  blind_motion_weight: 0.05
+  forward_view_lateral_ratio: 0.6
+  reference_yaw_action_weight: 0.05
+  reference_yaw_time_constant_s: 1.0
+  reference_forward_action_weight: 0.02
+  reference_forward_cruise_fraction: 0.75
+  step: -0.001
+  first_home_region_complete: 5.0
+  team_complete: 20.0
+  potential:
+    distance_scale_m: 45.0
+    distance_weight: 2.0
+    coverage_weight: 1.0
+    visibility_weight: 0.25
+    reference_yaw_weight: 0.5
+    reward_weight: 1.0
+ppo:
+  num_steps: 256
+  recurrent_sequence_length: 64
+  update_epochs: 4
+  num_minibatches: 24
+  learning_rate: 0.0002
+  learning_rate_schedule: linear
+  clip_ratio: 0.2
+  value_coefficient: 0.5
+  entropy_coefficient: 0.003
+  max_grad_norm: 0.5
+  target_kl: 0.015
+  gamma_per_second: 0.99
+  gamma_per_step: 0.99899547129175
+  gae_lambda_per_second: 0.95
+  gae_lambda_per_step: 0.9948838031081763
+training:
+  curriculum_enabled: false
+  total_agent_transitions: 3000000
+  checkpoint_interval_updates: 10
+  evaluation_interval_updates: 10
+  seed: 0
+  device: cuda:0
+  output_dir: training/runs/velocity_exploration_v1/three_agent_full_direct
+reset:
+  scope: whole_swarm_world
+  preserve_other_worlds: true
+  cleared_state:
+  - vehicle_state
+  - map
+  - information_ledger
+  - rule_assignment
+  - depth_history
+  - action_filter
+  - actor_memory
+  - episode_statistics
+  first_post_reset_frame_after_physics_sync: true

@@ -1,0 +1,29 @@
+# Historical S1 diagnostic regression profile. New user limits are recorded in
+# exploration_v3_vehicle.yaml and require native-planner integration/revalidation.
+schema: exploration_v3_s1
+map:
+  frame_id: world
+  origin: [-15.0, -15.0, 0.0]
+  shape: [60, 60, 10]
+  resolution: 0.5
+  # Explicit surveyed prior, NOT derived from scene objects, NOT novelty credit.
+  surveyed_launch_min_m: [-1.5, -1.5, 0.5]
+  surveyed_launch_max_m: [1.5, 1.5, 3.0]
+sensor:
+  kind: distance_to_image_plane
+  pixel_stride: 8
+  fusion_hz: 5.0
+planning:
+  slots: 64
+  decision_hz: 1.0
+  clearance_m: 0.5
+  local_route_m: 8.0
+  frontier_standoff_m: 1.5
+execution:
+  # Instrumentation only. Next: native ROS-free optimizer inspired by RACER.
+  backend: diagnostic_route_follower
+  # Diagnostic controller envelope; independent of the 0.5 m obstacle clearance.
+  # Keep the 1.5 m spawn away from the legacy controller reference clamp.
+  reference_boundary_margin_m: 0.5
+  cruise_mps: 0.35
+  max_duration_s: 20.0

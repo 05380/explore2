@@ -1,0 +1,31 @@
+schema: exploration_v3_s2_native
+map:
+  frame_id: world
+  origin: [-15.0, -15.0, 0.0]
+  shape: [60, 60, 10]
+  resolution: 0.5
+  # Explicit surveyed launch volume, independently checked against the fixture.
+  # This prior is NOT camera novelty, and does not expose other scene geometry.
+  surveyed_launch_min_m: [-2.5, -2.5, 0.5]
+  surveyed_launch_max_m: [2.5, 2.5, 4.5]
+scene_override:
+  spawn_position_m: [0.0, 0.0, 2.5]
+sensor:
+  kind: distance_to_image_plane
+  pixel_stride: 8
+  fusion_hz: 5.0
+planning:
+  slots: 64
+  decision_hz: 1.0
+  local_route_m: 8.0
+  frontier_standoff_m: 3.0
+  # Engineering allowance for this simulation check, not a measured real-UAV bound.
+  tracking_margin_m: 0.15
+execution:
+  backend: native_bspline
+  max_duration_s: 45.0
+  wait_trigger_s: 1.5
+  wait_hold_s: 2.0
+  goal_position_tolerance_m: 0.20
+  goal_yaw_tolerance_rad: 0.20
+  max_arrival_speed_mps: 0.10

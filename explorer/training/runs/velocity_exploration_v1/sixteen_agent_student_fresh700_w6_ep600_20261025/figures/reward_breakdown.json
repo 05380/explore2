@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "updates": 700,
+  "reward_scale": 0.25,
+  "component_keys": [
+    "reward/action_conditioned_obstacle",
+    "reward/action_smoothness",
+    "reward/blind_motion",
+    "reward/boundary_outward",
+    "reward/completion",
+    "reward/completion_quality",
+    "reward/coverage_milestone_80",
+    "reward/coverage_milestone_85",
+    "reward/information_gain",
+    "reward/late_information_gain",
+    "reward/near_obstacle",
+    "reward/near_peer",
+    "reward/predictive_obstacle",
+    "reward/predictive_peer",
+    "reward/reference_forward_style",
+    "reward/reference_yaw_style",
+    "reward/rule_potential",
+    "reward/rvo_peer",
+    "reward/step",
+    "reward/student_invalid_goal",
+    "reward/target_milestone",
+    "reward/terminal",
+    "reward/vertical_action"
+  ],
+  "maximum_reconstruction_error": 2.3294893514158588e-08,
+  "metrics_source": "/home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/visualization_metrics.jsonl"
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "name": "near_and_transfer_v1",
+  "path_clearance_m": 0.5,
+  "cases": [
+    {
+      "id": "original_open_target",
+      "group": "original",
+      "position_m": [
+        2.0,
+        -2.0,
+        1.8
+      ],
+      "yaw_rad": 0.0
+    },
+    {
+      "id": "near_0",
+      "group": "near",
+      "position_m": [
+        0.724444,
+        0.194114,
+        1.55
+      ],
+      "yaw_rad": 0.3
+    },
+    {
+      "id": "near_1",
+      "group": "near",
+      "position_m": [
+        0.27176,
+        1.014222,
+        1.75
+      ],
+      "yaw_rad": -0.3
+    },
+    {
+      "id": "near_2",
+      "group": "near",
+      "position_m": [
+        -0.53033,
+        0.53033,
+        1.55
+      ],
+      "yaw_rad": 0.3
+    },
+    {
+      "id": "near_3",
+      "group": "near",
+      "position_m": [
+        -1.014222,
+        -0.27176,
+        1.75
+      ],
+      "yaw_rad": -0.65
+    },
+    {
+      "id": "near_4",
+      "group": "near",
+      "position_m": [
+        -0.194114,
+        -0.724444,
+        1.55
+      ],
+      "yaw_rad": 0.65
+    },
+    {
+      "id": "near_5",
+      "group": "near",
+      "position_m": [
+        0.742462,
+        -0.742462,
+        1.75
+      ],
+      "yaw_rad": -0.65
+    },
+    {
+      "id": "transfer_0",
+      "group": "transfer",
+      "position_m": [
+        1.385641,
+        0.8,
+        1.8
+      ],
+      "yaw_rad": 1.5707963267948966
+    },
+    {
+      "id": "transfer_1",
+      "group": "transfer",
+      "position_m": [
+        0.0,
+        2.4,
+        2.0
+      ],
+      "yaw_rad": -1.5707963267948966
+    },
+    {
+      "id": "transfer_2",
+      "group": "transfer",
+      "position_m": [
+        -1.385641,
+        0.8,
+        1.8
+      ],
+      "yaw_rad": 1.5707963267948966
+    },
+    {
+      "id": "transfer_3",
+      "group": "transfer",
+      "position_m": [
+        -2.078461,
+        -1.2,
+        2.0
+      ],
+      "yaw_rad": -1.5707963267948966
+    },
+    {
+      "id": "transfer_4",
+      "group": "transfer",
+      "position_m": [
+        -0.0,
+        -1.6,
+        1.8
+      ],
+      "yaw_rad": 3.141592653589793
+    },
+    {
+      "id": "transfer_5",
+      "group": "transfer",
+      "position_m": [
+        2.078461,
+        -1.2,
+        2.0
+      ],
+      "yaw_rad": -3.141592653589793
+    }
+  ]
+}

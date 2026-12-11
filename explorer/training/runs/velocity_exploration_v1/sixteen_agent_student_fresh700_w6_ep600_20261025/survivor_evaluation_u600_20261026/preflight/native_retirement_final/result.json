@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "interface_check_only": true,
+  "controlled_failure_injection": true,
+  "checkpoint_update": 600,
+  "surviving_agents": 15,
+  "failed_agent": 4,
+  "healthy_states_preserved_at_retirement": true,
+  "shared_map_preserved_at_retirement": true,
+  "episode_ids_preserved": true,
+  "continuing_steps": 25,
+  "failed_agent_sensing_disabled": true,
+  "failed_agent_neighbor_masked": true,
+  "orphan_region_owner": 3,
+  "expert_pose_provider_active": false
+}

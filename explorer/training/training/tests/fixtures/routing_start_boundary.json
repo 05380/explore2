@@ -1,0 +1,49 @@
+{
+  "source": "runs/exploration_v3/reward_pair_20261007_8sk3wr1a/baseline_train/depth_frames/frame_01650.npz",
+  "source_sha256": "ca2583af5aec3f57b01431d9720f9e662d27cc965fbb9cbc6ec4a5c3dbe0943a",
+  "episode_id": "candidate_drone_0_3",
+  "revision": 208,
+  "time_s": 329.60001718997955,
+  "position_m": [
+    0.9859367609024048,
+    -1.008939266204834,
+    2.0253021717071533
+  ],
+  "required_center_clearance_m": 1.493693177121688,
+  "map": {
+    "frame_id": "world",
+    "origin": [
+      -15.0,
+      -15.0,
+      0.0
+    ],
+    "shape": [
+      60,
+      60,
+      10
+    ],
+    "resolution": 0.5,
+    "surveyed_launch_min_m": [
+      -2.5,
+      -2.5,
+      0.5
+    ],
+    "surveyed_launch_max_m": [
+      2.5,
+      2.5,
+      4.5
+    ]
+  },
+  "bounds": [
+    [
+      -14.5,
+      -14.5,
+      0.5
+    ],
+    [
+      14.5,
+      14.5,
+      4.5
+    ]
+  ]
+}

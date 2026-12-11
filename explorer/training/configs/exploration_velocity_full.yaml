@@ -1,0 +1,223 @@
+schema_version: 1
+
+policy:
+  version: velocity_exploration_v1
+  action_fields: [body_vx, body_vy, world_vz, yaw_rate]
+  decentralized_execution: true
+  shared_actor: true
+  centralized_critic_during_training: true
+
+scenario:
+  size_m: [150.0, 150.0, 5.0]
+  agents_per_world: 16
+  spawn: central_grid
+  buildings: 12
+  trees: 140
+  walls: 8
+  layout_style: irregular_clustered_v1
+  # Every parallel world receives a different full-complexity random layout.
+  # The Warp sensor owns one static mesh, so a process keeps those layouts for
+  # its whole lifetime.  Process-boundary reshuffling at the episode threshold
+  # below is a planned driver feature and is not automated yet.
+  randomize_layout_each_reset: false
+  layout_randomization: full_complexity_static_pool_per_process
+  reshuffle_after_min_world_episodes: 32  # planned process-driver threshold
+  rule_scheduler: responsibility_region_with_neighbor_support
+
+parallelism:
+  # Each world contains one complete 16-drone cooperative mission.  World
+  # resets are independent; the benchmark raises the count only while measured
+  # throughput improves and peak VRAM remains below the declared ceiling.
+  # End-to-end PPO measurements on the RTX 4090 selected 12 worlds:
+  # 8/10/12 worlds delivered about 690/763/846 agent samples per second.
+  initial_worlds: 12
+  benchmark_world_counts: [1, 2, 4, 6, 8, 10, 12]
+  reset_mode: independent_world
+  max_vram_fraction: 0.85
+  minimum_throughput_gain: 0.10
+
+timing:
+  physics_hz: 120.0
+  policy_hz: 10.0
+  map_fusion_hz: 5.0
+  scheduler_hz: 1.0
+  scheduler_event_triggered: true
+  episode_seconds: 180.0
+  episode_steps: 1800
+
+vehicle:
+  dimensions_m: [0.4, 0.5, 0.25]
+  cruise_speed_mps: 1.5
+  max_speed_mps: 2.0
+  # A single fixed forward depth camera cannot observe high-speed reverse or
+  # lateral flight. These remain available for local evasive motion, while
+  # sustained travel requires yawing the camera toward the velocity direction.
+  max_reverse_speed_mps: 0.3
+  max_lateral_speed_mps: 0.5
+  max_vertical_speed_mps: 0.5
+  max_acceleration_mps2: 2.0
+  max_yaw_rate_rps: 1.0
+  max_yaw_acceleration_rps2: 2.0
+  obstacle_surface_clearance_m: 1.0
+  inter_drone_surface_clearance_m: 1.0
+  inter_drone_distance_reference: surface_to_surface
+
+camera:
+  model: PXYZ-D455M
+  fixed_to_body: true
+  sensor_native_resolution: [640, 360]
+  # Training keeps the same calibrated field of view but renders half-size
+  # depth.  The actor already consumes 64x40; 320x180 removes most persistent
+  # RTX camera memory while retaining substantially denser map rays.
+  simulation_render_resolution: [320, 180]
+  training_backend: warp_static_mesh
+  evaluation_backend: isaac_rtx
+  actor_resize: [64, 40]
+  min_depth_m: 0.2
+  max_depth_m: 10.0
+  miss_returns_clear_to_max_range: true
+
+observation:
+  depth_frame_stack: 4
+  # The occupied channel is dilated on GPU by mapping.safety_clearance_m. The
+  # unknown channel stays independent so the policy may still enter unexplored
+  # space while seeing the margin around obstacles it has actually observed.
+  local_map_channels: [unknown, free, occupied, assigned_region, teammate_recent]
+  local_map_shape_zyx: [8, 32, 32]
+  local_map_resolution_m: 0.5
+  ego_dim: 15
+  task_dim: 12
+  neighbor_dim: 11
+  max_neighbors: 15
+  communication_radius_m: 30.0
+
+mapping:
+  resolution_m: 0.5
+  global_shape_zyx: [10, 300, 300]
+  depth_pixel_stride: 4
+  evidence_free: -1
+  evidence_occupied: 2
+  evidence_limit: 6
+  safety_clearance_m: 1.0
+  responsibility_layout: grid
+  responsibility_regions: 16
+  responsibility_coverage_mode: voxel_volume
+  responsibility_grid: [4, 4]
+  region_completion_fraction: 0.90
+
+network:
+  depth_feature_dim: 128
+  map_feature_dim: 128
+  attention_width: 128
+  attention_heads: 4
+  attention_layers: 2
+  gru_hidden_size: 256
+  initial_log_std: -0.7
+  critic_agent_state_dim: 32
+  critic_global_map_channels: 4
+
+reward:
+  # Preserve relative task/safety preferences while keeping critic returns and
+  # shared actor-critic gradient clipping well scaled.
+  total_scale: 0.25
+  # Task-local novelty dominates the smaller shared team credit. This prevents
+  # easy central observations by another agent from overwhelming travel toward
+  # a distant assigned region.
+  assigned_new_voxel: 0.02
+  # Keep broad, stable scanning valuable after responsibility travel has been
+  # learned. At 0.0008 the assigned term still dominates inside a task region,
+  # while the deterministic policy cannot outsource all scanning to action noise.
+  team_unique_new_voxel: 0.0008
+  information_gain_cap: 2.0
+  collision_terminal: -20.0
+  out_of_bounds_terminal: -20.0
+  near_obstacle_weight: 2.0
+  obstacle_surface_clearance_m: 1.0
+  predictive_obstacle_weight: 2.0
+  predictive_obstacle_horizon_s: 1.5
+  predictive_obstacle_samples: 3
+  near_peer_weight: 2.0
+  inter_drone_surface_clearance_m: 1.0
+  predictive_peer_weight: 2.0
+  predictive_peer_horizon_s: 5.0
+  rvo_peer_weight: 3.0
+  rvo_peer_horizon_s: 5.0
+  rvo_command_delay_s: 0.5
+  vehicle_dimensions_m: [0.4, 0.5, 0.25]
+  action_delta_weight: 0.02
+  vertical_action_weight: 0.005
+  # Penalize horizontal commands outside the fixed forward camera cone. This
+  # is guidance, not a planner: PPO still selects velocity and yaw directly.
+  blind_motion_weight: 0.05
+  forward_view_lateral_ratio: 0.6
+  # Immediate RACER-style directional guidance. The target is only a yaw-rate
+  # reference; PPO still chooses all four controls and may deviate for safety
+  # or information gain. This counters the zero-yaw/zero-motion local optimum
+  # seen in the first random-initialization run.
+  reference_yaw_action_weight: 0.05
+  reference_yaw_time_constant_s: 1.0
+  # Once the camera is aligned, weakly prefer cruise toward the current
+  # responsibility/frontier reference. Safety and measured information terms
+  # remain free to override it; no rule-generated path enters the actor.
+  reference_forward_action_weight: 0.02
+  reference_forward_cruise_fraction: 0.75
+  step: -0.001
+  first_home_region_complete: 5.0
+  team_complete: 20.0
+  potential:
+    # The rule supplies a reference direction and task-region measurements. It
+    # does not choose or execute a local target.  The policy can deviate whenever
+    # measured information gain or safety makes another motion preferable.
+    distance_scale_m: 30.0
+    distance_weight: 2.0
+    coverage_weight: 1.0
+    visibility_weight: 0.25
+    reference_yaw_weight: 0.5
+    reward_weight: 1.0
+
+ppo:
+  # 128 policy steps = 12.8 physical seconds. This is a rollout chunk, not an
+  # episode. With 12 worlds and 16 agents it yields 24576 agent transitions.
+  num_steps: 128
+  # Thirty-two 10 Hz steps retain 3.2 s of truncated BPTT, enough to learn a
+  # multi-second scan rather than relying on independent action noise. With
+  # 12 worlds this creates 48 world sequences per rollout; 16 mini-batches
+  # therefore contain three world sequences each.
+  recurrent_sequence_length: 32
+  update_epochs: 4
+  num_minibatches: 16
+  learning_rate: 0.0002
+  learning_rate_schedule: linear
+  clip_ratio: 0.2
+  value_coefficient: 0.5
+  entropy_coefficient: 0.003
+  max_grad_norm: 0.5
+  target_kl: 0.015
+  gamma_per_second: 0.99
+  gamma_per_step: 0.99899547129175
+  gae_lambda_per_second: 0.95
+  gae_lambda_per_step: 0.9948838031081763
+
+training:
+  curriculum_enabled: false
+  total_agent_transitions: 2000000
+  checkpoint_interval_updates: 25
+  evaluation_interval_updates: 25
+  seed: 0
+  device: cuda:0
+  output_dir: training/runs/velocity_exploration_v1/full_direct
+
+reset:
+  scope: whole_swarm_world
+  preserve_other_worlds: true
+  cleared_state:
+    - vehicle_state
+    - map
+    - information_ledger
+    - rule_assignment
+    - depth_history
+    - action_filter
+    - actor_memory
+    - episode_statistics
+  first_post_reset_frame_after_physics_sync: true
+

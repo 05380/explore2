@@ -1,0 +1,12 @@
+# 并行训练用 PX4 式速度—姿态—角速度级联控制参数。
+# 这些增益用于 SU17 代理模型的首轮仿真，不是从真机 PX4 参数文件导出的值。
+velocity_gain: [2.4, 2.4, 3.0]
+# 首轮增益采用较保守的姿态响应，减少大速度阶跃时的电机饱和。
+attitude_gain: [3.0, 3.0, 0.30]
+angular_rate_gain: [0.85, 0.85, 0.25]
+
+# 速度环输出的加速度与倾角保护，单位分别为 m/s^2 和 degree。
+acceleration_limit_xy: 5.0
+acceleration_limit_up: 4.0
+acceleration_limit_down: 3.0
+max_tilt_deg: 35.0

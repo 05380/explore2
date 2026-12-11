@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "name": "minimal_xy_1.1",
+  "path_clearance_m": 0.5,
+  "cases": [
+    {
+      "id": "x_negative",
+      "group": "x",
+      "position_m": [
+        -1.1,
+        0.0,
+        1.5
+      ],
+      "yaw_rad": 0.0
+    },
+    {
+      "id": "x_positive",
+      "group": "x",
+      "position_m": [
+        1.1,
+        0.0,
+        1.5
+      ],
+      "yaw_rad": 0.0
+    },
+    {
+      "id": "y_negative",
+      "group": "y",
+      "position_m": [
+        0.0,
+        -1.1,
+        1.5
+      ],
+      "yaw_rad": 0.0
+    },
+    {
+      "id": "y_positive",
+      "group": "y",
+      "position_m": [
+        0.0,
+        1.1,
+        1.5
+      ],
+      "yaw_rad": 0.0
+    }
+  ]
+}

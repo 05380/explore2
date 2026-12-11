@@ -1,0 +1,498 @@
+# MID360-only: 50 Hz policy, 150 Hz physics, 10 Hz rolling lidar and map fusion.
+# Top translation and occlusion boxes are APPROXIMATE; calibrate before hardware deployment.
+# Nominal 200k emitted rays/s; mapping retains 1/16 rays. No-return stays unknown.
+schema_version: 1
+policy:
+  version: velocity_exploration_v1
+  action_fields:
+  - body_vx
+  - body_vy
+  - world_vz
+  - yaw_rate
+  - goal_body_dx
+  - goal_body_dy
+  - goal_z
+  - goal_relative_yaw
+  decentralized_execution: true
+  shared_actor: true
+  centralized_critic_during_training: true
+  architecture: student_viewpoint_velocity_v1
+scenario:
+  size_m:
+  - 150.0
+  - 150.0
+  - 5.0
+  agents_per_world: 16
+  spawn: central_grid
+  buildings: 12
+  trees: 140
+  walls: 8
+  layout_style: irregular_clustered_v1
+  randomize_layout_each_reset: false
+  layout_randomization: full_complexity_static_pool_per_process
+  reshuffle_after_min_world_episodes: 32
+  rule_scheduler: radial_sectors_with_neighbor_support
+  spawn_heading: responsibility_outward
+parallelism:
+  initial_worlds: 6
+  benchmark_world_counts:
+  - 1
+  - 2
+  - 4
+  - 6
+  - 8
+  - 12
+  reset_mode: independent_world
+  max_vram_fraction: 0.85
+  minimum_throughput_gain: 0.1
+timing:
+  physics_hz: 150.0
+  policy_hz: 50.0
+  map_fusion_hz: 10.0
+  scheduler_hz: 1.0
+  scheduler_event_triggered: true
+  episode_seconds: 600.0
+  episode_steps: 30000
+  policy_clock_steps: 95000
+vehicle:
+  dimensions_m:
+  - 0.485
+  - 0.433
+  - 0.263
+  cruise_speed_mps: 1.5
+  max_speed_mps: 2.0
+  max_reverse_speed_mps: 0.3
+  max_lateral_speed_mps: 0.5
+  max_vertical_speed_mps: 0.5
+  max_acceleration_mps2: 2.0
+  max_yaw_rate_rps: 1.0
+  max_yaw_acceleration_rps2: 2.0
+  obstacle_surface_clearance_m: 1.0
+  inter_drone_surface_clearance_m: 1.0
+  inter_drone_distance_reference: surface_to_surface
+observation:
+  depth_frame_stack: 8
+  local_map_channels:
+  - unknown
+  - free
+  - occupied
+  - assigned_region
+  - teammate_recent
+  - flight_allowed
+  local_map_shape_zyx:
+  - 8
+  - 32
+  - 32
+  local_map_resolution_m: 0.5
+  ego_dim: 21
+  task_dim: 12
+  neighbor_dim: 11
+  max_neighbors: 15
+  communication_radius_m: 30.0
+  coverage_feature_version: observed_voxel_volume_v1
+  boundary_features: true
+  critic_state_version: normalized_position_v2
+  range_validity_and_age: true
+  sensor_feature_version: mid360_frames_pose_time_v3
+  scan_history_version: relative_pose_time_v3
+  range_encoder_version: circular_azimuth_v2
+mapping:
+  resolution_m: 0.5
+  global_shape_zyx:
+  - 10
+  - 300
+  - 300
+  depth_pixel_stride: 4
+  evidence_free: -1
+  evidence_occupied: 2
+  evidence_limit: 6
+  safety_clearance_m: 1.0
+  responsibility_layout: radial_sectors
+  responsibility_regions: 16
+  responsibility_grid:
+  - 4
+  - 4
+  region_completion_fraction: 0.9
+  responsibility_reference_radius_m: 45.0
+  responsibility_coverage_mode: voxel_volume
+  reference_mode: learned_viewpoint_pose_v1
+  team_completion_coverage: 0.9
+  evaluation_coverage_metric: explorable_free_volume_v1
+  hit_surface_epsilon_m: 0.0001
+  fusion_version: ray_endpoint_surface_inside_v2
+  viewpoint_reference:
+    planning_radius_m: 12.0
+    position_stride_m: 0.5
+    patch_size_m: 3.0
+    max_candidates: 32
+    yaw_bins: 8
+    rays_horizontal: 24
+    rays_vertical: 8
+    ray_step_m: 0.25
+    minimum_gain_voxels: 2
+    minimum_hold_seconds: 3.0
+    goal_timeout_seconds: 24.0
+    stagnation_seconds: 8.0
+    cooldown_seconds: 60.0
+    reached_distance_m: 0.75
+    reached_yaw_rad: 0.3
+    progress_distance_m: 0.3
+    progress_volume_m3: 0.5
+    scan_yaw_increment_rad: 1.5707963267948966
+    cooldown_slots: 16
+    failure_radius_m: 4.0
+    failure_cooldown_seconds: 180.0
+    failure_slots: 32
+    global_stride_m: 1.0
+    global_min_distance_m: 12.0
+    transfer_step_m: 5.0
+    boundary_reference_inset_m: 1.0
+    boundary_trigger_m: 1.5
+    outcome_gain_voxels: 2.0
+    destination_timeout_seconds: 120.0
+    destination_stagnation_seconds: 30.0
+    destination_progress_m: 1.0
+    destination_max_failures: 3
+    destination_cooldown_seconds: 180.0
+    destination_failure_radius_m: 6.0
+    destination_arrival_cooldown_seconds: 30.0
+    transfer_minimum_hold_seconds: 1.0
+    transfer_reached_distance_m: 1.25
+  large_patch_cleanup:
+    enabled: true
+    version: large_unknown_xy_v1
+    start_known_fraction: 0.8
+    refresh_seconds: 10.0
+    cell_size_m: 2.0
+    minimum_unknown_height_m: 2.0
+    minimum_column_fraction: 0.5
+    minimum_area_m2: 36.0
+    minimum_volume_m3: 60.0
+    maximum_tasks: 16
+    task_timeout_seconds: 300.0
+    task_stagnation_seconds: 45.0
+    route_progress_m: 1.0
+    observation_progress_m3: 2.0
+    failure_cooldown_seconds: 180.0
+    failure_slots: 16
+completion:
+  mode: bounded_cleanup
+  cleanup_seconds: 120.0
+  stagnation_seconds: 30.0
+  progress_fraction: 0.0001
+  task_aware: true
+  task_cleanup_seconds: 300.0
+network:
+  depth_feature_dim: 128
+  map_feature_dim: 128
+  attention_width: 128
+  attention_heads: 4
+  attention_layers: 2
+  gru_hidden_size: 256
+  initial_log_std: -0.7
+  critic_agent_state_dim: 40
+  critic_global_map_channels: 7
+  critic_privileged_version: geometry_pedestrians_v4
+  critic_privileged_agent_dim: 38
+  critic_policy_memory_dim: 256
+reward:
+  total_scale: 0.25
+  assigned_new_voxel: 0.0
+  team_unique_new_voxel: 0.0
+  information_gain_cap: 2.0
+  collision_terminal: -20.0
+  out_of_bounds_terminal: -20.0
+  near_obstacle_weight: 0.4
+  obstacle_surface_clearance_m: 1.0
+  predictive_obstacle_weight: 0.4
+  predictive_obstacle_horizon_s: 1.5
+  predictive_obstacle_samples: 3
+  action_conditioned_obstacle_weight: 0.6
+  action_conditioned_obstacle_safe_m: 2.0
+  action_conditioned_obstacle_horizon_s: 3.0
+  action_conditioned_obstacle_samples: 8
+  near_peer_weight: 0.4
+  inter_drone_surface_clearance_m: 1.0
+  predictive_peer_weight: 0.6
+  predictive_peer_horizon_s: 5.0
+  rvo_peer_weight: 0.6
+  rvo_peer_horizon_s: 5.0
+  rvo_command_delay_s: 0.5
+  vehicle_dimensions_m:
+  - 0.485
+  - 0.433
+  - 0.263
+  action_delta_weight: 0.1
+  vertical_action_weight: 0.001
+  # A 360-degree lidar does not make reverse/lateral motion intrinsically blind.
+  # Measured-map obstacle/peer penalties and conservative speed caps still apply.
+  blind_motion_weight: 0.0
+  forward_view_lateral_ratio: 0.6
+  reference_yaw_action_weight: 0.0
+  reference_yaw_time_constant_s: 1.0
+  reference_forward_action_weight: 0.0
+  reference_forward_cruise_fraction: 0.75
+  step: -0.0002
+  first_home_region_complete: 5.0
+  team_complete: 20.0
+  team_target_first_reached: 5.0
+  team_completion_quality: 10.0
+  potential:
+    distance_scale_m: 12.0
+    distance_weight: 0.0
+    coverage_weight: 1.0
+    visibility_weight: 0.25
+    visibility_source: occluded_first_unknown_v2
+    reference_yaw_weight: 0.0
+    reward_weight: 1.0
+    reference_height_weight: 0.0
+  assigned_new_area_m2: 0.0
+  team_unique_new_area_m2: 0.0
+  assigned_new_free_volume_m3: 0.12
+  team_unique_new_free_volume_m3: 0.0048
+  team_coverage_milestones:
+  - coverage: 0.8
+    reward: 2.0
+  - coverage: 0.85
+    reward: 3.0
+  coverage_milestone_version: first_safe_team_volume_v1
+  information_gain_coverage_ramp:
+    version: team_free_volume_before_linear_v1
+    start_coverage: 0.8
+    full_coverage: 0.9
+    max_multiplier: 3.0
+  boundary_outward_weight: 0.04
+  boundary_penalty_margin_m: 2.0
+ppo:
+  num_steps: 1280
+  recurrent_sequence_length: 320
+  update_epochs: 4
+  num_minibatches: 24
+  learning_rate: 3.0e-05
+  learning_rate_schedule: long_run_warmup_cosine
+  clip_ratio: 0.2
+  value_coefficient: 0.5
+  entropy_coefficient: 0.003
+  max_grad_norm: 0.5
+  target_kl: 0.015
+  gamma_per_second: 0.99
+  gamma_per_step: 0.9997990134834266
+  gae_lambda_per_second: 0.95
+  gae_lambda_per_step: 0.9989746601327679
+  long_run_schedule:
+    origin_update: 0
+    total_updates: 700
+    warmup_updates: 20
+    start_lr: 3.0e-05
+    peak_lr: 0.0001
+    minimum_lr: 1.0e-05
+  value_clip_range: 0.2
+  gradient_clip_mode: separate_actor_critic
+training:
+  curriculum_enabled: false
+  total_agent_transitions: 86016000
+  checkpoint_interval_updates: 30
+  evaluation_interval_updates: 30
+  evaluation_continuation: pause_resident_worlds
+  evaluation_min_free_vram_gib: 7.0
+  evaluation_render_trajectories: true
+  seed: 0
+  device: cuda:0
+  output_dir: runs/velocity_exploration_v1/sixteen_agent_mid360_50hz_v4_pedestrians
+  long_run_offset_updates: 0
+  evaluation_startup_attempts: 2
+  evaluation_startup_retry_seconds: 10.0
+  isaac_cache_seed_dir: /home/lww4090/racer_ws/src/RACER-main/training/runs/velocity_exploration_v1/sixteen_agent_student_fresh700_w6_ep600_20261025/preflight/cache_seed
+reset:
+  scope: whole_swarm_world
+  preserve_other_worlds: true
+  cleared_state:
+  - vehicle_state
+  - map
+  - information_ledger
+  - rule_assignment
+  - depth_history
+  - action_filter
+  - actor_memory
+  - episode_statistics
+  - completion_phase
+  - reward_milestones
+  - viewpoint_reference
+  - large_patch_cleanup
+  - lidar_scan
+  - lidar_validity_history
+  - pedestrian_tracks
+  - pending_static_endpoints
+  first_post_reset_frame_after_physics_sync: true
+training_teacher:
+  enabled: false
+  reward_enabled: false
+  imitation_enabled: false
+  version: observed_viewpoint_teacher_v1
+  imitation_initial_weight: 0.1
+  imitation_decay_transitions: 1000000
+  height_m: 1.5
+  cruise_mps: 0.8
+  initial_scan_seconds: 8.0
+deployment_validation:
+  evaluation_only: false
+  nominal_agents: 16
+  acceptance_coverage: 0.9
+  preferred_coverage: 0.95
+  fault_handling: external_rules_not_ppo_retraining
+  native_failure_injection_integrated: false
+  phase: sixteen_agent_student_pose_teacher_50hz
+evaluation:
+  save_observed_state: true
+  render_fused_maps: true
+student_viewpoint:
+  dynamic_obstacle_version: tracked_cylinders_v1
+  fusion_version: modality_attention_gru_v3
+  goal_schedule_version: committed_pose_v3
+  minimum_hold_s: 0.5
+  maximum_hold_s: 1.0
+  reached_distance_m: 0.75
+  reached_yaw_rad: 0.35
+  decision_hz: 10.0
+  horizontal_range_m: 12.0
+  global_shape_zyx:
+  - 4
+  - 24
+  - 24
+  initial_goal_log_std: -1.5
+  invalid_goal_penalty: 0.2
+  teacher:
+    enabled: true
+    initial_weight: 1.0
+    final_weight: 0.0
+    decay_transitions: 51609600
+perception:
+  type: mid360_lidar_v1
+  model: Livox MID360
+  scan_pattern: nonrepeating_uniform_surrogate_v1
+  body_axes: FLU
+  rotation_convention: Rz_yaw_Ry_pitch_Rx_roll
+  mount_position_body_m:
+  - 0.0
+  - 0.0
+  - 0.12
+  mount_position_source: approximate_top_mount_requires_measurement_from_body_origin
+  mount_rpy_deg:
+  - 0.0
+  - 15.0
+  - 0.0
+  horizontal_fov_deg: 360.0
+  vertical_fov_deg:
+  - -7.0
+  - 52.0
+  scan_hz: 10.0
+  point_rate_hz: 200000
+  min_range_m: 0.3
+  hardware_blind_range_m: 0.1
+  max_range_m: 40.0
+  no_return_policy: unknown
+  actor_image_size:
+  - 64
+  - 40
+  mapping_ray_stride: 16
+  fusion_chunk_rays: 128
+  map_ray_scoring:
+    version: occluded_first_unknown_v2
+    rays_horizontal: 24
+    rays_vertical: 8
+    ray_step_m: 0.25
+    pose_batch_size: 32
+  self_occlusion_geometry_source: approximate_body_and_mount_boxes_not_calibrated_CAD
+  self_occlusion_boxes:
+  - name: body
+    center_m:
+    - 0.0
+    - 0.0
+    - -0.015
+    size_m:
+    - 0.3
+    - 0.22
+    - 0.12
+  - name: front_guard
+    center_m:
+    - 0.235
+    - 0.0
+    - 0.0
+    size_m:
+    - 0.015
+    - 0.433
+    - 0.1
+  - name: rear_guard
+    center_m:
+    - -0.235
+    - 0.0
+    - 0.0
+    size_m:
+    - 0.015
+    - 0.433
+    - 0.1
+  - name: left_guard
+    center_m:
+    - 0.0
+    - 0.21
+    - 0.0
+    size_m:
+    - 0.455
+    - 0.013
+    - 0.1
+  - name: right_guard
+    center_m:
+    - 0.0
+    - -0.21
+    - 0.0
+    size_m:
+    - 0.455
+    - 0.013
+    - 0.1
+  - name: lidar_bracket
+    center_m:
+    - 0.0
+    - 0.0
+    - 0.065
+    size_m:
+    - 0.07
+    - 0.065
+    - 0.03
+
+# Moving truth cylinders affect rays/collision/reward, never Actor track features.
+dynamic_pedestrians:
+  enabled: true
+  version: mid360_tracked_pedestrians_v1
+  seed: 1701
+  count: 8
+  radius_m: 0.3
+  height_m: 1.75
+  speed_mps: [0.4, 1.5]
+  path_half_length_m: 5.0
+  safe_margin_m: 1.0
+  prediction_horizon_s: 3.0
+  near_weight: 0.4
+  ttc_weight: 0.6
+  perception:
+    azimuth_bins: 720
+    range_bin_m: 0.25
+    cluster_voxel_m: 0.3
+    minimum_points: 5
+    minimum_visible_height_m: 0.2
+    maximum_diameter_m: 1.4
+    minimum_radius_m: 0.3
+    minimum_height_m: 1.75
+    surface_center_offset_m: 0.12
+    ground_z_m: 0.0
+    maximum_tracks: 24
+    actor_slots: 8
+    confirmation_hits: 3
+    measurement_std_m: 0.2
+    acceleration_std_mps2: 1.5
+    association_mahalanobis_sq: 11.34
+    association_distance_m: 1.5
+    track_timeout_s: 1.0
+    map_exclusion_margin_m: 0.2
+    static_confirmation_scans: 6
+    static_confirmation_s: 0.5
+    static_evidence_timeout_s: 2.0

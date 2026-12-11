@@ -1,0 +1,237 @@
+# Independent shorter-corridor curriculum; no camera or clearance relaxation.
+candidate_ppo:
+  clip_ratio: 0.2
+  device: cpu
+  entropy_coef: 0.01
+  episode_steps: 360
+  epochs: 4
+  eval_steps: 360
+  gae_lambda: 0.95
+  gamma: 0.99
+  learning_rate: 0.0003
+  max_grad_norm: 0.5
+  min_goal_commit_s: 12.0
+  minibatch_size: 32
+  rollout_steps: 128
+  seed: 7
+  total_steps: 8192
+  value_coef: 0.5
+comparison:
+  scope: short_corridor_observability_curriculum_gate_not_original_corridor_success
+  seed: 7
+  steps: 360
+  rule_selector: measured_feedback_v1
+diagnostic_scope: 'Separate easier course: east end wall x=7.2 instead of 8.0, same
+  doorway, launch prior, fixed 0.2-5 m camera and safety. Corrected principal point.
+  Rule gate only.'
+execution:
+  backend: native_bspline
+  goal_position_tolerance_m: 0.2
+  goal_yaw_tolerance_rad: 0.2
+  max_arrival_speed_mps: 0.1
+execution_feedback:
+  enabled: true
+map:
+  frame_id: world
+  origin:
+  - -15.0
+  - -15.0
+  - 0.0
+  resolution: 0.5
+  shape:
+  - 60
+  - 60
+  - 10
+  surveyed_launch_max_m:
+  - 2.5
+  - 2.5
+  - 4.5
+  surveyed_launch_min_m:
+  - -2.5
+  - -2.5
+  - 0.5
+mission:
+  active_observation:
+    max_positions: 8
+    max_views: 56
+    selection: spatial_panorama_v1
+    stagnation_s: 8.0
+    subvoxel_offset_fraction: 0.48
+  candidate_utility: gain
+  goal_budget: 1000
+  goal_cooldown_s: 30.0
+  goal_timeout_s: 30.0
+  max_plan_attempts: 12
+  max_sim_time_s: 360.0
+  min_completed_goals: 4
+  min_continuous_outside_s: 10.0
+  min_max_excursion_m: 5.0
+  min_new_sensor_voxels: 500
+  min_path_length_m: 4.0
+  require_exit_launch: true
+planning:
+  clearance_mode: whole_voxel_euclidean
+  continuous_start_recovery: true
+  decision_hz: 1.0
+  frontier_standoff_m: 3.0
+  local_route_m: 8.0
+  reference_acceleration_fraction: 0.7
+  slots: 64
+  tracking_margin_m: 0.15
+  retain_certified_hold_on_plan_rejection: true
+  braking_acceleration_fraction: 0.5
+  enforce_actual_dynamics: true
+  certified_wait_stop_max_s: 2.0
+region_tasks:
+  evaluation_region: east
+  grid_shape:
+  - 6
+  - 6
+  - 1
+  regions:
+    east:
+      lower:
+      - 0
+      - -5
+      - 0
+      upper:
+      - 10
+      - 5
+      - 5
+    north:
+      lower:
+      - -5
+      - 0
+      - 0
+      upper:
+      - 5
+      - 5
+      - 5
+    west:
+      lower:
+      - -5
+      - -5
+      - 0
+      upper:
+      - 0
+      - 5
+      - 5
+  reward:
+    assigned_weight: 1.0
+    shared_weight: 0.2
+  training_region_cycle:
+  - east
+  - north
+scene_override:
+  obstacles:
+  - name: corridor_west
+    shape: box
+    position_m:
+    - -4.0
+    - 0.0
+    - 2.5
+    size_m:
+    - 0.2
+    - 8.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: corridor_east
+    shape: box
+    position_m:
+    - 7.2
+    - 0.0
+    - 2.5
+    size_m:
+    - 0.2
+    - 8.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: corridor_south
+    shape: box
+    position_m:
+    - 2.0
+    - -4.0
+    - 2.5
+    size_m:
+    - 12.2
+    - 0.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: corridor_north
+    shape: box
+    position_m:
+    - 2.0
+    - 4.0
+    - 2.5
+    size_m:
+    - 12.2
+    - 0.2
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: door_south
+    shape: box
+    position_m:
+    - 4.0
+    - -3.15
+    - 2.5
+    size_m:
+    - 0.2
+    - 1.9
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: door_north
+    shape: box
+    position_m:
+    - 4.0
+    - 3.15
+    - 2.5
+    size_m:
+    - 0.2
+    - 1.9
+    - 5.0
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  - name: corridor_ceiling
+    shape: box
+    position_m:
+    - 2.0
+    - 0.0
+    - 4.8
+    size_m:
+    - 12.2
+    - 8.2
+    - 0.2
+    color:
+    - 0.65
+    - 0.65
+    - 0.65
+  spawn_position_m:
+  - 0.0
+  - 0.0
+  - 2.5
+schema: exploration_region_outcome_ppo_v3
+sensor:
+  fusion_hz: 5.0
+  kind: distance_to_image_plane
+  pixel_stride: 8
+exploration_reward:
+  version: measured_progress_v1
+  connected_weight_per_m3: 0.2
+  voluntary_abandon_cost: 0.1

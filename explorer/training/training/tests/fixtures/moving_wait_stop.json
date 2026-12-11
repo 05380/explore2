@@ -1,0 +1,571 @@
+{
+  "state": {
+    "position_m": [
+      -0.8048118948936462,
+      -0.06398698687553406,
+      2.206404447555542
+    ],
+    "orientation_wxyz": [
+      0.9756833910942078,
+      -0.006360527593642473,
+      -0.023224854841828346,
+      -0.21785777807235718
+    ],
+    "linear_velocity_mps": [
+      -0.021504445001482964,
+      -1.307569146156311,
+      -0.0947907492518425
+    ],
+    "angular_velocity_rps": [
+      -0.18410906195640564,
+      -0.00246881484054029,
+      0.21369117498397827
+    ],
+    "speed_mps": 1.3111768960952759,
+    "yaw_rad": -0.43931224942207336,
+    "up_z": 0.9988401532173157,
+    "max_contact_force_n": 0.0,
+    "contact_body_force_n": {
+      "/World/envs/env_0/Hummingbird_0/base_link": 0.0,
+      "/World/envs/env_0/Hummingbird_0/rotor_0": 0.0,
+      "/World/envs/env_0/Hummingbird_0/rotor_1": 0.0,
+      "/World/envs/env_0/Hummingbird_0/rotor_2": 0.0,
+      "/World/envs/env_0/Hummingbird_0/rotor_3": 0.0
+    },
+    "contact_geometry_bodies": [],
+    "collision_bodies": [],
+    "collision": false,
+    "out_of_bounds": false,
+    "finite": true,
+    "timing_step": {
+      "physics_steps": 6,
+      "physics_time_s": 0.05000000260770321,
+      "controller_updates": 6,
+      "force_applications": 6
+    },
+    "physics_time_s": 606.3500316236168,
+    "reference_position_m": [
+      -0.821332056835646,
+      -0.06585134506548448,
+      2.215892127967638
+    ],
+    "reference_velocity_mps": [
+      -0.030110695121904812,
+      -1.2639492403298118,
+      -0.10135006044890045
+    ],
+    "reference_acceleration_mps2": [
+      -0.31222106082620327,
+      0.3831354639759117,
+      -0.30092565625942247
+    ],
+    "reference_yaw_rad": -0.2998165987935614,
+    "substeps": [
+      {
+        "time_s": 606.3083649547771,
+        "position_m": [
+          -0.8041945695877075,
+          -0.009192505851387978,
+          2.2101690769195557
+        ],
+        "velocity_mps": [
+          -0.004792438820004463,
+          -1.3257662057876587,
+          -0.08357422053813934
+        ],
+        "acceleration_mps2": 0.6273922324180603,
+        "yaw_rate_rps": 0.22468684613704681,
+        "tracking_error_m": 0.01918927952647209
+      },
+      {
+        "time_s": 606.316698288545,
+        "position_m": [
+          -0.8042622208595276,
+          -0.020212087780237198,
+          2.209453582763672
+        ],
+        "velocity_mps": [
+          -0.008135640993714333,
+          -1.3223496675491333,
+          -0.08585627377033234
+        ],
+        "acceleration_mps2": 0.6356319189071655,
+        "yaw_rate_rps": 0.22357819974422455,
+        "tracking_error_m": 0.019176209345459938
+      },
+      {
+        "time_s": 606.325031622313,
+        "position_m": [
+          -0.8043579459190369,
+          -0.03120223432779312,
+          2.20871901512146
+        ],
+        "velocity_mps": [
+          -0.011480248533189297,
+          -1.3188179731369019,
+          -0.08811943978071213
+        ],
+        "acceleration_mps2": 0.6437771320343018,
+        "yaw_rate_rps": 0.2228093147277832,
+        "tracking_error_m": 0.01916542835533619
+      },
+      {
+        "time_s": 606.3333649560809,
+        "position_m": [
+          -0.8044814467430115,
+          -0.04216202348470688,
+          2.207965850830078
+        ],
+        "velocity_mps": [
+          -0.014822925440967083,
+          -1.3151750564575195,
+          -0.09036315232515335
+        ],
+        "acceleration_mps2": 0.6515300869941711,
+        "yaw_rate_rps": 0.22261619567871094,
+        "tracking_error_m": 0.019156381487846375
+      },
+      {
+        "time_s": 606.3416982898489,
+        "position_m": [
+          -0.8046329021453857,
+          -0.05309057980775833,
+          2.2071945667266846
+        ],
+        "velocity_mps": [
+          -0.018163546919822693,
+          -1.3114254474639893,
+          -0.09258700162172318
+        ],
+        "acceleration_mps2": 0.6590701341629028,
+        "yaw_rate_rps": 0.22251248359680176,
+        "tracking_error_m": 0.019148346036672592
+      },
+      {
+        "time_s": 606.3500316236168,
+        "position_m": [
+          -0.8048118948936462,
+          -0.06398698687553406,
+          2.206404447555542
+        ],
+        "velocity_mps": [
+          -0.021504445001482964,
+          -1.307569146156311,
+          -0.0947907492518425
+        ],
+        "acceleration_mps2": 0.6669362187385559,
+        "yaw_rate_rps": 0.22188661992549896,
+        "tracking_error_m": 0.01914173737168312
+      }
+    ],
+    "episode_id": "candidate_collector_0_6",
+    "phase": "train",
+    "time_s": 606.3500316236168,
+    "mode": "EXECUTING",
+    "trajectory_id": "ppo_goal_89",
+    "map_revision": 150,
+    "high_step": 29,
+    "fusion": {
+      "accepted": true,
+      "reason": "fused",
+      "revision": 151,
+      "valid_rays": 2507,
+      "new_sensor_voxels": 20,
+      "free_updates": 205,
+      "occupied_updates": 59
+    },
+    "region_credit": {
+      "episode_id": "candidate_collector_0_6",
+      "map_revision": 151,
+      "assignment_version": 1,
+      "new_sensor_voxels": 20,
+      "assigned_new_sensor_voxels": 20,
+      "outside_task_new_sensor_voxels": 0,
+      "new_voxel_indices": [
+        [
+          33,
+          24,
+          7
+        ],
+        [
+          34,
+          24,
+          7
+        ],
+        [
+          35,
+          25,
+          2
+        ],
+        [
+          35,
+          25,
+          3
+        ],
+        [
+          36,
+          22,
+          1
+        ],
+        [
+          36,
+          22,
+          2
+        ],
+        [
+          36,
+          22,
+          3
+        ],
+        [
+          36,
+          22,
+          4
+        ],
+        [
+          36,
+          22,
+          5
+        ],
+        [
+          36,
+          22,
+          6
+        ],
+        [
+          36,
+          22,
+          7
+        ],
+        [
+          36,
+          25,
+          2
+        ],
+        [
+          36,
+          25,
+          3
+        ],
+        [
+          36,
+          25,
+          4
+        ],
+        [
+          36,
+          25,
+          5
+        ],
+        [
+          36,
+          25,
+          6
+        ],
+        [
+          36,
+          25,
+          7
+        ],
+        [
+          37,
+          24,
+          1
+        ],
+        [
+          37,
+          24,
+          2
+        ],
+        [
+          37,
+          25,
+          8
+        ]
+      ]
+    }
+  },
+  "map": {
+    "frame_id": "world",
+    "origin": [
+      -15.0,
+      -15.0,
+      0.0
+    ],
+    "resolution": 0.5,
+    "shape": [
+      60,
+      60,
+      10
+    ],
+    "surveyed_launch_max_m": [
+      2.5,
+      2.5,
+      4.5
+    ],
+    "surveyed_launch_min_m": [
+      -2.5,
+      -2.5,
+      0.5
+    ]
+  },
+  "episode_id": "candidate_collector_0_6",
+  "map_revision": 151,
+  "time_s": 606.3500316236168,
+  "required_clearance_m": 1.493693177121688,
+  "previous_trajectory": {
+    "schema": "native_bspline_v1",
+    "drone_id": "collector_0",
+    "trajectory_id": "ppo_goal_89",
+    "episode_id": "candidate_collector_0_6",
+    "map_revision": 141,
+    "frame_id": "world",
+    "start_time_s": 604.3500315193087,
+    "duration_s": 3.5136876153477465,
+    "degree": 5,
+    "knots": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3904097350386385,
+      0.780819470077277,
+      1.1712292051159157,
+      1.561638940154554,
+      1.9520486751931925,
+      2.3424584102318313,
+      2.7328681452704697,
+      3.123277880309108,
+      3.5136876153477465,
+      3.5136876153477465,
+      3.5136876153477465,
+      3.5136876153477465,
+      3.5136876153477465,
+      3.5136876153477465
+    ],
+    "position_controls": [
+      [
+        -0.9893326163291931,
+        1.4867132902145386,
+        2.0110061168670654
+      ],
+      [
+        -0.9893611949007298,
+        1.4868556416234269,
+        2.010778672204265
+      ],
+      [
+        -0.9894183520438031,
+        1.4871403444412035,
+        2.0103237828786638
+      ],
+      [
+        -0.9845798023356647,
+        1.4715055622206228,
+        2.030465647490441
+      ],
+      [
+        -0.9511767702907642,
+        1.3435439504353242,
+        2.1063036578524277
+      ],
+      [
+        -0.8856361249583934,
+        0.9986396227734414,
+        2.1936248718971556
+      ],
+      [
+        -0.8277379159550896,
+        0.5148451857786801,
+        2.2425456747806654
+      ],
+      [
+        -0.8073922600252736,
+        -0.016729464367463788,
+        2.23313016568573
+      ],
+      [
+        -0.8394000329212258,
+        -0.500560692636163,
+        2.1720971361076784
+      ],
+      [
+        -0.9106098650102585,
+        -0.8456491747307254,
+        2.087090958147045
+      ],
+      [
+        -0.9750643773520241,
+        -0.9739654424237131,
+        2.0252163718841016
+      ],
+      [
+        -0.99,
+        -0.99,
+        2.01
+      ],
+      [
+        -0.99,
+        -0.99,
+        2.01
+      ],
+      [
+        -0.99,
+        -0.99,
+        2.01
+      ]
+    ],
+    "yaw_controls": [
+      -0.6631782650947571,
+      -0.6631782650947571,
+      -0.6631782650947571,
+      -0.510137126995967,
+      -0.45912341429637027,
+      -0.4081097015967736,
+      -0.3570959888971769,
+      -0.3060822761975802,
+      -0.2550685634979835,
+      -0.2040548507983868,
+      -0.15304113809879016,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "derivative_bounds": {
+      "speed": 1.3627917965148828,
+      "ascent": 0.24281544348042855,
+      "descent": 0.2177358050567573,
+      "acceleration": 1.3458469884269921,
+      "yaw_rate": 0.6533355616061668
+    }
+  },
+  "remaining_s": 1.5136875110396204,
+  "previous_remaining_certificate": {
+    "passed": true,
+    "reason": "CERTIFIED",
+    "intervals": 33,
+    "bounds": {
+      "speed": 1.3627917965148828,
+      "ascent": 0.24281544348042855,
+      "descent": 0.2177358050567573,
+      "acceleration": 1.3458469884269921,
+      "yaw_rate": 0.6533355616061668
+    },
+    "obstacle_surface_gap_lower_bound_m": 1.1507242459999012,
+    "peer_surface_gap_lower_bound_m": null,
+    "checked_map_revision": 151,
+    "tracking_margin_m": 0.15
+  },
+  "brake_sweep": [
+    {
+      "fraction": 0.5,
+      "passed": false,
+      "certificate": {
+        "passed": false,
+        "reason": "BLOCKED_OR_UNKNOWN",
+        "time_s": 608.2524791249417,
+        "center_clearance_m": 1.119497104706406
+      },
+      "duration_s": null
+    },
+    {
+      "fraction": 0.55,
+      "passed": false,
+      "certificate": {
+        "passed": false,
+        "reason": "BLOCKED_OR_UNKNOWN",
+        "time_s": 608.0668124570318,
+        "center_clearance_m": 1.2393475181369615
+      },
+      "duration_s": null
+    },
+    {
+      "fraction": 0.6,
+      "passed": false,
+      "certificate": {
+        "passed": false,
+        "reason": "BLOCKED_OR_UNKNOWN",
+        "time_s": 607.9087596183998,
+        "center_clearance_m": 1.3393218502375348
+      },
+      "duration_s": null
+    },
+    {
+      "fraction": 0.65,
+      "passed": false,
+      "certificate": {
+        "passed": false,
+        "reason": "BLOCKED_OR_UNKNOWN",
+        "time_s": 607.7888574649551,
+        "center_clearance_m": 1.4236827089211428
+      },
+      "duration_s": null
+    },
+    {
+      "fraction": 0.7,
+      "passed": true,
+      "certificate": {
+        "passed": true,
+        "reason": "CERTIFIED",
+        "intervals": 100,
+        "bounds": {
+          "speed": 1.3111768756649478,
+          "ascent": 2.7778225646359607e-14,
+          "descent": 0.09479074925187327,
+          "acceleration": 1.3725490196078598,
+          "yaw_rate": 0.22188661992550707
+        },
+        "obstacle_surface_gap_lower_bound_m": 1.1500014734629471,
+        "peer_surface_gap_lower_bound_m": null,
+        "checked_map_revision": 151,
+        "tracking_margin_m": 0.15
+      },
+      "duration_s": 1.438825841338196
+    },
+    {
+      "fraction": 0.75,
+      "passed": true,
+      "certificate": {
+        "passed": true,
+        "reason": "CERTIFIED",
+        "intervals": 10,
+        "bounds": {
+          "speed": 1.3111768756649473,
+          "ascent": 0.0,
+          "descent": 0.09479074925186433,
+          "acceleration": 1.4705882352940676,
+          "yaw_rate": 0.22188661992550554
+        },
+        "obstacle_surface_gap_lower_bound_m": 1.1552075251123457,
+        "peer_surface_gap_lower_bound_m": null,
+        "checked_map_revision": 151,
+        "tracking_margin_m": 0.15
+      },
+      "duration_s": 1.3429041185823163
+    },
+    {
+      "fraction": 0.85,
+      "passed": true,
+      "certificate": {
+        "passed": true,
+        "reason": "CERTIFIED",
+        "intervals": 8,
+        "bounds": {
+          "speed": 1.3111768756649482,
+          "ascent": 6.858576189351406e-14,
+          "descent": 0.09479074925186365,
+          "acceleration": 1.5061728395062228,
+          "yaw_rate": 0.22188661992550335
+        },
+        "obstacle_surface_gap_lower_bound_m": 1.16,
+        "peer_surface_gap_lower_bound_m": null,
+        "checked_map_revision": 151,
+        "tracking_margin_m": 0.15
+      },
+      "duration_s": 1.311176875664947
+    }
+  ],
+  "source_report_sha256": "bf080bd6e366e5bf753772fe00e1ede66260960957628746fe6b5e8071c057b7"
+}

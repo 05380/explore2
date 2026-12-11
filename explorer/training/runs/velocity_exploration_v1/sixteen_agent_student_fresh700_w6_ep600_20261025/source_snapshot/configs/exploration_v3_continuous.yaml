@@ -1,0 +1,36 @@
+schema: exploration_v3_s2_continuous
+map:
+  frame_id: world
+  origin: [-15.0, -15.0, 0.0]
+  shape: [60, 60, 10]
+  resolution: 0.5
+  surveyed_launch_min_m: [-2.5, -2.5, 0.5]
+  surveyed_launch_max_m: [2.5, 2.5, 4.5]
+scene_override:
+  spawn_position_m: [0.0, 0.0, 2.5]
+sensor:
+  kind: distance_to_image_plane
+  pixel_stride: 8
+  fusion_hz: 5.0
+planning:
+  slots: 64
+  decision_hz: 1.0
+  local_route_m: 8.0
+  frontier_standoff_m: 3.0
+  tracking_margin_m: 0.15
+  # Reference headroom; the physical acceleration limit remains 2 m/s^2.
+  reference_acceleration_fraction: 0.70
+execution:
+  backend: native_bspline
+  goal_position_tolerance_m: 0.20
+  goal_yaw_tolerance_rad: 0.20
+  max_arrival_speed_mps: 0.10
+mission:
+  goal_budget: 4
+  min_completed_goals: 3
+  min_new_sensor_voxels: 500
+  min_path_length_m: 2.0
+  max_sim_time_s: 80.0
+  goal_timeout_s: 30.0
+  goal_cooldown_s: 30.0
+  max_plan_attempts: 12

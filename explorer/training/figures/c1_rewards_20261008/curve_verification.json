@@ -1,0 +1,166 @@
+{
+  "passed": true,
+  "training_steps": 3840,
+  "training_episodes": 40,
+  "updates": 40,
+  "independent_standard_evaluations": 6,
+  "recomputation_counts": {
+    "transitions_recomputed": 4608,
+    "episodes_checked": 46
+  },
+  "eval_points": [
+    {
+      "cumulative_environment_steps": 0,
+      "reached_observed_new_cells": 0,
+      "information": 2.0688,
+      "connected": 0.0,
+      "time": -1.9200001001358034,
+      "travel": -0.21736834433176938,
+      "other_penalties": 0.0,
+      "episode_return": -0.06856844446757271,
+      "new_voxels": 862,
+      "new_safe_cells": 0,
+      "duration_s": 96.00000500679016
+    },
+    {
+      "cumulative_environment_steps": 768,
+      "reached_observed_new_cells": 0,
+      "information": 2.0952,
+      "connected": 0.0,
+      "time": -1.9200001001358034,
+      "travel": -0.18137519989883133,
+      "other_penalties": 0.0,
+      "episode_return": -0.006175300034634651,
+      "new_voxels": 873,
+      "new_safe_cells": 0,
+      "duration_s": 96.00000500679016
+    },
+    {
+      "cumulative_environment_steps": 1536,
+      "reached_observed_new_cells": 0,
+      "information": 1.9968,
+      "connected": 0.0,
+      "time": -1.9200001001358034,
+      "travel": -0.09068702263765925,
+      "other_penalties": 0.0,
+      "episode_return": -0.013887122773462586,
+      "new_voxels": 832,
+      "new_safe_cells": 0,
+      "duration_s": 96.00000500679016
+    },
+    {
+      "cumulative_environment_steps": 2304,
+      "reached_observed_new_cells": 0,
+      "information": 2.0304,
+      "connected": 0.0,
+      "time": -1.9200001001358034,
+      "travel": -0.13605278554041494,
+      "other_penalties": 0.0,
+      "episode_return": -0.025652885676218297,
+      "new_voxels": 846,
+      "new_safe_cells": 0,
+      "duration_s": 96.00000500679016
+    },
+    {
+      "cumulative_environment_steps": 3072,
+      "reached_observed_new_cells": 6,
+      "information": 2.4504,
+      "connected": 0.775,
+      "time": -1.9200001001358034,
+      "travel": -0.27746482908501346,
+      "other_penalties": 0.0,
+      "episode_return": 1.0279350707791832,
+      "new_voxels": 1021,
+      "new_safe_cells": 31,
+      "duration_s": 96.00000500679016
+    },
+    {
+      "cumulative_environment_steps": 3840,
+      "reached_observed_new_cells": 8,
+      "information": 2.58,
+      "connected": 0.9,
+      "time": -1.9200001001358034,
+      "travel": -0.4373100562502272,
+      "other_penalties": 0.0,
+      "episode_return": 1.1226898436139696,
+      "new_voxels": 1075,
+      "new_safe_cells": 36,
+      "duration_s": 96.00000500679016
+    }
+  ],
+  "segments": [
+    {
+      "end": 768,
+      "mean_return": -0.3745096038317105,
+      "episodes_with_new_cell_observation": 4
+    },
+    {
+      "end": 1536,
+      "mean_return": 0.21173693020909598,
+      "episodes_with_new_cell_observation": 5
+    },
+    {
+      "end": 2304,
+      "mean_return": 0.02988591777536337,
+      "episodes_with_new_cell_observation": 3
+    },
+    {
+      "end": 3072,
+      "mean_return": 0.30013750728045346,
+      "episodes_with_new_cell_observation": 6
+    },
+    {
+      "end": 3840,
+      "mean_return": 0.8372628241344542,
+      "episodes_with_new_cell_observation": 6
+    }
+  ],
+  "source_hashes": {
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/verification_20261008.json": "2f81f0d80edb5675e9c1369d80d02a4bd0013742c9846b7a824f3b3e33d64e38",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/verification.json": "b073fb6af05bd1d7013f714c5d9da6bc7a0f71de8329e1ed6c3492e9db3d840d",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/pilot_train/summary.json": "8bc3c1b367f7838c3fce568f4e2f2fc867cb6ae21639563980853c7715d8e839",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/pilot_train/parallel_audit.json": "15a51b2193dd6708de4c96c6cbb693c834d9bdecef89ef620b6da225818547f9",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/pilot_train/worker_0/report.json": "1a093f83ea630860013bbcdc17b7d05a058d3e4448d88041f9af96d30e0a2923",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/pilot_train/worker_0/curriculum_progress_audit.json": "eee16b57311dfec1c5f37b485d9c070e97578f236a147b3a820fc4043ef4b099",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/pilot_train/worker_1/report.json": "5fc9aa289518595b68edaff123c30403ca9f3f62638d9bec86855b1cd8cc73b8",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/pilot_train/worker_1/curriculum_progress_audit.json": "78eca5443f78d933c8ff37081feda11aef284ff66b0bbdfcd7a6b02dab75c0fd",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_1536/summary.json": "df4060b685a3714a52e0c718a76f2746b92fc87900955c7d459528e70b3d3a14",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_1536/parallel_audit.json": "9b5283d467cf6b05259cd4d2d3a7da8d388c0445aed4bbdb252a99202f15309e",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_1536/worker_0/report.json": "e08735dc19f095ee156e17608b55653cc7cb7181fb545faccc082767e69c5f62",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_1536/worker_0/curriculum_progress_audit.json": "b1c1fdd53d29a91f8807976176469682bcc6e5b074d15c518e4f87290e1edbcf",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_1536/worker_1/report.json": "04fbedb3d8f5631fe70e8dd385033b772703c507c193f4c332b1c60d27be3fb5",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_1536/worker_1/curriculum_progress_audit.json": "a75b65f856bbd8a39088eb878fc33fb50d94f836af1201f551c19c0a359fe789",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_2304/summary.json": "c7abe6591fa7acf04bf3f5875ba0555afdf6dc8bff67e1f17d7a0ce2afd4dc51",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_2304/parallel_audit.json": "58ca1fd38bf02e00febd39c054c03af81c0ff313b8d395117ab9fc958fb76196",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_2304/worker_0/report.json": "1fb4e61aab59fcfedb3b6ee1332629fce142c2b9f278fb878853cefd8e67ba5b",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_2304/worker_0/curriculum_progress_audit.json": "30cde59356f3fe51a7653c69be506bcfc4f9fb8f6019f0e1252111e8dad2dbea",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_2304/worker_1/report.json": "a97d3e966f391d03471acdc44ff48053b898520db38c50857b4e3f0c56b333ea",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_2304/worker_1/curriculum_progress_audit.json": "1bb8f1239323b9571b80d3a559beb27b18f41904c0e2269f3991fd80d440ad90",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3072/summary.json": "f20783f426c223bf810290040acd7aa8d52bd117a19b5fd2d9552b7858053327",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3072/parallel_audit.json": "178d7643a14f095a187464893b57099301977442b3f7115cf28f2ea5c70e9c14",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3072/worker_0/report.json": "904f3e420f495f30e845d4486161a01a79fed7e190a67eaf2558a13bd5c5f393",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3072/worker_0/curriculum_progress_audit.json": "861419dc0a302c9a0de4040206543372894a96fcec2a7eddb2170a9d1be7ee9e",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3072/worker_1/report.json": "edacb62817088b3f4aaf023c746056be904ebc4a648ed25cd738e4bf341ac2da",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3072/worker_1/curriculum_progress_audit.json": "92655996fff5755afe6e9885b94f95e36b1e4a62e816a6e997419a4e98077ea5",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/summary.json": "941b624c367c79f9e51b1f0451ae4fa9197e813fcd04f52b8ac059a6934ead74",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/parallel_audit.json": "6bee9ff6df289e2a1d71de6aa6b483985374bdc6a2f17892c07602ca4f496c7e",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/worker_0/report.json": "dff695eb7b52733d06cb41fc00f9320cbca7230cb3a4e2926eada744c108850e",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/worker_0/curriculum_progress_audit.json": "b337bd7c709ac50a652c06517354c88bf47b6797d9b1f9587f7aaf489ed2379e",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/worker_1/report.json": "cd7248afda3745a0c8d8b993db3ba2a95b57545d5db6cbab71301fca846b5dff",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/train_3840/worker_1/curriculum_progress_audit.json": "0654e26d3fdc9e5b32c8a1b0ab9323c043a0f274d178aeedcf9cd9e86ed84c2f",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/before_greedy/evaluation_gate.json": "f805b98375e0e791987f6d89ae8df77f280683fbfdb3f9f876965a01d1cc2937",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/before_greedy/report.json": "9414c2fadfc285b51b56b55679b80e95abc5266f20ed6b82310eaff22cb664fd",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/after_greedy/evaluation_gate.json": "8cebc8484815e1e3d7a6cd844813af30ea728e0ecc66f298fe6baeeaf45b2ff6",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_local_move_20261008_4aqw5mmq/after_greedy/report.json": "897bd229613cde372a41cb7b85b02c99715b89e9a4f7c9aa98e03634a9f02362",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_1536_greedy/evaluation_gate.json": "d88cacba4600ae637ca5b206177dd1325cb5e5f8510ba290cce2a37f5cb4d65f",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_1536_greedy/report.json": "66a1e26c85fe9dc4605451431f6a6422158378dae88cdf90d4695506e4a953a2",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_2304_greedy/evaluation_gate.json": "ce52392b616eef53a6f4856640807eee7a386a9153379c0128e4ba165c6b0720",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_2304_greedy/report.json": "7f840b54f3b2e56d364aee14b50238a0048706d21f0199076e7d961b023b84b9",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_3072_greedy/evaluation_gate.json": "6d42333a92da87de3b8a35b7318eaf2195bf257fae8d8e535b4913a60cbf22bc",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_3072_greedy/report.json": "ca243f5b1f8700ff9b313c4c6aef52d59b89ad182dbba2dd82a2bc7c6c430b1e",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_3840_greedy/evaluation_gate.json": "5ac89e79c9efd2e827aa13733718623cf5b667ba6c21088bfa61761a9824499d",
+    "/home/lww4090/racer_ws/src/RACER-main/training/runs/exploration_v3/c1_continue_20261008_t_bcccis/eval_3840_greedy/report.json": "fe6ad4b0dea0ea88019a32d8e2693e18821ae0a535d392b849549034fdeab825"
+  },
+  "script_sha256": "28d3fb55e20049a0abe00a637d681ccdbbc5462720eb3f05022a541dcdfcc0d6",
+  "scope": "Real audited C1a data only. Two parallel independent single-drone worlds, one training seed, no smoothing, no synthetic points. Curves do not establish convergence or multi-agent success."
+}

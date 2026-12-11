@@ -1,0 +1,44 @@
+# User-specified target vehicle/mission limits; peer gap updated 2026-10-07.
+# Consumed by the S2 native planner. Initial single-drone checks passed;
+# this is not a calibrated airframe or a validated multi-drone safety model.
+# Historical S1 follower reports use their original, separate limits.
+schema: exploration_v3_vehicle_v1
+source: user_specified
+validation_status: single_drone_initial_native_checks_passed
+runtime:
+  simulator: isaac_sim
+  python_environment: NavRL_lxc
+  ros_required: false
+  local_planner: native_bspline
+  method_reference: RACER
+geometry:
+  # Body axes x=length, y=width, z=height. Includes all propellers.
+  length_m: 0.40
+  width_m: 0.50
+  height_m: 0.25
+  # Conservative first model, including roll/pitch. Derive radius from dimensions.
+  collision_envelope: circumscribed_sphere
+  # S2 box proxy verified by USD bounds and intentional native contact/reset.
+  # 2026-10-16: SU17 dynamics / velocity_pid_v2; retain this mapping envelope.
+  # This geometry declaration does not claim a calibrated physical airframe.
+  isaac_collision_geometry: user_dimensions_box_proxy
+  isaac_collision_geometry_verified: true
+motion:
+  cruise_speed_mps: 1.5
+  max_speed_mps: 2.0
+  max_ascent_speed_mps: 0.5
+  max_descent_speed_mps: 0.5
+  max_acceleration_mps2: 2.0
+  max_yaw_rate_rps: 1.0
+clearance:
+  # Surface-to-surface distance; do NOT use 1.0 m as a center inflation radius.
+  obstacle_surface_gap_m: 1.0
+  inter_drone_distance_m: 1.0
+  # User revised free space BETWEEN the two outer hulls to 1 m on 2026-10-07.
+  inter_drone_distance_reference: surface_to_surface
+  downwash_extra_margin_m: null
+uncertainty:
+  tracking_error_margin_m: null
+  localization_error_margin_m: null
+  # Grid discretization must be handled once in the distance/collision checker.
+  grid_margin_policy: conservative_voxel_geometry
